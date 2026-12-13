@@ -1,0 +1,255 @@
+{
+  "sentences": {
+    "fox-sees": ["The fox sees some grapes.", "A raposa vê algumas uvas."],
+    "hungry-fox": ["A hungry fox sees some grapes.", "Uma raposa com fome vê algumas uvas."],
+    "grapes-high": ["The grapes are high on a vine.", "As uvas estão no alto de uma videira."],
+    "fox-jumps": ["The fox jumps.", "A raposa pula."],
+    "cannot-reach": ["He cannot reach them.", "Ele não consegue alcançá-las."],
+    "tries-again": ["He tries again and again.", "Ele tenta de novo e de novo."],
+    "again-jumps": ["The fox jumps again and again.", "A raposa pula de novo e de novo."],
+    "look-sweet": ["The grapes look sweet.", "As uvas parecem doces."],
+    "too-high": ["They are too high.", "Elas estão altas demais."],
+    "says-sour": ["The fox says the grapes are sour.", "A raposa diz que as uvas estão azedas."],
+    "walks-away": ["Then he walks away.", "Então ele vai embora."],
+    "sheep-ship": ["A sheep is on the ship.", "Uma ovelha está no navio."],
+    "think-fox": ["I think this is a fox.", "Eu acho que isto é uma raposa."],
+    "hello": ["Hello.", "Olá."],
+    "good-morning": ["Good morning.", "Bom dia."],
+    "your-name": ["What is your name?", "Qual é o seu nome?"],
+    "thank-you": ["Thank you.", "Obrigado."],
+    "can-help": ["I can help.", "Eu posso ajudar."],
+    "bag-ship": ["The bag is on the ship.", "A bolsa está no navio."],
+    "asked-water": ["She asked for water.", "Ela pediu água."],
+    "house-high": ["This house is high.", "Esta casa é alta."],
+    "fox-woods": ["A fox lives in the woods.", "Uma raposa vive no bosque."],
+    "can-tree": ["A can is on the tree.", "Uma lata está na árvore."],
+    "tree-high": ["The tree is high.", "A árvore é alta."],
+    "some-sweet": ["Some grapes are sweet.", "Algumas uvas são doces."],
+    "water-house": ["The water is in the house.", "A água está na casa."]
+  },
+  "words": {
+    "a": {
+      "pos": "article", "cefr": "A1", "ipa": "eɪ",
+      "senses": [{"id": "a#1", "pt": "um, uma", "en": "one, or any", "examples": ["sheep-ship", "hungry-fox"]}]
+    },
+    "the": {
+      "pos": "article", "cefr": "A1", "ipa": "ðə",
+      "senses": [{"id": "the#1", "pt": "o, a, os, as", "en": "a particular thing", "examples": ["fox-sees", "grapes-high"]}]
+    },
+    "some": {
+      "pos": "determiner", "cefr": "A1", "ipa": "sʌm",
+      "senses": [{"id": "some#1", "pt": "alguns, algumas", "en": "an unspecified amount", "examples": ["fox-sees", "some-sweet"]}]
+    },
+    "hungry": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ˈhʌŋɡri",
+      "senses": [{"id": "hungry#1", "pt": "com fome", "en": "wanting food", "examples": ["hungry-fox", "fox-jumps"]}]
+    },
+    "fox": {
+      "pos": "noun", "cefr": "A1", "ipa": "fɑks",
+      "senses": [{"id": "fox#1", "pt": "raposa", "en": "a wild animal with a bushy tail", "examples": ["fox-sees", "fox-woods"]}]
+    },
+    "see": {
+      "pos": "verb", "cefr": "A1", "ipa": "si",
+      "senses": [{"id": "see#1", "pt": "ver", "en": "to notice with the eyes", "forms": ["see", "sees"], "examples": ["fox-sees", "think-fox"]}]
+    },
+    "grape": {
+      "pos": "noun", "cefr": "A1", "ipa": "ɡreɪp",
+      "senses": [{"id": "grape#1", "pt": "uva", "en": "a small sweet fruit", "forms": ["grape", "grapes"], "examples": ["fox-sees", "grapes-high"]}]
+    },
+    "high": {
+      "pos": "adjective", "cefr": "A1", "ipa": "haɪ",
+      "senses": [{"id": "high#1", "pt": "alto", "en": "far up", "examples": ["grapes-high", "house-high"]}]
+    },
+    "on": {
+      "pos": "preposition", "cefr": "A1", "ipa": "ɑn",
+      "senses": [{"id": "on#1", "pt": "em, sobre", "en": "touching a surface", "examples": ["grapes-high", "sheep-ship"]}]
+    },
+    "vine": {
+      "pos": "noun", "cefr": "A1", "ipa": "vaɪn",
+      "senses": [{"id": "vine#1", "pt": "videira", "en": "a climbing plant", "examples": ["grapes-high", "fox-sees"]}]
+    },
+    "jump": {
+      "pos": "verb", "cefr": "A1", "ipa": "dʒʌmp",
+      "senses": [{"id": "jump#1", "pt": "pular", "en": "to push off the ground", "forms": ["jump", "jumps"], "examples": ["fox-jumps", "again-jumps"]}]
+    },
+    "but": {
+      "pos": "conjunction", "cefr": "A1", "ipa": "bʌt",
+      "senses": [{"id": "but#1", "pt": "mas", "en": "however", "examples": ["cannot-reach", "too-high"]}]
+    },
+    "he": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "hi",
+      "senses": [{"id": "he#1", "pt": "ele", "en": "a male person or animal", "examples": ["cannot-reach", "walks-away"]}]
+    },
+    "can": {
+      "pos": "verb", "cefr": "A1", "ipa": "kæn",
+      "senses": [
+        {"id": "can#modal", "pt": "poder", "en": "to be able to", "forms": ["can", "cannot"], "examples": ["can-help", "cannot-reach"]},
+        {"id": "can#noun", "pt": "lata", "en": "a metal container", "forms": ["can"], "examples": ["can-tree", "tree-high"]}
+      ]
+    },
+    "reach": {
+      "pos": "verb", "cefr": "A1", "ipa": "ritʃ",
+      "senses": [{"id": "reach#1", "pt": "alcançar", "en": "to get to something with the hand", "examples": ["cannot-reach", "grapes-high"]}]
+    },
+    "them": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "ðɛm",
+      "senses": [{"id": "them#1", "pt": "os, as, eles", "en": "those ones, as an object", "examples": ["cannot-reach", "too-high"]}]
+    },
+    "walk": {
+      "pos": "verb", "cefr": "A1", "ipa": "wɔk",
+      "senses": [{"id": "walk#1", "pt": "andar", "en": "to move on foot", "forms": ["walk", "walks"], "examples": ["walks-away", "fox-woods"]}]
+    },
+    "away": {
+      "pos": "adverb", "cefr": "A1", "ipa": "əˈweɪ",
+      "senses": [{"id": "away#1", "pt": "embora", "en": "to another place", "examples": ["walks-away", "fox-jumps"]}]
+    },
+    "try": {
+      "pos": "verb", "cefr": "A1", "ipa": "traɪ",
+      "senses": [{"id": "try#1", "pt": "tentar", "en": "to make an effort", "forms": ["try", "tries"], "examples": ["tries-again", "again-jumps"]}]
+    },
+    "again": {
+      "pos": "adverb", "cefr": "A1", "ipa": "əˈɡɛn",
+      "senses": [{"id": "again#1", "pt": "de novo", "en": "one more time", "examples": ["tries-again", "again-jumps"]}]
+    },
+    "and": {
+      "pos": "conjunction", "cefr": "A1", "ipa": "ænd",
+      "senses": [{"id": "and#1", "pt": "e", "en": "also", "examples": ["tries-again", "again-jumps"]}]
+    },
+    "look": {
+      "pos": "verb", "cefr": "A1", "ipa": "lʊk",
+      "senses": [{"id": "look#1", "pt": "parecer", "en": "to seem", "forms": ["look", "looks"], "examples": ["look-sweet", "says-sour"]}]
+    },
+    "sweet": {
+      "pos": "adjective", "cefr": "A1", "ipa": "swit",
+      "senses": [{"id": "sweet#1", "pt": "doce", "en": "tasting of sugar", "examples": ["look-sweet", "some-sweet"]}]
+    },
+    "they": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "ðeɪ",
+      "senses": [{"id": "they#1", "pt": "eles, elas", "en": "those ones", "examples": ["too-high", "look-sweet"]}]
+    },
+    "be": {
+      "pos": "verb", "cefr": "A1", "ipa": "bi",
+      "senses": [{"id": "be#1", "pt": "ser, estar", "en": "to exist or to have a quality", "forms": ["be", "is", "are"], "examples": ["grapes-high", "think-fox"]}]
+    },
+    "too": {
+      "pos": "adverb", "cefr": "A1", "ipa": "tu",
+      "senses": [{"id": "too#1", "pt": "demais", "en": "more than wanted", "examples": ["too-high", "grapes-high"]}]
+    },
+    "say": {
+      "pos": "verb", "cefr": "A1", "ipa": "seɪ",
+      "senses": [{"id": "say#1", "pt": "dizer", "en": "to speak words", "forms": ["say", "says"], "examples": ["says-sour", "thank-you"]}]
+    },
+    "sour": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ˈsaʊər",
+      "senses": [{"id": "sour#1", "pt": "azedo", "en": "tasting sharp, like lemon", "examples": ["says-sour", "look-sweet"]}]
+    },
+    "then": {
+      "pos": "adverb", "cefr": "A1", "ipa": "ðɛn",
+      "senses": [{"id": "then#1", "pt": "então", "en": "after that", "examples": ["walks-away", "says-sour"]}]
+    },
+    "ship": {
+      "pos": "noun", "cefr": "A1", "ipa": "ʃɪp",
+      "senses": [{"id": "ship#1", "pt": "navio", "en": "a large boat", "examples": ["sheep-ship", "bag-ship"]}]
+    },
+    "sheep": {
+      "pos": "noun", "cefr": "A1", "ipa": "ʃip",
+      "senses": [{"id": "sheep#1", "pt": "ovelha", "en": "a farm animal with wool", "examples": ["sheep-ship", "think-fox"]}]
+    },
+    "bag": {
+      "pos": "noun", "cefr": "A1", "ipa": "bæɡ",
+      "senses": [{"id": "bag#1", "pt": "bolsa", "en": "a container you carry", "examples": ["bag-ship", "house-high"]}]
+    },
+    "think": {
+      "pos": "verb", "cefr": "A1", "ipa": "θɪŋk",
+      "senses": [{"id": "think#1", "pt": "achar", "en": "to have an opinion", "examples": ["think-fox", "says-sour"]}]
+    },
+    "this": {
+      "pos": "determiner", "cefr": "A1", "ipa": "ðɪs",
+      "senses": [{"id": "this#1", "pt": "este, isto", "en": "the one here", "examples": ["think-fox", "house-high"]}]
+    },
+    "house": {
+      "pos": "noun", "cefr": "A1", "ipa": "haʊs",
+      "senses": [{"id": "house#1", "pt": "casa", "en": "a building to live in", "examples": ["house-high", "water-house"]}]
+    },
+    "water": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈwɔtər",
+      "senses": [{"id": "water#1", "pt": "água", "en": "the liquid you drink", "examples": ["asked-water", "water-house"]}]
+    },
+    "ask": {
+      "pos": "verb", "cefr": "A1", "ipa": "æsk",
+      "senses": [{"id": "ask#1", "pt": "pedir", "en": "to say that you want something", "forms": ["ask", "asked"], "examples": ["asked-water", "your-name"]}]
+    },
+    "hello": {
+      "pos": "interjection", "cefr": "A1", "ipa": "həˈloʊ",
+      "senses": [{"id": "hello#1", "pt": "olá", "en": "a greeting", "examples": ["hello", "good-morning"]}]
+    },
+    "good": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ɡʊd",
+      "senses": [{"id": "good#1", "pt": "bom", "en": "pleasant or right", "examples": ["good-morning", "hello"]}]
+    },
+    "morning": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈmɔrnɪŋ",
+      "senses": [{"id": "morning#1", "pt": "manhã", "en": "the early part of the day", "examples": ["good-morning", "hello"]}]
+    },
+    "name": {
+      "pos": "noun", "cefr": "A1", "ipa": "neɪm",
+      "senses": [{"id": "name#1", "pt": "nome", "en": "what someone is called", "examples": ["your-name", "hello"]}]
+    },
+    "what": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "wʌt",
+      "senses": [{"id": "what#1", "pt": "o que, qual", "en": "which thing", "examples": ["your-name", "think-fox"]}]
+    },
+    "your": {
+      "pos": "determiner", "cefr": "A1", "ipa": "jʊr",
+      "senses": [{"id": "your#1", "pt": "seu, sua", "en": "belonging to you", "examples": ["your-name", "can-help"]}]
+    },
+    "thank": {
+      "pos": "verb", "cefr": "A1", "ipa": "θæŋk",
+      "senses": [{"id": "thank#1", "pt": "agradecer", "en": "to tell someone you are pleased", "examples": ["thank-you", "hello"]}]
+    },
+    "you": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "ju",
+      "senses": [{"id": "you#1", "pt": "você", "en": "the person being spoken to", "examples": ["thank-you", "your-name"]}]
+    },
+    "help": {
+      "pos": "verb", "cefr": "A1", "ipa": "hɛlp",
+      "senses": [{"id": "help#1", "pt": "ajudar", "en": "to make something easier for someone", "examples": ["can-help", "thank-you"]}]
+    },
+    "i": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "aɪ",
+      "senses": [{"id": "i#1", "pt": "eu", "en": "the person speaking", "forms": ["i"], "examples": ["think-fox", "can-help"]}]
+    },
+    "she": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "ʃi",
+      "senses": [{"id": "she#1", "pt": "ela", "en": "a female person or animal", "examples": ["asked-water", "think-fox"]}]
+    },
+    "for": {
+      "pos": "preposition", "cefr": "A1", "ipa": "fɔr",
+      "senses": [{"id": "for#1", "pt": "para, por", "en": "meant for someone or something", "examples": ["asked-water", "water-house"]}]
+    },
+    "tree": {
+      "pos": "noun", "cefr": "A1", "ipa": "tri",
+      "senses": [{"id": "tree#1", "pt": "árvore", "en": "a tall plant with a trunk", "examples": ["tree-high", "can-tree"]}]
+    }
+  },
+  "phrases": {
+    "good morning": {
+      "id": "good_morning#1",
+      "lemma": "good_morning",
+      "cefr": "A1",
+      "ipa": "ɡʊd ˈmɔrnɪŋ",
+      "pt": "bom dia",
+      "en": "hello in the morning",
+      "examples": ["good-morning", "hello"]
+    },
+    "again and again": {
+      "id": "again_and_again#1",
+      "lemma": "again_and_again",
+      "cefr": "A1",
+      "ipa": "əˈɡɛn ənd əˈɡɛn",
+      "pt": "de novo e de novo",
+      "en": "many times",
+      "examples": ["tries-again", "again-jumps"]
+    }
+  }
+}

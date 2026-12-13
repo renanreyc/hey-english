@@ -1,0 +1,622 @@
+{
+  "forms": {
+    "a": [
+      "a#1"
+    ],
+    "again": [
+      "again#1"
+    ],
+    "and": [
+      "and#1"
+    ],
+    "are": [
+      "be#1"
+    ],
+    "ask": [
+      "ask#1"
+    ],
+    "asked": [
+      "ask#1"
+    ],
+    "away": [
+      "away#1"
+    ],
+    "bag": [
+      "bag#1"
+    ],
+    "be": [
+      "be#1"
+    ],
+    "but": [
+      "but#1"
+    ],
+    "can": [
+      "can#modal",
+      "can#noun"
+    ],
+    "cannot": [
+      "can#modal"
+    ],
+    "for": [
+      "for#1"
+    ],
+    "fox": [
+      "fox#1"
+    ],
+    "good": [
+      "good#1"
+    ],
+    "grape": [
+      "grape#1"
+    ],
+    "grapes": [
+      "grape#1"
+    ],
+    "he": [
+      "he#1"
+    ],
+    "hello": [
+      "hello#1"
+    ],
+    "help": [
+      "help#1"
+    ],
+    "high": [
+      "high#1"
+    ],
+    "house": [
+      "house#1"
+    ],
+    "hungry": [
+      "hungry#1"
+    ],
+    "i": [
+      "i#1"
+    ],
+    "is": [
+      "be#1"
+    ],
+    "jump": [
+      "jump#1"
+    ],
+    "jumps": [
+      "jump#1"
+    ],
+    "look": [
+      "look#1"
+    ],
+    "looks": [
+      "look#1"
+    ],
+    "morning": [
+      "morning#1"
+    ],
+    "name": [
+      "name#1"
+    ],
+    "on": [
+      "on#1"
+    ],
+    "reach": [
+      "reach#1"
+    ],
+    "say": [
+      "say#1"
+    ],
+    "says": [
+      "say#1"
+    ],
+    "see": [
+      "see#1"
+    ],
+    "sees": [
+      "see#1"
+    ],
+    "she": [
+      "she#1"
+    ],
+    "sheep": [
+      "sheep#1"
+    ],
+    "ship": [
+      "ship#1"
+    ],
+    "some": [
+      "some#1"
+    ],
+    "sour": [
+      "sour#1"
+    ],
+    "sweet": [
+      "sweet#1"
+    ],
+    "thank": [
+      "thank#1"
+    ],
+    "the": [
+      "the#1"
+    ],
+    "them": [
+      "them#1"
+    ],
+    "then": [
+      "then#1"
+    ],
+    "they": [
+      "they#1"
+    ],
+    "think": [
+      "think#1"
+    ],
+    "this": [
+      "this#1"
+    ],
+    "too": [
+      "too#1"
+    ],
+    "tree": [
+      "tree#1"
+    ],
+    "tries": [
+      "try#1"
+    ],
+    "try": [
+      "try#1"
+    ],
+    "vine": [
+      "vine#1"
+    ],
+    "walk": [
+      "walk#1"
+    ],
+    "walks": [
+      "walk#1"
+    ],
+    "water": [
+      "water#1"
+    ],
+    "what": [
+      "what#1"
+    ],
+    "you": [
+      "you#1"
+    ],
+    "your": [
+      "your#1"
+    ]
+  },
+  "phrases": {
+    "again and again": [
+      "again_and_again#1"
+    ],
+    "good morning": [
+      "good_morning#1"
+    ]
+  },
+  "senses": {
+    "a#1": {
+      "cefr": "A1",
+      "en": "one, or any",
+      "ipa": "eɪ",
+      "lemma": "a",
+      "pos": "article",
+      "pt": "um, uma"
+    },
+    "again#1": {
+      "cefr": "A1",
+      "en": "one more time",
+      "ipa": "əˈɡɛn",
+      "lemma": "again",
+      "pos": "adverb",
+      "pt": "de novo"
+    },
+    "again_and_again#1": {
+      "cefr": "A1",
+      "en": "many times",
+      "ipa": "əˈɡɛn ənd əˈɡɛn",
+      "lemma": "again_and_again",
+      "pos": "phrase",
+      "pt": "de novo e de novo"
+    },
+    "and#1": {
+      "cefr": "A1",
+      "en": "also",
+      "ipa": "ænd",
+      "lemma": "and",
+      "pos": "conjunction",
+      "pt": "e"
+    },
+    "ask#1": {
+      "cefr": "A1",
+      "en": "to say that you want something",
+      "ipa": "æsk",
+      "lemma": "ask",
+      "pos": "verb",
+      "pt": "pedir"
+    },
+    "away#1": {
+      "cefr": "A1",
+      "en": "to another place",
+      "ipa": "əˈweɪ",
+      "lemma": "away",
+      "pos": "adverb",
+      "pt": "embora"
+    },
+    "bag#1": {
+      "cefr": "A1",
+      "en": "a container you carry",
+      "ipa": "bæɡ",
+      "lemma": "bag",
+      "pos": "noun",
+      "pt": "bolsa"
+    },
+    "be#1": {
+      "cefr": "A1",
+      "en": "to exist or to have a quality",
+      "ipa": "bi",
+      "lemma": "be",
+      "pos": "verb",
+      "pt": "ser, estar"
+    },
+    "but#1": {
+      "cefr": "A1",
+      "en": "however",
+      "ipa": "bʌt",
+      "lemma": "but",
+      "pos": "conjunction",
+      "pt": "mas"
+    },
+    "can#modal": {
+      "cefr": "A1",
+      "en": "to be able to",
+      "ipa": "kæn",
+      "lemma": "can",
+      "pos": "verb",
+      "pt": "poder"
+    },
+    "can#noun": {
+      "cefr": "A1",
+      "en": "a metal container",
+      "ipa": "kæn",
+      "lemma": "can",
+      "pos": "verb",
+      "pt": "lata"
+    },
+    "for#1": {
+      "cefr": "A1",
+      "en": "meant for someone or something",
+      "ipa": "fɔr",
+      "lemma": "for",
+      "pos": "preposition",
+      "pt": "para, por"
+    },
+    "fox#1": {
+      "cefr": "A1",
+      "en": "a wild animal with a bushy tail",
+      "ipa": "fɑks",
+      "lemma": "fox",
+      "pos": "noun",
+      "pt": "raposa"
+    },
+    "good#1": {
+      "cefr": "A1",
+      "en": "pleasant or right",
+      "ipa": "ɡʊd",
+      "lemma": "good",
+      "pos": "adjective",
+      "pt": "bom"
+    },
+    "good_morning#1": {
+      "cefr": "A1",
+      "en": "hello in the morning",
+      "ipa": "ɡʊd ˈmɔrnɪŋ",
+      "lemma": "good_morning",
+      "pos": "phrase",
+      "pt": "bom dia"
+    },
+    "grape#1": {
+      "cefr": "A1",
+      "en": "a small sweet fruit",
+      "ipa": "ɡreɪp",
+      "lemma": "grape",
+      "pos": "noun",
+      "pt": "uva"
+    },
+    "he#1": {
+      "cefr": "A1",
+      "en": "a male person or animal",
+      "ipa": "hi",
+      "lemma": "he",
+      "pos": "pronoun",
+      "pt": "ele"
+    },
+    "hello#1": {
+      "cefr": "A1",
+      "en": "a greeting",
+      "ipa": "həˈloʊ",
+      "lemma": "hello",
+      "pos": "interjection",
+      "pt": "olá"
+    },
+    "help#1": {
+      "cefr": "A1",
+      "en": "to make something easier for someone",
+      "ipa": "hɛlp",
+      "lemma": "help",
+      "pos": "verb",
+      "pt": "ajudar"
+    },
+    "high#1": {
+      "cefr": "A1",
+      "en": "far up",
+      "ipa": "haɪ",
+      "lemma": "high",
+      "pos": "adjective",
+      "pt": "alto"
+    },
+    "house#1": {
+      "cefr": "A1",
+      "en": "a building to live in",
+      "ipa": "haʊs",
+      "lemma": "house",
+      "pos": "noun",
+      "pt": "casa"
+    },
+    "hungry#1": {
+      "cefr": "A1",
+      "en": "wanting food",
+      "ipa": "ˈhʌŋɡri",
+      "lemma": "hungry",
+      "pos": "adjective",
+      "pt": "com fome"
+    },
+    "i#1": {
+      "cefr": "A1",
+      "en": "the person speaking",
+      "ipa": "aɪ",
+      "lemma": "i",
+      "pos": "pronoun",
+      "pt": "eu"
+    },
+    "jump#1": {
+      "cefr": "A1",
+      "en": "to push off the ground",
+      "ipa": "dʒʌmp",
+      "lemma": "jump",
+      "pos": "verb",
+      "pt": "pular"
+    },
+    "look#1": {
+      "cefr": "A1",
+      "en": "to seem",
+      "ipa": "lʊk",
+      "lemma": "look",
+      "pos": "verb",
+      "pt": "parecer"
+    },
+    "morning#1": {
+      "cefr": "A1",
+      "en": "the early part of the day",
+      "ipa": "ˈmɔrnɪŋ",
+      "lemma": "morning",
+      "pos": "noun",
+      "pt": "manhã"
+    },
+    "name#1": {
+      "cefr": "A1",
+      "en": "what someone is called",
+      "ipa": "neɪm",
+      "lemma": "name",
+      "pos": "noun",
+      "pt": "nome"
+    },
+    "on#1": {
+      "cefr": "A1",
+      "en": "touching a surface",
+      "ipa": "ɑn",
+      "lemma": "on",
+      "pos": "preposition",
+      "pt": "em, sobre"
+    },
+    "reach#1": {
+      "cefr": "A1",
+      "en": "to get to something with the hand",
+      "ipa": "ritʃ",
+      "lemma": "reach",
+      "pos": "verb",
+      "pt": "alcançar"
+    },
+    "say#1": {
+      "cefr": "A1",
+      "en": "to speak words",
+      "ipa": "seɪ",
+      "lemma": "say",
+      "pos": "verb",
+      "pt": "dizer"
+    },
+    "see#1": {
+      "cefr": "A1",
+      "en": "to notice with the eyes",
+      "ipa": "si",
+      "lemma": "see",
+      "pos": "verb",
+      "pt": "ver"
+    },
+    "she#1": {
+      "cefr": "A1",
+      "en": "a female person or animal",
+      "ipa": "ʃi",
+      "lemma": "she",
+      "pos": "pronoun",
+      "pt": "ela"
+    },
+    "sheep#1": {
+      "cefr": "A1",
+      "en": "a farm animal with wool",
+      "ipa": "ʃip",
+      "lemma": "sheep",
+      "pos": "noun",
+      "pt": "ovelha"
+    },
+    "ship#1": {
+      "cefr": "A1",
+      "en": "a large boat",
+      "ipa": "ʃɪp",
+      "lemma": "ship",
+      "pos": "noun",
+      "pt": "navio"
+    },
+    "some#1": {
+      "cefr": "A1",
+      "en": "an unspecified amount",
+      "ipa": "sʌm",
+      "lemma": "some",
+      "pos": "determiner",
+      "pt": "alguns, algumas"
+    },
+    "sour#1": {
+      "cefr": "A1",
+      "en": "tasting sharp, like lemon",
+      "ipa": "ˈsaʊər",
+      "lemma": "sour",
+      "pos": "adjective",
+      "pt": "azedo"
+    },
+    "sweet#1": {
+      "cefr": "A1",
+      "en": "tasting of sugar",
+      "ipa": "swit",
+      "lemma": "sweet",
+      "pos": "adjective",
+      "pt": "doce"
+    },
+    "thank#1": {
+      "cefr": "A1",
+      "en": "to tell someone you are pleased",
+      "ipa": "θæŋk",
+      "lemma": "thank",
+      "pos": "verb",
+      "pt": "agradecer"
+    },
+    "the#1": {
+      "cefr": "A1",
+      "en": "a particular thing",
+      "ipa": "ðə",
+      "lemma": "the",
+      "pos": "article",
+      "pt": "o, a, os, as"
+    },
+    "them#1": {
+      "cefr": "A1",
+      "en": "those ones, as an object",
+      "ipa": "ðɛm",
+      "lemma": "them",
+      "pos": "pronoun",
+      "pt": "os, as, eles"
+    },
+    "then#1": {
+      "cefr": "A1",
+      "en": "after that",
+      "ipa": "ðɛn",
+      "lemma": "then",
+      "pos": "adverb",
+      "pt": "então"
+    },
+    "they#1": {
+      "cefr": "A1",
+      "en": "those ones",
+      "ipa": "ðeɪ",
+      "lemma": "they",
+      "pos": "pronoun",
+      "pt": "eles, elas"
+    },
+    "think#1": {
+      "cefr": "A1",
+      "en": "to have an opinion",
+      "ipa": "θɪŋk",
+      "lemma": "think",
+      "pos": "verb",
+      "pt": "achar"
+    },
+    "this#1": {
+      "cefr": "A1",
+      "en": "the one here",
+      "ipa": "ðɪs",
+      "lemma": "this",
+      "pos": "determiner",
+      "pt": "este, isto"
+    },
+    "too#1": {
+      "cefr": "A1",
+      "en": "more than wanted",
+      "ipa": "tu",
+      "lemma": "too",
+      "pos": "adverb",
+      "pt": "demais"
+    },
+    "tree#1": {
+      "cefr": "A1",
+      "en": "a tall plant with a trunk",
+      "ipa": "tri",
+      "lemma": "tree",
+      "pos": "noun",
+      "pt": "árvore"
+    },
+    "try#1": {
+      "cefr": "A1",
+      "en": "to make an effort",
+      "ipa": "traɪ",
+      "lemma": "try",
+      "pos": "verb",
+      "pt": "tentar"
+    },
+    "vine#1": {
+      "cefr": "A1",
+      "en": "a climbing plant",
+      "ipa": "vaɪn",
+      "lemma": "vine",
+      "pos": "noun",
+      "pt": "videira"
+    },
+    "walk#1": {
+      "cefr": "A1",
+      "en": "to move on foot",
+      "ipa": "wɔk",
+      "lemma": "walk",
+      "pos": "verb",
+      "pt": "andar"
+    },
+    "water#1": {
+      "cefr": "A1",
+      "en": "the liquid you drink",
+      "ipa": "ˈwɔtər",
+      "lemma": "water",
+      "pos": "noun",
+      "pt": "água"
+    },
+    "what#1": {
+      "cefr": "A1",
+      "en": "which thing",
+      "ipa": "wʌt",
+      "lemma": "what",
+      "pos": "pronoun",
+      "pt": "o que, qual"
+    },
+    "you#1": {
+      "cefr": "A1",
+      "en": "the person being spoken to",
+      "ipa": "ju",
+      "lemma": "you",
+      "pos": "pronoun",
+      "pt": "você"
+    },
+    "your#1": {
+      "cefr": "A1",
+      "en": "belonging to you",
+      "ipa": "jʊr",
+      "lemma": "your",
+      "pos": "determiner",
+      "pt": "seu, sua"
+    }
+  }
+}

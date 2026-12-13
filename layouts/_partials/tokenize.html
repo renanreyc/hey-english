@@ -1,0 +1,145 @@
+{{- $reader := hugo.Data.reader -}}
+{{- $position := .position -}}
+{{- $focus := .focus -}}
+{{- $text := .text -}}
+{{- $names := slice -}}
+{{- range .names -}}{{- $names = $names | append (lower .) -}}{{- end -}}
+{{- with .page -}}
+  {{- range .Params.names -}}{{- $names = $names | append (lower .) -}}{{- end -}}
+  {{- range (.Scratch.Get "names") -}}{{- $names = $names | append (lower .) -}}{{- end -}}
+{{- end -}}
+{{- $marks := dict -}}
+{{- range $i, $raw := findRE "\\[\\[[^]]+\\]\\]" $text -}}
+  {{- $inner := strings.TrimSuffix "]]" (strings.TrimPrefix "[[" $raw) -}}
+  {{- $bits := split $inner "|" -}}
+  {{- if ne (len $bits) 2 -}}{{ errorf "%s: a phrase needs [[words|sense]]" $position }}{{- end -}}
+  {{- $key := printf "phrase%d" $i -}}
+  {{- $marks = merge $marks (dict $key (dict "say" (trim (index $bits 0) " ") "sense" (trim (index $bits 1) " "))) -}}
+  {{- $text = replace $text $raw (printf " %s " $key) -}}
+{{- end -}}
+{{- $rawTokens := split $text " " -}}
+{{- $tokens := slice -}}
+{{- range $rawTokens -}}
+  {{- $raw := trim . " \n\r\t" -}}
+  {{- if $raw -}}
+    {{- $prefix := "" -}}
+    {{- $suffix := "" -}}
+    {{- $core := $raw -}}
+    {{- if findRE "^[.,!?;:]+" $core -}}
+      {{- $prefix = replaceRE "^([.,!?;:]+).*" "$1" $core -}}
+      {{- $core = replaceRE "^[.,!?;:]+" "" $core -}}
+    {{- end -}}
+    {{- if findRE "[.,!?;:]+$" $core -}}
+      {{- $suffix = replaceRE "^.*?([.,!?;:]+)$" "$1" $core -}}
+      {{- $core = replaceRE "[.,!?;:]+$" "" $core -}}
+    {{- end -}}
+    {{- $forced := "" -}}
+    {{- $lower := lower $core -}}
+    {{- if in $lower "{" -}}
+      {{- $forced = replaceRE "^.*\\{([^}]+)\\}$" "$1" $lower -}}
+      {{- $lower = replaceRE "\\{[^}]+\\}$" "" $lower -}}
+      {{- $core = replaceRE "(?i)\\{[^}]+\\}$" "" $core -}}
+    {{- end -}}
+    {{- $tokens = $tokens | append (dict "prefix" $prefix "core" $core "suffix" $suffix "lower" $lower "forced" $forced) -}}
+  {{- end -}}
+{{- end -}}
+{{- $rows := slice -}}
+{{- $skip := 0 -}}
+{{- range $i, $token := $tokens -}}
+  {{- if gt $skip 0 -}}
+    {{- $skip = sub $skip 1 -}}
+  {{- else -}}
+    {{- $mark := index $marks $token.lower -}}
+    {{- if $mark -}}
+      {{- $info := index $reader.senses $mark.sense -}}
+      {{- if not $info -}}{{ errorf "%s: unknown phrase sense %q" $position $mark.sense }}{{- end -}}
+      {{- $rows = $rows | append (dict "prefix" $token.prefix "surface" $mark.say "suffix" $token.suffix "say" $mark.say "sense" $mark.sense "lemma" $info.lemma "gloss" $info.pt "ipa" $info.ipa "focus" $focus "kind" "known") -}}
+    {{- else if in $names $token.lower -}}
+      {{- $rows = $rows | append (dict "prefix" $token.prefix "surface" $token.core "suffix" $token.suffix "say" $token.core "sense" "" "lemma" $token.lower "gloss" "" "ipa" "" "focus" false "kind" "name") -}}
+    {{- else -}}
+      {{- $take := 0 -}}
+      {{- $phraseSense := "" -}}
+      {{- $phraseSurface := "" -}}
+      {{- $phraseSuffix := "" -}}
+      {{- if ge (len $tokens) (add $i 3) -}}
+        {{- $b := index $tokens (add $i 1) -}}
+        {{- $c := index $tokens (add $i 2) -}}
+        {{- $key := printf "%s %s %s" $token.lower $b.lower $c.lower -}}
+        {{- with index $reader.phrases $key -}}
+          {{- if and (not $token.forced) (not $b.forced) (not $c.forced) -}}
+            {{- if ne (len .) 1 -}}{{ errorf "%s: ambiguous phrase %q" $position $key }}{{- end -}}
+            {{- $take = 3 -}}
+            {{- $phraseSense = index . 0 -}}
+            {{- $phraseSurface = printf "%s %s %s" $token.core $b.core $c.core -}}
+            {{- $phraseSuffix = $c.suffix -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if and (eq $take 0) (ge (len $tokens) (add $i 2)) -}}
+        {{- $b := index $tokens (add $i 1) -}}
+        {{- $key := printf "%s %s" $token.lower $b.lower -}}
+        {{- with index $reader.phrases $key -}}
+          {{- if and (not $token.forced) (not $b.forced) -}}
+            {{- if ne (len .) 1 -}}{{ errorf "%s: ambiguous phrase %q" $position $key }}{{- end -}}
+            {{- $take = 2 -}}
+            {{- $phraseSense = index . 0 -}}
+            {{- $phraseSurface = printf "%s %s" $token.core $b.core -}}
+            {{- $phraseSuffix = $b.suffix -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if gt $take 0 -}}
+        {{- $info := index $reader.senses $phraseSense -}}
+        {{- $rows = $rows | append (dict "prefix" $token.prefix "surface" $phraseSurface "suffix" $phraseSuffix "say" $phraseSurface "sense" $phraseSense "lemma" $info.lemma "gloss" $info.pt "ipa" $info.ipa "focus" $focus "kind" "known") -}}
+        {{- $skip = sub $take 1 -}}
+      {{- else -}}
+        {{- $hit := index $reader.forms $token.lower -}}
+        {{- $pieces := slice -}}
+        {{- if and (not $hit) (in $token.lower "-") (not $token.forced) -}}
+          {{- $pieces = split $token.lower "-" -}}
+          {{- range $pieces -}}
+            {{- $part := index $reader.forms . -}}
+            {{- if ne (len $part) 1 -}}{{ $pieces = slice }}{{ end -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if and (not $hit) $pieces -}}
+          {{- range $n, $piece := $pieces -}}
+            {{- $part := index $reader.forms $piece -}}
+            {{- $info := index $reader.senses (index $part 0) -}}
+            {{- $bitPrefix := "" -}}
+            {{- $bitSuffix := "" -}}
+            {{- if eq $n 0 }}{{ $bitPrefix = $token.prefix }}{{ end -}}
+            {{- if eq (add $n 1) (len $pieces) -}}
+              {{- $bitSuffix = $token.suffix -}}
+            {{- else -}}
+              {{- $bitSuffix = "-" -}}
+            {{- end -}}
+            {{- $rows = $rows | append (dict "prefix" $bitPrefix "surface" $piece "suffix" $bitSuffix "say" $piece "sense" (index $part 0) "lemma" $info.lemma "gloss" $info.pt "ipa" $info.ipa "focus" $focus "kind" "known") -}}
+          {{- end -}}
+        {{- else -}}
+          {{- if not $hit -}}
+            {{- if hasSuffix $token.lower "'s" -}}
+              {{- $hit = index $reader.forms (strings.TrimSuffix "'s" $token.lower) -}}
+            {{- end -}}
+          {{- end -}}
+          {{- if not $hit -}}
+            {{ errorf "%s: unknown word %q" $position $token.core }}
+          {{- else if $token.forced -}}
+            {{- if not (in $hit $token.forced) -}}
+              {{ errorf "%s: %q cannot take the sense %s" $position $token.core $token.forced }}
+            {{- end -}}
+            {{- $info := index $reader.senses $token.forced -}}
+            {{- $rows = $rows | append (dict "prefix" $token.prefix "surface" $token.core "suffix" $token.suffix "say" $token.core "sense" $token.forced "lemma" $info.lemma "gloss" $info.pt "ipa" $info.ipa "focus" $focus "kind" "known") -}}
+          {{- else if gt (len $hit) 1 -}}
+            {{ errorf "%s: ambiguous word %q. Mark it as %s{sense}" $position $token.core $token.core }}
+          {{- else -}}
+            {{- $sense := index $hit 0 -}}
+            {{- $info := index $reader.senses $sense -}}
+            {{- $rows = $rows | append (dict "prefix" $token.prefix "surface" $token.core "suffix" $token.suffix "say" $token.core "sense" $sense "lemma" $info.lemma "gloss" $info.pt "ipa" $info.ipa "focus" $focus "kind" "known") -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $rows -}}

@@ -1,0 +1,640 @@
+{
+  "words": {
+    "a#1": [
+      [
+        "A sheep is on the ship.",
+        "Uma ovelha está no navio.",
+        "a"
+      ],
+      [
+        "A hungry fox sees some grapes.",
+        "Uma raposa com fome vê algumas uvas.",
+        "a"
+      ]
+    ],
+    "the#1": [
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "the"
+      ],
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "the"
+      ]
+    ],
+    "some#1": [
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "some"
+      ],
+      [
+        "Some grapes are sweet.",
+        "Algumas uvas são doces.",
+        "some"
+      ]
+    ],
+    "hungry#1": [
+      [
+        "A hungry fox sees some grapes.",
+        "Uma raposa com fome vê algumas uvas.",
+        "hungry"
+      ],
+      [
+        "The fox jumps.",
+        "A raposa pula.",
+        "hungry"
+      ]
+    ],
+    "fox#1": [
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "fox"
+      ],
+      [
+        "A fox lives in the woods.",
+        "Uma raposa vive no bosque.",
+        "fox"
+      ]
+    ],
+    "see#1": [
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "see"
+      ],
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "see"
+      ]
+    ],
+    "grape#1": [
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "grape"
+      ],
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "grape"
+      ]
+    ],
+    "high#1": [
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "high"
+      ],
+      [
+        "This house is high.",
+        "Esta casa é alta.",
+        "high"
+      ]
+    ],
+    "on#1": [
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "on"
+      ],
+      [
+        "A sheep is on the ship.",
+        "Uma ovelha está no navio.",
+        "on"
+      ]
+    ],
+    "vine#1": [
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "vine"
+      ],
+      [
+        "The fox sees some grapes.",
+        "A raposa vê algumas uvas.",
+        "vine"
+      ]
+    ],
+    "jump#1": [
+      [
+        "The fox jumps.",
+        "A raposa pula.",
+        "jump"
+      ],
+      [
+        "The fox jumps again and again.",
+        "A raposa pula de novo e de novo.",
+        "jump"
+      ]
+    ],
+    "but#1": [
+      [
+        "He cannot reach them.",
+        "Ele não consegue alcançá-las.",
+        "but"
+      ],
+      [
+        "They are too high.",
+        "Elas estão altas demais.",
+        "but"
+      ]
+    ],
+    "he#1": [
+      [
+        "He cannot reach them.",
+        "Ele não consegue alcançá-las.",
+        "he"
+      ],
+      [
+        "Then he walks away.",
+        "Então ele vai embora.",
+        "he"
+      ]
+    ],
+    "can#modal": [
+      [
+        "I can help.",
+        "Eu posso ajudar.",
+        "can"
+      ],
+      [
+        "He cannot reach them.",
+        "Ele não consegue alcançá-las.",
+        "can"
+      ]
+    ],
+    "can#noun": [
+      [
+        "A can is on the tree.",
+        "Uma lata está na árvore.",
+        "can"
+      ],
+      [
+        "The tree is high.",
+        "A árvore é alta.",
+        "can"
+      ]
+    ],
+    "reach#1": [
+      [
+        "He cannot reach them.",
+        "Ele não consegue alcançá-las.",
+        "reach"
+      ],
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "reach"
+      ]
+    ],
+    "them#1": [
+      [
+        "He cannot reach them.",
+        "Ele não consegue alcançá-las.",
+        "them"
+      ],
+      [
+        "They are too high.",
+        "Elas estão altas demais.",
+        "them"
+      ]
+    ],
+    "walk#1": [
+      [
+        "Then he walks away.",
+        "Então ele vai embora.",
+        "walk"
+      ],
+      [
+        "A fox lives in the woods.",
+        "Uma raposa vive no bosque.",
+        "walk"
+      ]
+    ],
+    "away#1": [
+      [
+        "Then he walks away.",
+        "Então ele vai embora.",
+        "away"
+      ],
+      [
+        "The fox jumps.",
+        "A raposa pula.",
+        "away"
+      ]
+    ],
+    "try#1": [
+      [
+        "He tries again and again.",
+        "Ele tenta de novo e de novo.",
+        "try"
+      ],
+      [
+        "The fox jumps again and again.",
+        "A raposa pula de novo e de novo.",
+        "try"
+      ]
+    ],
+    "again#1": [
+      [
+        "He tries again and again.",
+        "Ele tenta de novo e de novo.",
+        "again"
+      ],
+      [
+        "The fox jumps again and again.",
+        "A raposa pula de novo e de novo.",
+        "again"
+      ]
+    ],
+    "and#1": [
+      [
+        "He tries again and again.",
+        "Ele tenta de novo e de novo.",
+        "and"
+      ],
+      [
+        "The fox jumps again and again.",
+        "A raposa pula de novo e de novo.",
+        "and"
+      ]
+    ],
+    "look#1": [
+      [
+        "The grapes look sweet.",
+        "As uvas parecem doces.",
+        "look"
+      ],
+      [
+        "The fox says the grapes are sour.",
+        "A raposa diz que as uvas estão azedas.",
+        "look"
+      ]
+    ],
+    "sweet#1": [
+      [
+        "The grapes look sweet.",
+        "As uvas parecem doces.",
+        "sweet"
+      ],
+      [
+        "Some grapes are sweet.",
+        "Algumas uvas são doces.",
+        "sweet"
+      ]
+    ],
+    "they#1": [
+      [
+        "They are too high.",
+        "Elas estão altas demais.",
+        "they"
+      ],
+      [
+        "The grapes look sweet.",
+        "As uvas parecem doces.",
+        "they"
+      ]
+    ],
+    "be#1": [
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "be"
+      ],
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "be"
+      ]
+    ],
+    "too#1": [
+      [
+        "They are too high.",
+        "Elas estão altas demais.",
+        "too"
+      ],
+      [
+        "The grapes are high on a vine.",
+        "As uvas estão no alto de uma videira.",
+        "too"
+      ]
+    ],
+    "say#1": [
+      [
+        "The fox says the grapes are sour.",
+        "A raposa diz que as uvas estão azedas.",
+        "say"
+      ],
+      [
+        "Thank you.",
+        "Obrigado.",
+        "say"
+      ]
+    ],
+    "sour#1": [
+      [
+        "The fox says the grapes are sour.",
+        "A raposa diz que as uvas estão azedas.",
+        "sour"
+      ],
+      [
+        "The grapes look sweet.",
+        "As uvas parecem doces.",
+        "sour"
+      ]
+    ],
+    "then#1": [
+      [
+        "Then he walks away.",
+        "Então ele vai embora.",
+        "then"
+      ],
+      [
+        "The fox says the grapes are sour.",
+        "A raposa diz que as uvas estão azedas.",
+        "then"
+      ]
+    ],
+    "ship#1": [
+      [
+        "A sheep is on the ship.",
+        "Uma ovelha está no navio.",
+        "ship"
+      ],
+      [
+        "The bag is on the ship.",
+        "A bolsa está no navio.",
+        "ship"
+      ]
+    ],
+    "sheep#1": [
+      [
+        "A sheep is on the ship.",
+        "Uma ovelha está no navio.",
+        "sheep"
+      ],
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "sheep"
+      ]
+    ],
+    "bag#1": [
+      [
+        "The bag is on the ship.",
+        "A bolsa está no navio.",
+        "bag"
+      ],
+      [
+        "This house is high.",
+        "Esta casa é alta.",
+        "bag"
+      ]
+    ],
+    "think#1": [
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "think"
+      ],
+      [
+        "The fox says the grapes are sour.",
+        "A raposa diz que as uvas estão azedas.",
+        "think"
+      ]
+    ],
+    "this#1": [
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "this"
+      ],
+      [
+        "This house is high.",
+        "Esta casa é alta.",
+        "this"
+      ]
+    ],
+    "house#1": [
+      [
+        "This house is high.",
+        "Esta casa é alta.",
+        "house"
+      ],
+      [
+        "The water is in the house.",
+        "A água está na casa.",
+        "house"
+      ]
+    ],
+    "water#1": [
+      [
+        "She asked for water.",
+        "Ela pediu água.",
+        "water"
+      ],
+      [
+        "The water is in the house.",
+        "A água está na casa.",
+        "water"
+      ]
+    ],
+    "ask#1": [
+      [
+        "She asked for water.",
+        "Ela pediu água.",
+        "ask"
+      ],
+      [
+        "What is your name?",
+        "Qual é o seu nome?",
+        "ask"
+      ]
+    ],
+    "hello#1": [
+      [
+        "Hello.",
+        "Olá.",
+        "hello"
+      ],
+      [
+        "Good morning.",
+        "Bom dia.",
+        "hello"
+      ]
+    ],
+    "good#1": [
+      [
+        "Good morning.",
+        "Bom dia.",
+        "good"
+      ],
+      [
+        "Hello.",
+        "Olá.",
+        "good"
+      ]
+    ],
+    "morning#1": [
+      [
+        "Good morning.",
+        "Bom dia.",
+        "morning"
+      ],
+      [
+        "Hello.",
+        "Olá.",
+        "morning"
+      ]
+    ],
+    "name#1": [
+      [
+        "What is your name?",
+        "Qual é o seu nome?",
+        "name"
+      ],
+      [
+        "Hello.",
+        "Olá.",
+        "name"
+      ]
+    ],
+    "what#1": [
+      [
+        "What is your name?",
+        "Qual é o seu nome?",
+        "what"
+      ],
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "what"
+      ]
+    ],
+    "your#1": [
+      [
+        "What is your name?",
+        "Qual é o seu nome?",
+        "your"
+      ],
+      [
+        "I can help.",
+        "Eu posso ajudar.",
+        "your"
+      ]
+    ],
+    "thank#1": [
+      [
+        "Thank you.",
+        "Obrigado.",
+        "thank"
+      ],
+      [
+        "Hello.",
+        "Olá.",
+        "thank"
+      ]
+    ],
+    "you#1": [
+      [
+        "Thank you.",
+        "Obrigado.",
+        "you"
+      ],
+      [
+        "What is your name?",
+        "Qual é o seu nome?",
+        "you"
+      ]
+    ],
+    "help#1": [
+      [
+        "I can help.",
+        "Eu posso ajudar.",
+        "help"
+      ],
+      [
+        "Thank you.",
+        "Obrigado.",
+        "help"
+      ]
+    ],
+    "i#1": [
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "i"
+      ],
+      [
+        "I can help.",
+        "Eu posso ajudar.",
+        "i"
+      ]
+    ],
+    "she#1": [
+      [
+        "She asked for water.",
+        "Ela pediu água.",
+        "she"
+      ],
+      [
+        "I think this is a fox.",
+        "Eu acho que isto é uma raposa.",
+        "she"
+      ]
+    ],
+    "for#1": [
+      [
+        "She asked for water.",
+        "Ela pediu água.",
+        "for"
+      ],
+      [
+        "The water is in the house.",
+        "A água está na casa.",
+        "for"
+      ]
+    ],
+    "tree#1": [
+      [
+        "The tree is high.",
+        "A árvore é alta.",
+        "tree"
+      ],
+      [
+        "A can is on the tree.",
+        "Uma lata está na árvore.",
+        "tree"
+      ]
+    ],
+    "good_morning#1": [
+      [
+        "Good morning.",
+        "Bom dia.",
+        "good_morning"
+      ],
+      [
+        "Hello.",
+        "Olá.",
+        "good_morning"
+      ]
+    ],
+    "again_and_again#1": [
+      [
+        "He tries again and again.",
+        "Ele tenta de novo e de novo.",
+        "again_and_again"
+      ],
+      [
+        "The fox jumps again and again.",
+        "A raposa pula de novo e de novo.",
+        "again_and_again"
+      ]
+    ]
+  }
+}

@@ -12,7 +12,7 @@ disableKinds = ["taxonomy", "term"]
   [[module.mounts]]
     source = 'static'
     target = 'assets/hey-english'
-    files = ['*.mjs', 'site.css']
+    files = ['*.mjs', 'site.css', 'word-examples.json', 'audio/index.json', 'audio/examples/index.json']
 
 [outputs]
   home = ['HTML']

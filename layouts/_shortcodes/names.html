@@ -1,0 +1,5 @@
+{{- $names := .Page.Scratch.Get "names" | default slice -}}
+{{- range .Params -}}
+  {{- $names = $names | append . -}}
+{{- end -}}
+{{- .Page.Scratch.Set "names" $names -}}

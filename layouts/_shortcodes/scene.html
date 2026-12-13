@@ -1,0 +1,43 @@
+{{- $parts := split (strings.TrimSpace .Inner) "\n---\n" -}}
+{{- if ne (len $parts) 2 -}}
+  {{- errorf "A story scene at %s needs English and Portuguese separated by a line containing ---" .Position -}}
+{{- else -}}
+  {{- $paragraphs := slice -}}
+  {{- range split (strings.TrimSpace (index $parts 0)) "\n" -}}
+    {{- $line := strings.TrimSpace . -}}
+    {{- if $line -}}
+      {{- $tokens := partial "tokenize.html" (dict "text" $line "position" $.Position "page" $.Page) -}}
+      {{- $spoken := delimit (apply $tokens "index" "." "say") " " -}}
+      {{- $paragraphs = $paragraphs | append (dict "tokens" $tokens "spoken" $spoken) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $script := delimit (apply $paragraphs "index" "." "spoken") "\n" -}}
+  {{- $audio := printf "audio/passages/%s.mp3" (substr (sha256 $script) 0 20) -}}
+  <section class="spread">
+    <figure class="spread-art"><img src="{{ .Get 0 | relURL }}" alt="{{ .Get 1 }}" loading="lazy"></figure>
+    <div class="spread-text">
+      <div class="passage-audio">
+        <p>{{ T "frank-listen-passage" }}</p>
+        <audio controls preload="none" src="{{ $audio | relURL }}" aria-label="{{ T "frank-listen-passage" }}" data-passage="{{ $script }}"></audio>
+      </div>
+      {{- range $paragraphs }}
+        <p class="target-line" lang="en">
+          {{- range $i, $token := .tokens -}}
+            {{- if $i }} {{ end -}}
+            {{- if eq $token.kind "name" -}}
+              {{- $token.prefix }}{{ $token.surface }}{{ $token.suffix -}}
+            {{- else -}}
+              {{- partial "word.html" $token -}}
+            {{- end -}}
+          {{- end -}}
+        </p>
+        <p class="pronunciation-hint story-pronunciation-hint" data-story-pronunciation="{{ .spoken }}" hidden></p>
+      {{- end }}
+      <details><summary>{{ T "frank-translation" }}</summary>
+        {{- range split (strings.TrimSpace (index $parts 1)) "\n" -}}
+          {{- with strings.TrimSpace . -}}<p>{{ . }}</p>{{- end -}}
+        {{- end }}
+      </details>
+    </div>
+  </section>
+{{- end -}}

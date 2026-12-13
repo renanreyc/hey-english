@@ -2,20 +2,24 @@
 title: Primeiras palavras
 description: Palavras curtas que voltam na primeira história.
 weight: 1
-sequence: 1
+sequence: 3
 ---
 
-Leia a coluna em inglês primeiro. Cubra o português, diga a palavra e só então confira.
+Leia a palavra em inglês primeiro. Toque para ouvir e ver o sentido. Cubra o português, diga a palavra e só então confira.
 
 ## Na história
 
-| English | Português |
-| --- | --- |
-| fox | raposa |
-| grapes | uvas |
-| tree | árvore |
-| high | alto |
-| jump | pular |
-| reach | alcançar |
+- {{< w "fox" >}} — raposa
+- {{< w "grapes" >}} — uvas
+- {{< w "tree" >}} — árvore
+- {{< w "high" >}} — alto
+- {{< w "jump" >}} — pular
+- {{< w "reach" >}} — alcançar
+
+A palavra *can* tem dois sentidos. Na história, *cannot* é o primeiro. Sozinha, a palavra pede que você escolha.
+
+{{< example "I can{can#modal} help." "Eu posso ajudar." >}}
+
+{{< example "A can{can#noun} is on the tree." "Uma lata está na árvore." >}}
 
 [Leia a primeira história]({{< relref "/stories/fox-and-the-grapes" >}}).

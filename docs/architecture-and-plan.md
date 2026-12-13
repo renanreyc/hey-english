@@ -1,6 +1,6 @@
 # Hey English: architecture and development plan
 
-Status: Phase 1 scaffold is in [hey-english](https://github.com/renanreyc/hey-english). Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
+Status: Phases 0–6 are in the working tree. The vertical slice is two sound lessons, first words, greetings, and *The Fox and the Grapes*, with LJ Speech audio. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`. Phase 7, content at scale, has not started.
 
 Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
@@ -570,6 +570,19 @@ Kokoro: no DMCA, ban, or "this got my channel in trouble" report turned up. The 
 Lessac: there is a direct license challenge. In September 2026 a commercial reading app asked the Piper project about lessac-derived voices. The maintainer answered that Piper has no permission from Lessac Technologies or CSTR, and Piper's licensing note says the Blizzard 2013 terms exclude commercial use of the resulting synthesis.
 
 Lessac was then removed. LJ Speech medium replaces it as the voice the site can publish.
+
+## Phase 2–6 log
+
+Sections 4 and 6 describe the plan. Where the build differs, this log is the record.
+
+- **Lexicon is JSON, not YAML.** `data/lexicon.json` is the source. `scripts/build_lexicon.py` validates it and writes `data/reader.json`, `static/lexicon.json` and `static/word-examples.json`. Scripts use underscores (`build_lexicon.py`, `build_pronunciations.py`, `generate_audio.py`, `lint_content.py`).
+- **Saved-word key is `lemma#sense`.** Highlights use the lemma, so every form of a word lights up. The notebook lives in `localStorage` under `hey-english.words.v1`.
+- **Tokenizer.** The real one is the Hugo partial `layouts/_partials/tokenize.html`. `scripts/reader_tokenizer.py` is a second, test-only copy. `tests/test_parity.py` fails if the two read any scene, example or recall line differently. The file was renamed from `tokenize.py` because it shadowed the standard library.
+- **Authoring rules.** One sense reads silently. Several senses need `word{sense}`. `[[words|sense]]` forces a phrase, and known phrases match automatically. Unknown or ambiguous words stop the build with a position.
+- **Audio is committed.** `static/audio/` holds 64 packs, the indexes and the story passages, about 800 KB, versioned like Frank Korean. CI does not generate audio. `scripts/generate_audio.py` refuses any Lessac model.
+- **Pronunciation checks.** `tests/pronunciation.test.mjs` reads the approved 100-word table in `spikes/pronunciation/review.md` and requires the same spelling. It also checks that no hint grows a vowel after a final consonant.
+- **Content checks.** `scripts/lint_content.py` checks that generated data is current, every line tokenizes, scenes have matching English and Portuguese line counts, stories declare a known band, a matching CEFR level and a story-context note, and at least 95% of a story's words sit inside its band. Lexicon example sentences are plain text, so they are not required to tokenize.
+- **Deploy.** GitHub Pages uses the GitHub Actions source. The workflow runs the Node tests, `hugo --minify --panicOnWarning`, then the Python tests.
 
 ## Appendix A: draft `AGENTS.md` for Hey English
 

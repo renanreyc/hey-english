@@ -1,0 +1,4 @@
+{{- if or (not .say) (not .sense) (not .gloss) -}}
+  {{- errorf "A word needs a spoken form, a sense, and a gloss: %v" . -}}
+{{- end -}}
+{{- .prefix -}}<button type="button" class="word{{ if .focus }} is-focus{{ end }}" lang="en" data-word="{{ .lemma }}" data-sense="{{ .sense }}" data-gloss="{{ .gloss }}" data-gloss-key="{{ .sense }}" data-say="{{ .say }}" data-ipa="{{ .ipa }}" aria-haspopup="dialog">{{ .surface }}</button>{{- .suffix -}}

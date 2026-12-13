@@ -1,0 +1,21 @@
+{{- $answer := strings.TrimSpace (.Get 1 | default "") -}}
+{{- if not $answer -}}
+  {{- errorf "A recall card needs an English answer at %s" .Position -}}
+{{- end -}}
+{{- $tokens := partial "tokenize.html" (dict "text" $answer "position" .Position "page" .Page) -}}
+{{- $phrase := delimit (apply $tokens "index" "." "say") " " -}}
+<details class="recall">
+  <summary>{{ .Get 0 }}</summary>
+  <p class="recall-answer target-line" lang="en">
+    {{- range $i, $token := $tokens -}}
+      {{- if $i }} {{ end -}}
+      {{- partial "word.html" $token -}}
+    {{- end -}}
+  </p>
+  {{- with .Get 2 }}<p class="gloss-line">{{ . }}</p>{{ end }}
+  <p class="pronunciation-hint" data-phrase-pronunciation="{{ $phrase }}"></p>
+  <span class="sound-example">
+    <button class="audio" type="button" data-say="{{ $phrase }}" data-audio-library="examples">{{ T "frank-listen-phrase" }}</button>
+    <span class="sound-status" role="status"></span>
+  </span>
+</details>

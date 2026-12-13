@@ -27,5 +27,5 @@ English answer first when the card opens, with an ear-first hint and in-page
 audio.
 
 Every word must resolve to a lexicon sense. Never invent an inline gloss that is
-not in `data/lexicon.yaml`. Keep each story inside its CEFR band's vocabulary.
+not in `data/lexicon.json`. Keep each story inside its CEFR band's vocabulary.
 Write original retellings; never copy a copyrighted graded reader.

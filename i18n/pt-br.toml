@@ -44,7 +44,7 @@ other = "Leia em inglês,"
 other = "uma palavra de cada vez."
 
 [frank-hero-intro]
-other = "Comece com palavras curtas que voltam na primeira história. Leia cada uma e tente lembrar o sentido no dia seguinte."
+other = "Comece com palavras curtas que voltam na primeira história. Toque em cada uma, ouça, e tente lembrar o sentido no dia seguinte."
 
 [frank-start-words]
 other = "Começar pelas primeiras palavras"
@@ -114,3 +114,39 @@ other = "Página não encontrada"
 
 [hey-uncle]
 other = "Sobrinho do"
+
+[hey-voice]
+other = "Voz publicada: LJ Speech, em domínio público. Dicas de som: CMUdict."
+
+[frank-listen-passage]
+other = "Ouvir este trecho"
+
+[frank-translation]
+other = "Tradução"
+
+[frank-listen-phrase]
+other = "Ouvir a frase"
+
+[frank-story-context]
+other = "Por trás da história"
+
+[frank-story-pronunciation]
+other = "Mostrar a pronúncia"
+
+[frank-notebook-local]
+other = "Estas palavras ficam só neste navegador."
+
+[frank-notebook-instruction]
+other = "Toque numa palavra e escolha"
+
+[frank-save-word]
+other = "Salvar palavra"
+
+[frank-find-word]
+other = "Buscar"
+
+[frank-no-results]
+other = "Nenhuma palavra encontrada."
+
+[frank-enable-js]
+other = "Ative o JavaScript para ver as palavras salvas."

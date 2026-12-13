@@ -4,7 +4,7 @@
   <article>
     <header class="page-heading">
       {{ if .Parent }}<a class="back-link" href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>{{ end }}
-      {{ if $story }}<p class="eyebrow">{{ T (printf "frank-level-%s" (.Params.level | urlize)) }} · {{ .Params.age }}</p>{{ end }}
+      {{ if $story }}<p class="eyebrow">{{ T (printf "frank-level-%s" (.Params.band | default .Params.level | urlize)) }} · {{ .Params.cefr | default .Params.age }}</p>{{ end }}
       <h1>{{ .Title }}</h1>
       {{ with .Params.english }}<p class="target-title" lang="en">{{ . }}</p>{{ end }}
       {{ with .Description }}<p>{{ . }}</p>{{ end }}
@@ -14,6 +14,12 @@
     {{ end }}
     {{ if and (not $story) (ne .Section "vocabulary") (gt (len (findRE "<li>" .TableOfContents)) 2) }}
     <details class="lesson-toc"><summary>{{ T "frank-in-lesson" }}</summary>{{ .TableOfContents }}</details>
+    {{ end }}
+    {{ if $story }}
+    <label class="story-pronunciation-toggle" hidden>
+      <input type="checkbox" data-show-story-pronunciation>
+      {{ T "frank-story-pronunciation" }}
+    </label>
     {{ end }}
     <div class="reading">{{ .Content }}</div>
     {{ if or (eq .Section "lessons") $story }}

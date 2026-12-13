@@ -1,0 +1,1 @@
+{{- partial "english-line.html" (dict "text" (cond (.Get 1) (printf "%s{%s}" (.Get 0) (.Get 1)) (.Get 0)) "position" .Position "page" .Page "focus" true) -}}

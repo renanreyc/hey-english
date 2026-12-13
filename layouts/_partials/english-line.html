@@ -1,0 +1,9 @@
+{{- $tokens := partial "tokenize.html" . -}}
+{{- range $i, $token := $tokens -}}
+  {{- if $i }} {{ end -}}
+  {{- if eq $token.kind "name" -}}
+    {{- $token.prefix }}{{ $token.surface }}{{ $token.suffix -}}
+  {{- else -}}
+    {{- partial "word.html" $token -}}
+  {{- end -}}
+{{- end -}}

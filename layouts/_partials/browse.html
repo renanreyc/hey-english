@@ -24,7 +24,7 @@
         <section aria-labelledby="browse-stories">
           <h2 id="browse-stories" tabindex="-1">{{ partial "browse-page.html" (dict "page" . "current" $) }}</h2>
           <ul class="browse-groups">
-            {{ range .RegularPages.GroupByParam "level" }}
+            {{ range .RegularPages.GroupByParam "band" }}
               <li>
                 <a href="{{ $stories }}#{{ .Key | urlize }}" data-browse-page>{{ T (printf "frank-level-%s" (.Key | urlize)) }}</a>
                 <ul>
