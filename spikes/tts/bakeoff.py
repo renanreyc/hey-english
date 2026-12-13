@@ -1,8 +1,8 @@
 """Generate the same words and sentences with the Phase 0 candidate voices.
 
 Models are downloaded separately into spikes/tts/models and are not committed.
-Lessac samples are a quality reference only: that voice was trained on data
-licensed for non-commercial research, so those clips must not be published.
+LJ Speech replaces Lessac: its training data is public domain, so the clips
+can be published. Kokoro stays in the listening set only.
 """
 
 import subprocess
@@ -106,13 +106,13 @@ def index():
     for word in WORDS + [f"sentence-{i}" for i in range(1, 6)]:
         cells = "".join(
             f"<td><audio controls preload='none' src='{name}/{word}.mp3'></audio></td>"
-            for name in ("ljspeech-0.80", "ljspeech-1.00", "lessac-0.85", "kokoro-0.85")
+            for name in ("ljspeech-0.80", "ljspeech-1.00", "kokoro-0.85")
         )
         label = SENTENCES[int(word.split("-")[1]) - 1] if word.startswith("sentence-") else word
         rows.append(f"<tr><th>{label}</th>{cells}</tr>")
     page = """<!doctype html>
 <meta charset="utf-8">
-<title>Frank English voice bake-off</title>
+<title>Hey English voice bake-off</title>
 <style>
 body { font: 16px/1.4 sans-serif; margin: 2rem; }
 table { border-collapse: collapse; }
@@ -121,9 +121,9 @@ audio { width: 180px; }
 .warning { background: #fff3d6; padding: 0.8rem 1rem; }
 </style>
 <h1>Voice bake-off</h1>
-<p class="warning">Lessac is a listening reference only. Do not publish those clips. Kokoro weights are Apache-2.0, but the project has not clearly granted rights to redistribute generated audio.</p>
+<p>LJ Speech is the license-safe voice. It replaces Lessac, whose training data excludes commercial synthesis. Kokoro is the preferred listening voice and is not published while redistribution of its generated audio is unclear.</p>
 <table>
-<thead><tr><th>Text</th><th>LJ Speech 0.80</th><th>LJ Speech 1.00</th><th>Lessac 0.85</th><th>Kokoro 0.85</th></tr></thead>
+<thead><tr><th>Text</th><th>LJ Speech 0.80</th><th>LJ Speech 1.00</th><th>Kokoro 0.85</th></tr></thead>
 %s
 </table>
 """ % "\n".join(rows)
@@ -135,19 +135,13 @@ def main():
         "ljspeech-0.80",
         vits("vits-piper-en_US-ljspeech-medium", "en_US-ljspeech-medium.onnx"),
         0.80,
-        "Piper LJ Speech medium at 0.80. Trained on public-domain LJ Speech. Shippable candidate.",
+        "Piper LJ Speech medium at 0.80. Public-domain LJ Speech. This is the published voice.",
     )
     write_set(
         "ljspeech-1.00",
         vits("vits-piper-en_US-ljspeech-medium", "en_US-ljspeech-medium.onnx"),
         1.00,
         "Piper LJ Speech medium at 1.00, for the pace comparison.",
-    )
-    write_set(
-        "lessac-0.85",
-        vits("vits-piper-en_US-lessac-medium", "en_US-lessac-medium.onnx"),
-        0.85,
-        "DO NOT PUBLISH. Piper Lessac was trained on Blizzard 2013 data licensed for non-commercial research.",
     )
     engine = kokoro()
     print(f"Kokoro speakers: {engine.num_speakers}")

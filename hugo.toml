@@ -1,0 +1,39 @@
+baseURL = 'https://renanreyc.github.io/hey-english/'
+locale = 'pt-br'
+defaultContentLanguage = "pt-br"
+title = 'Hey English'
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[module]
+  noJSConfigInAssets = true
+  [[module.imports]]
+    path = 'github.com/imfing/hextra'
+  [[module.mounts]]
+    source = 'static'
+    target = 'assets/hey-english'
+    files = ['*.mjs', 'site.css']
+
+[outputs]
+  home = ['HTML']
+
+[params]
+  description = 'Um lugar tranquilo para aprender a ler em inglês.'
+  navbar.displayTitle = false
+  search.enable = false
+  theme.default = "light"
+  theme.displayToggle = false
+  footer.displayCopyright = false
+  footer.displayPoweredBy = false
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[languages.pt-br]
+  locale = 'pt-BR'
+  label = 'Português (Brasil)'
+  weight = 1
+  contentDir = 'content'
+
+[languages.pt-br.params]
+  description = 'Um lugar tranquilo para aprender a ler em inglês.'

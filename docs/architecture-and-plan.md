@@ -1,8 +1,8 @@
-# Frank English: architecture and development plan
+# Hey English: architecture and development plan
 
-Status: Phase 0 decisions are recorded. The site is not scaffolded. Voice: Kokoro int8 en v0.19, speaker 0, speed 0.85. Ear spelling follows `spikes/pronunciation/review.md`.
+Status: Phase 1 scaffold is in [hey-english](https://github.com/renanreyc/hey-english). Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
 
-Frank English is a sibling of [Frank Korean](../../frank-korean). Same promise, new target language:
+Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
 > A quiet place to learn enough English to read a short story, then come back for another one.
 
@@ -14,10 +14,10 @@ These shape everything below. I picked the most likely answer for each; please c
 
 | # | Assumption | Why it matters |
 | --- | --- | --- |
-| A1 | **Learners are Brazilian Portuguese speakers.** Interface, glosses, explanations and pronunciation hints are in PT-BR. | Frank Korean is *English → Korean* with a PT-BR add-on. Frank English is *PT-BR → English*, so the base language flips. |
+| A1 | **Learners are Brazilian Portuguese speakers.** Interface, glosses, explanations and pronunciation hints are in PT-BR. | Frank Korean is *English → Korean* with a PT-BR add-on. Hey English is *PT-BR → English*, so the base language flips. |
 | A2 | **Target is CEFR A1 → B2**, general-purpose reading, not exam prep. | Sets curriculum scope and the vocabulary size (about 2,000 headwords for v1). |
 | A3 | **Accent is General American** (British is a later option). | Picks the pronunciation dictionary and the TTS voice. |
-| A4 | **Hosted as a separate static site**, e.g. `english.akitaonrails.com`, repo `frank-english`, GitHub Pages. | Same deploy model as Frank Korean. |
+| A4 | **Hosted as its own static site** at `https://renanreyc.github.io/hey-english/`, repo [renanreyc/hey-english](https://github.com/renanreyc/hey-english), GitHub Pages. | Same deploy model as Frank Korean. |
 | A5 | **Static and offline-first in the browser**: no backend, no accounts. Progress lives in `localStorage`. | Same as Frank Korean ("My words"). |
 | A6 | **Deliverable language**: this plan is in English; learner-facing content is PT-BR with English as the thing being taught. | Interpretation of the request. |
 
@@ -40,7 +40,7 @@ Sizes for reference: ~65 stories × 2 languages, ~25 lesson pages × 2 languages
 
 ## 3. Carry over vs redesign
 
-| Frank Korean piece | Verdict for Frank English | Notes |
+| Frank Korean piece | Verdict for Hey English | Notes |
 | --- | --- | --- |
 | Hugo + Hextra, GitHub Pages workflow, pinned action SHAs | **Reuse as is** | Copy the config, bump nothing. |
 | `DESIGN.md` tokens, `site.css` (1.2k lines), Instrument Serif + Figtree | **Reuse, retune** | Drop Noto Sans KR (saves two large fonts). Re-tune measure and story size for Latin text. |
@@ -236,7 +236,7 @@ Front matter keeps Frank Korean's fields (`title`, `description`, `weight`, `seq
 
 ### 5.1 Direction of the languages
 
-Frank Korean: base EN, add-on PT-BR. Frank English: **base PT-BR**, English is the target text in both modes.
+Frank Korean: base EN, add-on PT-BR. Hey English: **base PT-BR**, English is the target text in both modes.
 
 - Lesson prose, popup glosses and UI strings are authored in PT-BR.
 - `hugo.toml`: `defaultContentLanguage = "pt-br"`, `contentDir = "content"`. A second `en` language with `contentDir = "content-en"` is reserved but empty in v1.
@@ -292,7 +292,7 @@ CC BY-SA sources require an attribution page and share-alike on the derived data
 
 Keep the Frank Korean runtime exactly: Sherpa-ONNX locally, ffmpeg to 40 kbps mono MP3, pack/index files, content-addressed passages. Change only the voice:
 
-- **Voice**: Kokoro int8 en v0.19, speaker 0, speed 0.85, via `sherpa-onnx==1.12.29`. Listening order was Kokoro, then Lessac, then LJ Speech, for words and for sentences. Lessac stays a local reference and is not published. The Kokoro weights are Apache-2.0; a clear grant to redistribute the generated clips is still missing, and the credits page names the model.
+- **Voice**: Piper `en_US-ljspeech-medium` at speed 0.80, via `sherpa-onnx==1.12.29`. LJ Speech replaces Lessac. The training recordings are public domain, so the generated clips can be published. Cite Keith Ito and Linda Johnson. Kokoro 0.85 won the listening test and stays out of the published site while a clear grant to redistribute its generated audio is missing.
 - **Pace**: 0.85. Keep the 0.075 s head and 0.27 s tail padding and the 0.35 s inter-paragraph pause.
 - **Isolated short words**: keep the existing "repeat if too short or silent" retry logic.
 - **Optional later**: a second "natural pace" pack set, doubling the audio size.
@@ -505,7 +505,7 @@ New or changed invariants in `tests/test_site.py` and `lint-content.py`:
 ## 10. Open questions for you
 
 1. Confirm A1–A6, especially: PT-BR-first and CEFR A1–B2.
-2. Name and domain (`Frank English` / `english.akitaonrails.com`?).
+2. Name and domain (`Hey English` / `english.akitaonrails.com`?).
 3. Do you want English-immersion mode in v1 or after?
 4. Is Brazilian folklore retold in English in scope for B1, or only public-domain Western tales?
 5. Who does the native review of glosses and hints (you, a friend, a paid reviewer)?
@@ -527,8 +527,8 @@ Started 2026-12-13. Audio generation and playback stay on the Frank Korean path:
 | Wiktionary / kaikki.org | Inflections and part of speech. | Dual-licensed CC BY-SA 4.0 and GFDL; reuse under CC BY-SA 4.0. Do not copy Wiktionary definitions into lesson prose. Keep the derived form table in its own attributed file. |
 | Tatoeba eng–por | Example sentences. | CC BY 2.0 FR. Attribute by sentence URL or author list, and mark edits. Keep examples out of the CC BY-SA form table. |
 | Piper `en_US-ljspeech-medium` | Generate and publish clips. | The maintainer stated this voice was trained from scratch on LJ Speech, which is public domain (OHF-Voice/piper1-gpl#355). Cite Keith Ito and Linda Johnson. |
-| Piper `en_US-lessac-medium` | Local listening only. | The Lessac / Blizzard 2013 recordings are non-commercial research data. Do not publish these clips. |
-| Kokoro 82M int8 en v0.19 | Chosen voice. Generate and publish the clips. | Weights in the archive are Apache-2.0. Training used closed-model synthetic speech plus some CC BY audio. A clear grant to redistribute generated audio is still missing; name Kokoro on the credits page. |
+| Piper `en_US-lessac-medium` | Do not use. | Removed after the Blizzard 2013 license review. LJ Speech replaces it. |
+| Kokoro 82M int8 en v0.19 | Listening reference only. | Weights in the archive are Apache-2.0. A clear grant to redistribute generated audio is still missing, so the clips stay out of the published site. |
 
 Sherpa-ONNX 2.x ignores the bundled `espeak-ng-data` directory. The bake-off and the future generator pin `sherpa-onnx==1.12.29`, the same release Frank Korean uses.
 
@@ -555,18 +555,28 @@ The same 30 words and 5 sentences were synthesized at the Frank Korean padding a
 
 | Set | Pace | Decision |
 | --- | --- | --- |
-| Kokoro int8, speaker 0 of 11 | 0.85 | Use this voice |
-| Lessac medium | 0.85 | Second place. Do not publish. The folder is gitignored. |
-| LJ Speech medium | 0.80 and 1.00 | Third place. Not used. |
+| Kokoro int8, speaker 0 of 11 | 0.85 | Preferred sound. Not published. |
+| Lessac medium | 0.85 | Removed. The samples and the generator entry are gone. |
+| LJ Speech medium | 0.80 and 1.00 | Published voice, at 0.80. |
 
-Phase 4 generates the library with Kokoro speaker 0 at speed 0.85. The other ten Kokoro speakers were not in the listening set.
+Phase 4 generates the library with LJ Speech medium at speed 0.80.
 
-## Appendix A: draft `AGENTS.md` for Frank English
+### Complaints about Kokoro and Lessac
+
+Checked on 2026-12-13 for bans, takedowns, and license complaints.
+
+Kokoro: no DMCA, ban, or "this got my channel in trouble" report turned up. The public record is unanswered GitHub questions asking the maintainers to confirm commercial use of a generated voice. A Reddit thread lists Kokoro as a local model whose Apache license allows selling the output, and the model card welcomes commercial deployment. One non-maintainer comment says the voices come from proprietary TTS. That is a suspicion, not a reported incident. Kokoro stays the voice.
+
+Lessac: there is a direct license challenge. In September 2026 a commercial reading app asked the Piper project about lessac-derived voices. The maintainer answered that Piper has no permission from Lessac Technologies or CSTR, and Piper's licensing note says the Blizzard 2013 terms exclude commercial use of the resulting synthesis.
+
+Lessac was then removed. LJ Speech medium replaces it as the voice the site can publish.
+
+## Appendix A: draft `AGENTS.md` for Hey English
 
 Adapted one-for-one from Frank Korean's rules.
 
 ```markdown
-# Frank English
+# Hey English
 
 Use an ear-first pronunciation style in lessons and vocabulary popups. Prefer a
 short sound hint written for Portuguese readers, such as **háus** for **house**.

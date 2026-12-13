@@ -1,0 +1,1 @@
+Piper LJ Speech medium at 0.80. Public-domain LJ Speech. This is the published voice.

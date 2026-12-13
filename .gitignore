@@ -1,7 +1,11 @@
+/public/
+/resources/_gen/
+/.hugo_build.lock
+__pycache__/
 spikes/pronunciation/cmudict.dict
 spikes/tts/.venv/
 spikes/tts/models/
+spikes/tts/samples/**/*.mp3
 spikes/annotation/hugo/public/
 spikes/annotation/hugo/resources/
 spikes/annotation/hugo/.hugo_build.lock
-spikes/tts/samples/lessac-0.85/

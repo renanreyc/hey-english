@@ -1,0 +1,12 @@
+<link rel="icon" href="{{ "mark.svg" | relURL }}" type="image/svg+xml">
+{{- $css := resources.Get "hey-english/site.css" | resources.Copy "site.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{- $scriptOptions := dict "format" "esm" "minify" true "charset" "utf8" }}
+{{- range slice "references.mjs" "browse.mjs" }}
+  {{- $script := resources.Get (printf "hey-english/%s" .) | js.Build (merge $scriptOptions (dict "targetPath" .)) | fingerprint }}
+<script type="module" src="{{ $script.RelPermalink }}"></script>
+{{- end }}
+{{- if .IsHome }}
+  {{- $featured := resources.Get "hey-english/featured-story.mjs" | js.Build (merge $scriptOptions (dict "targetPath" "featured-story.mjs")) | fingerprint }}
+<script type="module" src="{{ $featured.RelPermalink }}"></script>
+{{- end }}
