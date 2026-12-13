@@ -1,0 +1,1 @@
+Kokoro int8 en v0.19, speaker 0, speed 0.85. Weights are Apache-2.0. Generated-audio rights are not explicit.

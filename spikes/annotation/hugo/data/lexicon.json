@@ -1,0 +1,281 @@
+{
+  "forms": {
+    "a": [
+      "a#1"
+    ],
+    "about": [
+      "about#1"
+    ],
+    "again": [
+      "again#1"
+    ],
+    "and": [
+      "and#1"
+    ],
+    "are": [
+      "are#1"
+    ],
+    "at": [
+      "at#1"
+    ],
+    "back": [
+      "back#adv",
+      "back#noun"
+    ],
+    "bird": [
+      "bird#1"
+    ],
+    "but": [
+      "but#1"
+    ],
+    "can": [
+      "can#modal",
+      "can#noun"
+    ],
+    "can't": [
+      "can#modal"
+    ],
+    "close": [
+      "close#adj",
+      "close#verb"
+    ],
+    "could": [
+      "could#1"
+    ],
+    "day": [
+      "day#1"
+    ],
+    "did": [
+      "did#1"
+    ],
+    "do": [
+      "do#1"
+    ],
+    "don't": [
+      "do#1"
+    ],
+    "down": [
+      "down#1"
+    ],
+    "for": [
+      "for#1"
+    ],
+    "fox": [
+      "fox#1"
+    ],
+    "from": [
+      "from#1"
+    ],
+    "get": [
+      "get#1"
+    ],
+    "give": [
+      "give#1"
+    ],
+    "good": [
+      "good#adj",
+      "good#noun"
+    ],
+    "grapes": [
+      "grapes#1"
+    ],
+    "he": [
+      "he#1"
+    ],
+    "head": [
+      "head#1"
+    ],
+    "high": [
+      "high#1"
+    ],
+    "him": [
+      "him#1"
+    ],
+    "his": [
+      "his#1"
+    ],
+    "home": [
+      "home#1"
+    ],
+    "hot": [
+      "hot#1"
+    ],
+    "hungry": [
+      "hungry#1"
+    ],
+    "i": [
+      "i#1"
+    ],
+    "it's": [
+      "it#1"
+    ],
+    "jumped": [
+      "jumped#1"
+    ],
+    "known": [
+      "known#1"
+    ],
+    "last": [
+      "last#adj",
+      "last#verb"
+    ],
+    "left": [
+      "leave#1",
+      "left#1"
+    ],
+    "like": [
+      "like#verb",
+      "like#prep"
+    ],
+    "long": [
+      "long#1"
+    ],
+    "look": [
+      "look#1"
+    ],
+    "looked": [
+      "looked#1"
+    ],
+    "not": [
+      "not#1"
+    ],
+    "on": [
+      "on#1"
+    ],
+    "one": [
+      "one#1"
+    ],
+    "past": [
+      "past#1"
+    ],
+    "pretend": [
+      "pretend#1"
+    ],
+    "reach": [
+      "reach#1"
+    ],
+    "real": [
+      "real#1"
+    ],
+    "said": [
+      "said#1"
+    ],
+    "sat": [
+      "sat#1"
+    ],
+    "saw": [
+      "see#past",
+      "saw#noun"
+    ],
+    "shook": [
+      "shook#1"
+    ],
+    "some": [
+      "some#1"
+    ],
+    "sour": [
+      "sour#1"
+    ],
+    "stay": [
+      "stay#1"
+    ],
+    "still": [
+      "still#1"
+    ],
+    "stood": [
+      "stood#1"
+    ],
+    "story": [
+      "story#1"
+    ],
+    "sweet": [
+      "sweet#1"
+    ],
+    "tale": [
+      "tale#1"
+    ],
+    "that": [
+      "that#1"
+    ],
+    "the": [
+      "the#1"
+    ],
+    "them": [
+      "them#1"
+    ],
+    "then": [
+      "then#1"
+    ],
+    "there": [
+      "there#1"
+    ],
+    "these": [
+      "these#1"
+    ],
+    "they": [
+      "they#1"
+    ],
+    "this": [
+      "this#1"
+    ],
+    "those": [
+      "those#1"
+    ],
+    "thought": [
+      "thought#1"
+    ],
+    "time": [
+      "time#1"
+    ],
+    "told": [
+      "told#1"
+    ],
+    "too": [
+      "too#1"
+    ],
+    "top": [
+      "top#1"
+    ],
+    "tree": [
+      "tree#1"
+    ],
+    "up": [
+      "up#1"
+    ],
+    "vine": [
+      "vine#1"
+    ],
+    "walked": [
+      "walked#1"
+    ],
+    "want": [
+      "want#1"
+    ],
+    "was": [
+      "was#1"
+    ],
+    "well": [
+      "well#1"
+    ],
+    "went": [
+      "went#1"
+    ],
+    "were": [
+      "were#1"
+    ],
+    "will": [
+      "will#1"
+    ]
+  },
+  "names": [
+    "aesop"
+  ],
+  "phrases": {
+    "at last": [
+      "at_last#1"
+    ],
+    "give up": [
+      "give_up#1"
+    ]
+  }
+}

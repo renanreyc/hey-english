@@ -1,0 +1,3 @@
+baseURL = 'http://localhost/'
+title = 'Annotation spike'
+disableKinds = ['home', 'taxonomy', 'term', 'RSS', 'sitemap', 'robotsTXT', 'section']

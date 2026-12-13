@@ -1,0 +1,52 @@
+{{- $lex := hugo.Data.lexicon -}}
+{{- $text := replace . "%%PROBES%%" " " | lower -}}
+{{- $text = replace $text "’" "'" -}}
+{{- $text = replace $text "“" "" -}}
+{{- $text = replace $text "”" "" -}}
+{{- $text = replace $text "\"" "" -}}
+{{- $text = replaceRE "[^a-z0-9'\\-\\s]" " " $text -}}
+{{- $text = replaceRE "\\s+" " " $text -}}
+{{- $text = trim $text " " -}}
+{{- $words := split $text " " -}}
+{{- $rows := slice -}}
+{{- $skip := 0 -}}
+{{- range $i, $token := $words -}}
+  {{- if gt $skip 0 -}}
+    {{- $skip = sub $skip 1 -}}
+  {{- else -}}
+    {{- $next := "" -}}
+    {{- if lt (add $i 1) (len $words) -}}
+      {{- $next = index $words (add $i 1) -}}
+    {{- end -}}
+    {{- $pair := printf "%s %s" $token $next -}}
+    {{- $phrase := index $lex.phrases $pair -}}
+    {{- if $phrase -}}
+      {{- $rows = $rows | append (printf "%s\tphrase\t%s" $pair (delimit $phrase "|")) -}}
+      {{- $skip = 1 -}}
+    {{- else if in $lex.names $token -}}
+      {{- $rows = $rows | append (printf "%s\tname\t%s" $token $token) -}}
+    {{- else -}}
+      {{- $parts := slice $token -}}
+      {{- $direct := index $lex.forms $token -}}
+      {{- if and (in $token "-") (not $direct) -}}
+        {{- $parts = split $token "-" -}}
+      {{- end -}}
+      {{- range $parts -}}
+        {{- $part := . -}}
+        {{- $hit := index $lex.forms $part -}}
+        {{- if and (not $hit) (hasSuffix $part "'s") -}}
+          {{- $part = strings.TrimSuffix "'s" $part -}}
+          {{- $hit = index $lex.forms $part -}}
+        {{- end -}}
+        {{- if not $hit -}}
+          {{- $rows = $rows | append (printf "%s\tunknown\t" $part) -}}
+        {{- else if gt (len $hit) 1 -}}
+          {{- $rows = $rows | append (printf "%s\tambiguous\t%s" $part (delimit $hit "|")) -}}
+        {{- else -}}
+          {{- $rows = $rows | append (printf "%s\tknown\t%s" $part (index $hit 0)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return delimit $rows "\n" -}}

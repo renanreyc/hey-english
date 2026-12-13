@@ -1,0 +1,7 @@
+spikes/pronunciation/cmudict.dict
+spikes/tts/.venv/
+spikes/tts/models/
+spikes/annotation/hugo/public/
+spikes/annotation/hugo/resources/
+spikes/annotation/hugo/.hugo_build.lock
+spikes/tts/samples/lessac-0.85/
