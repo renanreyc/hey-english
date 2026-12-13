@@ -1,4 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img">
-  <rect width="800" height="640" fill="#e4eddd"/>
-  <text x="70" y="360" fill="#315841" font-family="Georgia, serif" font-size="180">Aa</text>
+  <rect width="800" height="640" fill="#f7f1e3"/>
+  <rect width="800" height="330" fill="#e2e7f1"/>
+  <circle cx="600" cy="170" r="92" fill="#e0a526"/>
+  <path d="M0 330 230 170 400 300 520 230 800 410V640H0z" fill="#1f3b73"/>
+  <path d="M0 420Q200 340 400 410T800 400V640H0z" fill="#b22234"/>
+  <g fill="none" stroke="#f7f1e3" stroke-width="22" stroke-linecap="square">
+    <path d="M110 470v110M200 470v110M110 525h90"/>
+    <path d="M300 520v60"/>
+  </g>
+  <circle cx="300" cy="480" r="13" fill="#f7f1e3"/>
+  <g fill="#e0a526"><path d="m150 70 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"/><path d="m250 110 5 11 12 1-9 8 2 12-10-6-10 6 2-12-9-8 12-1z"/><path d="m80 150 5 11 12 1-9 8 2 12-10-6-10 6 2-12-9-8 12-1z"/></g>
 </svg>
