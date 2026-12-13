@@ -612,6 +612,198 @@
         "tree"
       ]
     ],
+    "one#1": [
+      [
+        "I see one fox.",
+        "Eu vejo uma raposa.",
+        "one"
+      ],
+      [
+        "One sheep is on the ship.",
+        "Uma ovelha está no navio.",
+        "one"
+      ]
+    ],
+    "two#1": [
+      [
+        "I see two sheep.",
+        "Eu vejo duas ovelhas.",
+        "two"
+      ],
+      [
+        "Two grapes are on the tree.",
+        "Duas uvas estão na árvore.",
+        "two"
+      ]
+    ],
+    "three#1": [
+      [
+        "She sees three grapes.",
+        "Ela vê três uvas.",
+        "three"
+      ],
+      [
+        "Three sheep are high.",
+        "Três ovelhas estão no alto.",
+        "three"
+      ]
+    ],
+    "four#1": [
+      [
+        "He sees four trees.",
+        "Ele vê quatro árvores.",
+        "four"
+      ],
+      [
+        "I see four ships.",
+        "Eu vejo quatro navios.",
+        "four"
+      ]
+    ],
+    "five#1": [
+      [
+        "I see five ships.",
+        "Eu vejo cinco navios.",
+        "five"
+      ],
+      [
+        "Five grapes are sweet.",
+        "Cinco uvas são doces.",
+        "five"
+      ]
+    ],
+    "six#1": [
+      [
+        "The fox sees six grapes.",
+        "A raposa vê seis uvas.",
+        "six"
+      ],
+      [
+        "Six sheep are on the ship.",
+        "Seis ovelhas estão no navio.",
+        "six"
+      ]
+    ],
+    "seven#1": [
+      [
+        "I see seven trees.",
+        "Eu vejo sete árvores.",
+        "seven"
+      ],
+      [
+        "Seven grapes are sweet.",
+        "Sete uvas são doces.",
+        "seven"
+      ]
+    ],
+    "eight#1": [
+      [
+        "She sees eight sheep.",
+        "Ela vê oito ovelhas.",
+        "eight"
+      ],
+      [
+        "I see eight ships.",
+        "Eu vejo oito navios.",
+        "eight"
+      ]
+    ],
+    "nine#1": [
+      [
+        "He sees nine ships.",
+        "Ele vê nove navios.",
+        "nine"
+      ],
+      [
+        "Nine grapes are sweet.",
+        "Nove uvas são doces.",
+        "nine"
+      ]
+    ],
+    "ten#1": [
+      [
+        "I see ten grapes.",
+        "Eu vejo dez uvas.",
+        "ten"
+      ],
+      [
+        "Ten sheep are on the ship.",
+        "Dez ovelhas estão no navio.",
+        "ten"
+      ]
+    ],
+    "red#1": [
+      [
+        "The bag is red.",
+        "A bolsa é vermelha.",
+        "red"
+      ],
+      [
+        "This house is red.",
+        "Esta casa é vermelha.",
+        "red"
+      ]
+    ],
+    "blue#1": [
+      [
+        "The ship is blue.",
+        "O navio é azul.",
+        "blue"
+      ],
+      [
+        "The water is blue.",
+        "A água é azul.",
+        "blue"
+      ]
+    ],
+    "yellow#1": [
+      [
+        "The house is yellow.",
+        "A casa é amarela.",
+        "yellow"
+      ],
+      [
+        "The grapes are yellow.",
+        "As uvas são amarelas.",
+        "yellow"
+      ]
+    ],
+    "green#1": [
+      [
+        "The tree is green.",
+        "A árvore é verde.",
+        "green"
+      ],
+      [
+        "The grapes are green.",
+        "As uvas são verdes.",
+        "green"
+      ]
+    ],
+    "black#1": [
+      [
+        "The bag is black.",
+        "A bolsa é preta.",
+        "black"
+      ],
+      [
+        "This ship is black.",
+        "Este navio é preto.",
+        "black"
+      ]
+    ],
+    "white#1": [
+      [
+        "The house is white.",
+        "A casa é branca.",
+        "white"
+      ],
+      [
+        "The sheep is white.",
+        "A ovelha é branca.",
+        "white"
+      ]
+    ],
     "good_morning#1": [
       [
         "Good morning.",

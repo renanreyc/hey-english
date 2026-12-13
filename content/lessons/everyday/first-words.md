@@ -2,7 +2,7 @@
 title: Primeiras palavras
 description: Palavras curtas que voltam na primeira história.
 weight: 1
-sequence: 3
+sequence: 4
 ---
 
 Leia a palavra em inglês primeiro. Toque para ouvir e ver o sentido. Cubra o português, diga a palavra e só então confira.

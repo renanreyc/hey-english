@@ -1,6 +1,6 @@
 # Hey English: architecture and development plan
 
-Status: Phases 0–6 are in the working tree. The vertical slice is two sound lessons, first words, greetings, and *The Fox and the Grapes*, with LJ Speech audio. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`. Phase 7, content at scale, has not started.
+Status: Phases 0–6 are in the working tree, and Phase 7 M1 has started. The slice is the sounds track through endings, everyday through numbers, colors, and questions, and *The Fox and the Grapes*, with LJ Speech audio. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`. Places, travel, and the story sets have not started.
 
 Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
@@ -583,6 +583,15 @@ Sections 4 and 6 describe the plan. Where the build differs, this log is the rec
 - **Pronunciation checks.** `tests/pronunciation.test.mjs` reads the approved 100-word table in `spikes/pronunciation/review.md` and requires the same spelling. It also checks that no hint grows a vowel after a final consonant.
 - **Content checks.** `scripts/lint_content.py` checks that generated data is current, every line tokenizes, scenes have matching English and Portuguese line counts, stories declare a known band, a matching CEFR level and a story-context note, and at least 95% of a story's words sit inside its band. Lexicon example sentences are plain text, so they are not required to tokenize.
 - **Deploy.** GitHub Pages uses the GitHub Actions source. The workflow runs the Node tests, `hugo --minify --panicOnWarning`, then the Python tests.
+
+## Phase 7 log
+
+M1 started with four pages, still inside the words the learner has already met.
+
+- **Terminações** teaches *-s* and *-ed* with words from the first story.
+- **Números** adds one through ten. **Cores** adds red, blue, yellow, green, black, and white. Each new sense has two lexicon sentences, and those sentences only use words already in the lexicon.
+- **Ser, estar e perguntar** adds no new lemma. *am* is a form of *be*, and *trees* and *ships* are forms of words the learner already has.
+- Reading order is letters, th, endings, first words, greetings, numbers, colors, questions.
 
 ## Appendix A: draft `AGENTS.md` for Hey English
 

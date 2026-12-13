@@ -25,7 +25,39 @@
     "can-tree": ["A can is on the tree.", "Uma lata está na árvore."],
     "tree-high": ["The tree is high.", "A árvore é alta."],
     "some-sweet": ["Some grapes are sweet.", "Algumas uvas são doces."],
-    "water-house": ["The water is in the house.", "A água está na casa."]
+    "water-house": ["The water is in the house.", "A água está na casa."],
+    "one-fox": ["I see one fox.", "Eu vejo uma raposa."],
+    "one-sheep": ["One sheep is on the ship.", "Uma ovelha está no navio."],
+    "two-sheep": ["I see two sheep.", "Eu vejo duas ovelhas."],
+    "two-grapes": ["Two grapes are on the tree.", "Duas uvas estão na árvore."],
+    "three-grapes": ["She sees three grapes.", "Ela vê três uvas."],
+    "three-sheep": ["Three sheep are high.", "Três ovelhas estão no alto."],
+    "four-trees": ["He sees four trees.", "Ele vê quatro árvores."],
+    "four-ships": ["I see four ships.", "Eu vejo quatro navios."],
+    "five-ships": ["I see five ships.", "Eu vejo cinco navios."],
+    "five-grapes": ["Five grapes are sweet.", "Cinco uvas são doces."],
+    "six-grapes": ["The fox sees six grapes.", "A raposa vê seis uvas."],
+    "six-sheep": ["Six sheep are on the ship.", "Seis ovelhas estão no navio."],
+    "seven-trees": ["I see seven trees.", "Eu vejo sete árvores."],
+    "seven-grapes": ["Seven grapes are sweet.", "Sete uvas são doces."],
+    "eight-sheep": ["She sees eight sheep.", "Ela vê oito ovelhas."],
+    "eight-ships": ["I see eight ships.", "Eu vejo oito navios."],
+    "nine-ships": ["He sees nine ships.", "Ele vê nove navios."],
+    "nine-grapes": ["Nine grapes are sweet.", "Nove uvas são doces."],
+    "ten-grapes": ["I see ten grapes.", "Eu vejo dez uvas."],
+    "ten-sheep": ["Ten sheep are on the ship.", "Dez ovelhas estão no navio."],
+    "bag-red": ["The bag is red.", "A bolsa é vermelha."],
+    "house-red": ["This house is red.", "Esta casa é vermelha."],
+    "ship-blue": ["The ship is blue.", "O navio é azul."],
+    "water-blue": ["The water is blue.", "A água é azul."],
+    "house-yellow": ["The house is yellow.", "A casa é amarela."],
+    "grapes-yellow": ["The grapes are yellow.", "As uvas são amarelas."],
+    "tree-green": ["The tree is green.", "A árvore é verde."],
+    "grapes-green": ["The grapes are green.", "As uvas são verdes."],
+    "bag-black": ["The bag is black.", "A bolsa é preta."],
+    "ship-black": ["This ship is black.", "Este navio é preto."],
+    "house-white": ["The house is white.", "A casa é branca."],
+    "sheep-white": ["The sheep is white.", "A ovelha é branca."]
   },
   "words": {
     "a": {
@@ -129,7 +161,7 @@
     },
     "be": {
       "pos": "verb", "cefr": "A1", "ipa": "bi",
-      "senses": [{"id": "be#1", "pt": "ser, estar", "en": "to exist or to have a quality", "forms": ["be", "is", "are"], "examples": ["grapes-high", "think-fox"]}]
+      "senses": [{"id": "be#1", "pt": "ser, estar", "en": "to exist or to have a quality", "forms": ["be", "is", "are", "am"], "examples": ["grapes-high", "think-fox"]}]
     },
     "too": {
       "pos": "adverb", "cefr": "A1", "ipa": "tu",
@@ -149,7 +181,7 @@
     },
     "ship": {
       "pos": "noun", "cefr": "A1", "ipa": "ʃɪp",
-      "senses": [{"id": "ship#1", "pt": "navio", "en": "a large boat", "examples": ["sheep-ship", "bag-ship"]}]
+      "senses": [{"id": "ship#1", "pt": "navio", "en": "a large boat", "forms": ["ship", "ships"], "examples": ["sheep-ship", "bag-ship"]}]
     },
     "sheep": {
       "pos": "noun", "cefr": "A1", "ipa": "ʃip",
@@ -229,7 +261,71 @@
     },
     "tree": {
       "pos": "noun", "cefr": "A1", "ipa": "tri",
-      "senses": [{"id": "tree#1", "pt": "árvore", "en": "a tall plant with a trunk", "examples": ["tree-high", "can-tree"]}]
+      "senses": [{"id": "tree#1", "pt": "árvore", "en": "a tall plant with a trunk", "forms": ["tree", "trees"], "examples": ["tree-high", "can-tree"]}]
+    },
+    "one": {
+      "pos": "numeral", "cefr": "A1", "ipa": "wʌn",
+      "senses": [{"id": "one#1", "pt": "um, uma", "en": "the number 1", "examples": ["one-fox", "one-sheep"]}]
+    },
+    "two": {
+      "pos": "numeral", "cefr": "A1", "ipa": "tu",
+      "senses": [{"id": "two#1", "pt": "dois, duas", "en": "the number 2", "examples": ["two-sheep", "two-grapes"]}]
+    },
+    "three": {
+      "pos": "numeral", "cefr": "A1", "ipa": "θri",
+      "senses": [{"id": "three#1", "pt": "três", "en": "the number 3", "examples": ["three-grapes", "three-sheep"]}]
+    },
+    "four": {
+      "pos": "numeral", "cefr": "A1", "ipa": "fɔr",
+      "senses": [{"id": "four#1", "pt": "quatro", "en": "the number 4", "examples": ["four-trees", "four-ships"]}]
+    },
+    "five": {
+      "pos": "numeral", "cefr": "A1", "ipa": "faɪv",
+      "senses": [{"id": "five#1", "pt": "cinco", "en": "the number 5", "examples": ["five-ships", "five-grapes"]}]
+    },
+    "six": {
+      "pos": "numeral", "cefr": "A1", "ipa": "sɪks",
+      "senses": [{"id": "six#1", "pt": "seis", "en": "the number 6", "examples": ["six-grapes", "six-sheep"]}]
+    },
+    "seven": {
+      "pos": "numeral", "cefr": "A1", "ipa": "ˈsɛvən",
+      "senses": [{"id": "seven#1", "pt": "sete", "en": "the number 7", "examples": ["seven-trees", "seven-grapes"]}]
+    },
+    "eight": {
+      "pos": "numeral", "cefr": "A1", "ipa": "eɪt",
+      "senses": [{"id": "eight#1", "pt": "oito", "en": "the number 8", "examples": ["eight-sheep", "eight-ships"]}]
+    },
+    "nine": {
+      "pos": "numeral", "cefr": "A1", "ipa": "naɪn",
+      "senses": [{"id": "nine#1", "pt": "nove", "en": "the number 9", "examples": ["nine-ships", "nine-grapes"]}]
+    },
+    "ten": {
+      "pos": "numeral", "cefr": "A1", "ipa": "tɛn",
+      "senses": [{"id": "ten#1", "pt": "dez", "en": "the number 10", "examples": ["ten-grapes", "ten-sheep"]}]
+    },
+    "red": {
+      "pos": "adjective", "cefr": "A1", "ipa": "rɛd",
+      "senses": [{"id": "red#1", "pt": "vermelho", "en": "the color of blood", "examples": ["bag-red", "house-red"]}]
+    },
+    "blue": {
+      "pos": "adjective", "cefr": "A1", "ipa": "blu",
+      "senses": [{"id": "blue#1", "pt": "azul", "en": "the color of a clear sky", "examples": ["ship-blue", "water-blue"]}]
+    },
+    "yellow": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ˈjɛloʊ",
+      "senses": [{"id": "yellow#1", "pt": "amarelo", "en": "the color of a lemon", "examples": ["house-yellow", "grapes-yellow"]}]
+    },
+    "green": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ɡrin",
+      "senses": [{"id": "green#1", "pt": "verde", "en": "the color of grass", "examples": ["tree-green", "grapes-green"]}]
+    },
+    "black": {
+      "pos": "adjective", "cefr": "A1", "ipa": "blæk",
+      "senses": [{"id": "black#1", "pt": "preto", "en": "the darkest color", "examples": ["bag-black", "ship-black"]}]
+    },
+    "white": {
+      "pos": "adjective", "cefr": "A1", "ipa": "waɪt",
+      "senses": [{"id": "white#1", "pt": "branco", "en": "the color of snow", "examples": ["house-white", "sheep-white"]}]
     }
   },
   "phrases": {

@@ -2,7 +2,7 @@
 title: Cumprimentos
 description: Olá, bom dia, obrigado e o seu nome.
 weight: 2
-sequence: 4
+sequence: 5
 ---
 
 Diga a frase em voz alta antes de abrir a tradução.

@@ -6,6 +6,9 @@
     "again": [
       "again#1"
     ],
+    "am": [
+      "be#1"
+    ],
     "and": [
       "and#1"
     ],
@@ -27,6 +30,12 @@
     "be": [
       "be#1"
     ],
+    "black": [
+      "black#1"
+    ],
+    "blue": [
+      "blue#1"
+    ],
     "but": [
       "but#1"
     ],
@@ -37,8 +46,17 @@
     "cannot": [
       "can#modal"
     ],
+    "eight": [
+      "eight#1"
+    ],
+    "five": [
+      "five#1"
+    ],
     "for": [
       "for#1"
+    ],
+    "four": [
+      "four#1"
     ],
     "fox": [
       "fox#1"
@@ -51,6 +69,9 @@
     ],
     "grapes": [
       "grape#1"
+    ],
+    "green": [
+      "green#1"
     ],
     "he": [
       "he#1"
@@ -94,11 +115,20 @@
     "name": [
       "name#1"
     ],
+    "nine": [
+      "nine#1"
+    ],
     "on": [
       "on#1"
     ],
+    "one": [
+      "one#1"
+    ],
     "reach": [
       "reach#1"
+    ],
+    "red": [
+      "red#1"
     ],
     "say": [
       "say#1"
@@ -112,6 +142,9 @@
     "sees": [
       "see#1"
     ],
+    "seven": [
+      "seven#1"
+    ],
     "she": [
       "she#1"
     ],
@@ -121,6 +154,12 @@
     "ship": [
       "ship#1"
     ],
+    "ships": [
+      "ship#1"
+    ],
+    "six": [
+      "six#1"
+    ],
     "some": [
       "some#1"
     ],
@@ -129,6 +168,9 @@
     ],
     "sweet": [
       "sweet#1"
+    ],
+    "ten": [
+      "ten#1"
     ],
     "thank": [
       "thank#1"
@@ -151,10 +193,16 @@
     "this": [
       "this#1"
     ],
+    "three": [
+      "three#1"
+    ],
     "too": [
       "too#1"
     ],
     "tree": [
+      "tree#1"
+    ],
+    "trees": [
       "tree#1"
     ],
     "tries": [
@@ -162,6 +210,9 @@
     ],
     "try": [
       "try#1"
+    ],
+    "two": [
+      "two#1"
     ],
     "vine": [
       "vine#1"
@@ -177,6 +228,12 @@
     ],
     "what": [
       "what#1"
+    ],
+    "white": [
+      "white#1"
+    ],
+    "yellow": [
+      "yellow#1"
     ],
     "you": [
       "you#1"
@@ -258,6 +315,22 @@
       "pos": "verb",
       "pt": "ser, estar"
     },
+    "black#1": {
+      "cefr": "A1",
+      "en": "the darkest color",
+      "ipa": "blæk",
+      "lemma": "black",
+      "pos": "adjective",
+      "pt": "preto"
+    },
+    "blue#1": {
+      "cefr": "A1",
+      "en": "the color of a clear sky",
+      "ipa": "blu",
+      "lemma": "blue",
+      "pos": "adjective",
+      "pt": "azul"
+    },
     "but#1": {
       "cefr": "A1",
       "en": "however",
@@ -282,6 +355,22 @@
       "pos": "verb",
       "pt": "lata"
     },
+    "eight#1": {
+      "cefr": "A1",
+      "en": "the number 8",
+      "ipa": "eɪt",
+      "lemma": "eight",
+      "pos": "numeral",
+      "pt": "oito"
+    },
+    "five#1": {
+      "cefr": "A1",
+      "en": "the number 5",
+      "ipa": "faɪv",
+      "lemma": "five",
+      "pos": "numeral",
+      "pt": "cinco"
+    },
     "for#1": {
       "cefr": "A1",
       "en": "meant for someone or something",
@@ -289,6 +378,14 @@
       "lemma": "for",
       "pos": "preposition",
       "pt": "para, por"
+    },
+    "four#1": {
+      "cefr": "A1",
+      "en": "the number 4",
+      "ipa": "fɔr",
+      "lemma": "four",
+      "pos": "numeral",
+      "pt": "quatro"
     },
     "fox#1": {
       "cefr": "A1",
@@ -321,6 +418,14 @@
       "lemma": "grape",
       "pos": "noun",
       "pt": "uva"
+    },
+    "green#1": {
+      "cefr": "A1",
+      "en": "the color of grass",
+      "ipa": "ɡrin",
+      "lemma": "green",
+      "pos": "adjective",
+      "pt": "verde"
     },
     "he#1": {
       "cefr": "A1",
@@ -410,6 +515,14 @@
       "pos": "noun",
       "pt": "nome"
     },
+    "nine#1": {
+      "cefr": "A1",
+      "en": "the number 9",
+      "ipa": "naɪn",
+      "lemma": "nine",
+      "pos": "numeral",
+      "pt": "nove"
+    },
     "on#1": {
       "cefr": "A1",
       "en": "touching a surface",
@@ -418,6 +531,14 @@
       "pos": "preposition",
       "pt": "em, sobre"
     },
+    "one#1": {
+      "cefr": "A1",
+      "en": "the number 1",
+      "ipa": "wʌn",
+      "lemma": "one",
+      "pos": "numeral",
+      "pt": "um, uma"
+    },
     "reach#1": {
       "cefr": "A1",
       "en": "to get to something with the hand",
@@ -425,6 +546,14 @@
       "lemma": "reach",
       "pos": "verb",
       "pt": "alcançar"
+    },
+    "red#1": {
+      "cefr": "A1",
+      "en": "the color of blood",
+      "ipa": "rɛd",
+      "lemma": "red",
+      "pos": "adjective",
+      "pt": "vermelho"
     },
     "say#1": {
       "cefr": "A1",
@@ -441,6 +570,14 @@
       "lemma": "see",
       "pos": "verb",
       "pt": "ver"
+    },
+    "seven#1": {
+      "cefr": "A1",
+      "en": "the number 7",
+      "ipa": "ˈsɛvən",
+      "lemma": "seven",
+      "pos": "numeral",
+      "pt": "sete"
     },
     "she#1": {
       "cefr": "A1",
@@ -466,6 +603,14 @@
       "pos": "noun",
       "pt": "navio"
     },
+    "six#1": {
+      "cefr": "A1",
+      "en": "the number 6",
+      "ipa": "sɪks",
+      "lemma": "six",
+      "pos": "numeral",
+      "pt": "seis"
+    },
     "some#1": {
       "cefr": "A1",
       "en": "an unspecified amount",
@@ -489,6 +634,14 @@
       "lemma": "sweet",
       "pos": "adjective",
       "pt": "doce"
+    },
+    "ten#1": {
+      "cefr": "A1",
+      "en": "the number 10",
+      "ipa": "tɛn",
+      "lemma": "ten",
+      "pos": "numeral",
+      "pt": "dez"
     },
     "thank#1": {
       "cefr": "A1",
@@ -546,6 +699,14 @@
       "pos": "determiner",
       "pt": "este, isto"
     },
+    "three#1": {
+      "cefr": "A1",
+      "en": "the number 3",
+      "ipa": "θri",
+      "lemma": "three",
+      "pos": "numeral",
+      "pt": "três"
+    },
     "too#1": {
       "cefr": "A1",
       "en": "more than wanted",
@@ -569,6 +730,14 @@
       "lemma": "try",
       "pos": "verb",
       "pt": "tentar"
+    },
+    "two#1": {
+      "cefr": "A1",
+      "en": "the number 2",
+      "ipa": "tu",
+      "lemma": "two",
+      "pos": "numeral",
+      "pt": "dois, duas"
     },
     "vine#1": {
       "cefr": "A1",
@@ -601,6 +770,22 @@
       "lemma": "what",
       "pos": "pronoun",
       "pt": "o que, qual"
+    },
+    "white#1": {
+      "cefr": "A1",
+      "en": "the color of snow",
+      "ipa": "waɪt",
+      "lemma": "white",
+      "pos": "adjective",
+      "pt": "branco"
+    },
+    "yellow#1": {
+      "cefr": "A1",
+      "en": "the color of a lemon",
+      "ipa": "ˈjɛloʊ",
+      "lemma": "yellow",
+      "pos": "adjective",
+      "pt": "amarelo"
     },
     "you#1": {
       "cefr": "A1",
