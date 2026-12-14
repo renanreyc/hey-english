@@ -55,8 +55,10 @@ class Site(unittest.TestCase):
 
     def test_story_words_carry_senses_and_audio(self):
         story = (PUBLIC / "stories/fox-and-the-grapes/index.html").read_text(encoding="utf-8")
-        self.assertIn("data-sense=fox#1", story)
-        self.assertIn("data-sense=again_and_again#1", story)
+        self.assertTrue('data-sense="fox#1"' in story or "data-sense=fox#1" in story)
+        self.assertTrue(
+            'data-sense="again_and_again#1"' in story or "data-sense=again_and_again#1" in story
+        )
         self.assertIn("https://www.gutenberg.org/ebooks/21", story)
         word_index = PUBLIC / "audio/index.json"
         self.assertTrue(word_index.is_file(), "The committed speech packs are missing")

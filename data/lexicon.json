@@ -140,7 +140,58 @@
     "see-plane": ["I see one plane.", "Eu vejo um avião."],
     "on-plane": ["She is on the plane.", "Ela está no avião."],
     "eats-bread": ["She eats the bread.", "Ela come o pão."],
-    "eats-apple": ["He eats one apple.", "Ele come uma maçã."]
+    "eats-apple": ["He eats one apple.", "Ele come uma maçã."],
+    "big-lion": ["A big lion sees a mouse.", "Um leão grande vê um rato."],
+    "big-dog": ["The dog is big.", "O cachorro é grande."],
+    "small-mouse": ["A small mouse sees the lion.", "Um rato pequeno vê o leão."],
+    "small-bird": ["The bird is small.", "O pássaro é pequeno."],
+    "lion-tree": ["The lion is near the tree.", "O leão está perto da árvore."],
+    "mouse-house": ["The mouse is in the house.", "O rato está na casa."],
+    "crow-tree": ["A crow is on the tree.", "Um corvo está na árvore."],
+    "crow-cheese": ["The crow sees some cheese.", "O corvo vê um queijo."],
+    "cheese-down": ["Then the cheese is down.", "Então o queijo fica embaixo."],
+    "fox-eats-cheese": ["The fox eats the cheese.", "A raposa come o queijo."],
+    "crow-sings": ["The crow sings.", "O corvo canta."],
+    "fox-sing": ["The fox says sing.", "A raposa diz para cantar."],
+    "wolf-not-here": ["The wolf is not here.", "O lobo não está aqui."],
+    "duck-not-happy": ["The duck is not happy.", "O pato não está feliz."],
+    "little-girl": ["A little girl walks to a house.", "Uma menina pequena anda até uma casa."],
+    "wolf-sees-girl": ["A wolf sees the girl.", "Um lobo vê a menina."],
+    "boy-wolf": ["A boy says a wolf is here.", "Um menino diz que um lobo está aqui."],
+    "boy-runs": ["The boy runs to the man.", "O menino corre até o homem."],
+    "mother-house": ["Mother is in the house.", "A mãe está na casa."],
+    "girl-mother": ["The girl runs to Mother.", "A menina corre até a mãe."],
+    "man-runs": ["A man runs to the boy.", "Um homem corre até o menino."],
+    "man-not-here": ["The man is not here.", "O homem não está aqui."],
+    "man-old": ["The man is old.", "O homem é velho."],
+    "old-man": ["An old man is in the house.", "Um homem velho está na casa."],
+    "girl-runs": ["The girl runs to the house.", "A menina corre até a casa."],
+    "duck-water": ["A little duck is at the water.", "Um pato pequeno está na água."],
+    "duck-white": ["The duck is white.", "O pato é branco."],
+    "duck-ugly": ["The birds say the duck is ugly.", "Os pássaros dizem que o pato é feio."],
+    "duck-happy": ["The duck is happy.", "O pato está feliz."],
+    "night-long": ["The night is long.", "A noite é longa."],
+    "woods-night": ["The man is in the woods at night.", "O homem está no bosque à noite."],
+    "bird-woods": ["A bird is in the woods.", "Um pássaro está no bosque."],
+    "three-bears": ["Three bears come home.", "Três ursos voltam para casa."],
+    "little-bear": ["A little bear sees the girl.", "Um urso pequeno vê a menina."],
+    "man-river": ["The man walks to the river.", "O homem anda até o rio."],
+    "duck-river": ["A duck is at the river.", "Um pato está no rio."],
+    "sees-fire": ["The man sees the fire.", "O homem vê o fogo."],
+    "fire-long": ["The fire is long.", "O fogo é comprido."],
+    "one-leg": ["He is on one leg.", "Ele está em uma perna."],
+    "leg-red": ["One leg is red.", "Uma perna é vermelha."],
+    "shoe-strange": ["The shoe is strange.", "O sapato é estranho."],
+    "sees-shoe": ["He sees a shoe.", "Ele vê um sapato."],
+    "strange-door": ["She sees a strange door.", "Ela vê uma porta estranha."],
+    "house-quiet": ["The house is quiet.", "A casa está quieta."],
+    "night-quiet": ["The night is quiet.", "A noite está quieta."],
+    "house-dark": ["The house is dark.", "A casa está escura."],
+    "woods-dark": ["The woods are dark.", "O bosque está escuro."],
+    "finds-man": ["He finds the man.", "Ele acha o homem."],
+    "finds-door": ["She finds the door.", "Ela acha a porta."],
+    "sees-her": ["A man sees her.", "Um homem a vê."],
+    "her-mother": ["She walks to her mother.", "Ela anda até a mãe dela."]
   },
   "words": {
     "a": {
@@ -328,7 +379,7 @@
     },
     "help": {
       "pos": "verb", "cefr": "A1", "ipa": "hɛlp",
-      "senses": [{"id": "help#1", "pt": "ajudar", "en": "to make something easier for someone", "examples": ["can-help", "thank-you"]}]
+      "senses": [{"id": "help#1", "pt": "ajudar", "en": "to make something easier for someone", "forms": ["help", "helps"], "examples": ["can-help", "thank-you"]}]
     },
     "i": {
       "pos": "pronoun", "cefr": "A1", "ipa": "aɪ",
@@ -597,6 +648,134 @@
     "eat": {
       "pos": "verb", "cefr": "A1", "ipa": "it",
       "senses": [{"id": "eat#1", "pt": "comer", "en": "to take food", "forms": ["eat", "eats"], "examples": ["eats-bread", "eats-apple"]}]
+    },
+    "lion": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈlaɪən",
+      "senses": [{"id": "lion#1", "pt": "leão", "en": "a large wild cat", "examples": ["big-lion", "lion-tree"]}]
+    },
+    "mouse": {
+      "pos": "noun", "cefr": "A1", "ipa": "maʊs",
+      "senses": [{"id": "mouse#1", "pt": "rato", "en": "a very small animal", "examples": ["small-mouse", "mouse-house"]}]
+    },
+    "big": {
+      "pos": "adjective", "cefr": "A1", "ipa": "bɪɡ",
+      "senses": [{"id": "big#1", "pt": "grande", "en": "large", "examples": ["big-lion", "big-dog"]}]
+    },
+    "small": {
+      "pos": "adjective", "cefr": "A1", "ipa": "smɔl",
+      "senses": [{"id": "small#1", "pt": "pequeno", "en": "not large", "examples": ["small-mouse", "small-bird"]}]
+    },
+    "crow": {
+      "pos": "noun", "cefr": "A1", "ipa": "kroʊ",
+      "senses": [{"id": "crow#1", "pt": "corvo", "en": "a large black bird", "examples": ["crow-tree", "crow-cheese"]}]
+    },
+    "cheese": {
+      "pos": "noun", "cefr": "A1", "ipa": "tʃiz",
+      "senses": [{"id": "cheese#1", "pt": "queijo", "en": "a food made from milk", "examples": ["crow-cheese", "cheese-down"]}]
+    },
+    "sing": {
+      "pos": "verb", "cefr": "A1", "ipa": "sɪŋ",
+      "senses": [{"id": "sing#1", "pt": "cantar", "en": "to make music with the voice", "forms": ["sing", "sings"], "examples": ["crow-sings", "fox-sing"]}]
+    },
+    "not": {
+      "pos": "adverb", "cefr": "A2", "ipa": "nɑt",
+      "senses": [{"id": "not#1", "pt": "não", "en": "a word that makes the opposite", "examples": ["wolf-not-here", "duck-not-happy"]}]
+    },
+    "her": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "hɜr",
+      "senses": [{"id": "her#1", "pt": "ela, dela", "en": "a female person, as an object", "examples": ["sees-her", "her-mother"]}]
+    },
+    "girl": {
+      "pos": "noun", "cefr": "A2", "ipa": "ɡɜrl",
+      "senses": [{"id": "girl#1", "pt": "menina", "en": "a young female person", "examples": ["little-girl", "wolf-sees-girl"]}]
+    },
+    "boy": {
+      "pos": "noun", "cefr": "A2", "ipa": "bɔɪ",
+      "senses": [{"id": "boy#1", "pt": "menino", "en": "a young male person", "examples": ["boy-wolf", "boy-runs"]}]
+    },
+    "mother": {
+      "pos": "noun", "cefr": "A2", "ipa": "ˈmʌðər",
+      "senses": [{"id": "mother#1", "pt": "mãe", "en": "a female parent", "examples": ["mother-house", "girl-mother"]}]
+    },
+    "man": {
+      "pos": "noun", "cefr": "A2", "ipa": "mæn",
+      "senses": [{"id": "man#1", "pt": "homem", "en": "an adult male person", "examples": ["man-runs", "man-not-here"]}]
+    },
+    "old": {
+      "pos": "adjective", "cefr": "A2", "ipa": "oʊld",
+      "senses": [{"id": "old#1", "pt": "velho", "en": "having lived a long time", "examples": ["man-old", "old-man"]}]
+    },
+    "run": {
+      "pos": "verb", "cefr": "A2", "ipa": "rʌn",
+      "senses": [{"id": "run#1", "pt": "correr", "en": "to move fast on foot", "forms": ["run", "runs"], "examples": ["girl-runs", "boy-runs"]}]
+    },
+    "wolf": {
+      "pos": "noun", "cefr": "A2", "ipa": "wʊlf",
+      "senses": [{"id": "wolf#1", "pt": "lobo", "en": "a wild animal like a large dog", "examples": ["wolf-sees-girl", "wolf-not-here"]}]
+    },
+    "bear": {
+      "pos": "noun", "cefr": "A2", "ipa": "bɛr",
+      "senses": [{"id": "bear#1", "pt": "urso", "en": "a large heavy animal", "forms": ["bear", "bears"], "examples": ["three-bears", "little-bear"]}]
+    },
+    "duck": {
+      "pos": "noun", "cefr": "A2", "ipa": "dʌk",
+      "senses": [{"id": "duck#1", "pt": "pato", "en": "a bird that swims", "examples": ["duck-water", "duck-white"]}]
+    },
+    "ugly": {
+      "pos": "adjective", "cefr": "A2", "ipa": "ˈʌɡli",
+      "senses": [{"id": "ugly#1", "pt": "feio", "en": "not pleasant to see", "examples": ["duck-ugly", "duck-not-happy"]}]
+    },
+    "happy": {
+      "pos": "adjective", "cefr": "A2", "ipa": "ˈhæpi",
+      "senses": [{"id": "happy#1", "pt": "feliz", "en": "feeling glad", "examples": ["duck-happy", "duck-not-happy"]}]
+    },
+    "night": {
+      "pos": "noun", "cefr": "A2", "ipa": "naɪt",
+      "senses": [{"id": "night#1", "pt": "noite", "en": "the dark part of the day", "examples": ["night-long", "woods-night"]}]
+    },
+    "little": {
+      "pos": "adjective", "cefr": "A2", "ipa": "ˈlɪtəl",
+      "senses": [{"id": "little#1", "pt": "pequeno", "en": "small", "examples": ["little-girl", "duck-water"]}]
+    },
+    "long": {
+      "pos": "adjective", "cefr": "A2", "ipa": "lɔŋ",
+      "senses": [{"id": "long#1", "pt": "comprido, longo", "en": "not short", "examples": ["night-long", "fire-long"]}]
+    },
+    "woods": {
+      "pos": "noun", "cefr": "A2", "ipa": "wʊdz",
+      "senses": [{"id": "woods#1", "pt": "bosque", "en": "a place with many trees", "examples": ["woods-night", "bird-woods"]}]
+    },
+    "river": {
+      "pos": "noun", "cefr": "B1", "ipa": "ˈrɪvər",
+      "senses": [{"id": "river#1", "pt": "rio", "en": "a long body of moving water", "examples": ["man-river", "duck-river"]}]
+    },
+    "fire": {
+      "pos": "noun", "cefr": "B1", "ipa": "ˈfaɪər",
+      "senses": [{"id": "fire#1", "pt": "fogo", "en": "the hot bright thing that burns", "examples": ["sees-fire", "fire-long"]}]
+    },
+    "leg": {
+      "pos": "noun", "cefr": "B1", "ipa": "lɛɡ",
+      "senses": [{"id": "leg#1", "pt": "perna", "en": "the part of the body you walk on", "examples": ["one-leg", "leg-red"]}]
+    },
+    "strange": {
+      "pos": "adjective", "cefr": "B2", "ipa": "streɪndʒ",
+      "senses": [{"id": "strange#1", "pt": "estranho", "en": "not usual", "examples": ["shoe-strange", "strange-door"]}]
+    },
+    "quiet": {
+      "pos": "adjective", "cefr": "B2", "ipa": "ˈkwaɪət",
+      "senses": [{"id": "quiet#1", "pt": "quieto, silencioso", "en": "with little sound", "examples": ["house-quiet", "night-quiet"]}]
+    },
+    "dark": {
+      "pos": "adjective", "cefr": "B2", "ipa": "dɑrk",
+      "senses": [{"id": "dark#1", "pt": "escuro", "en": "with little light", "examples": ["house-dark", "woods-dark"]}]
+    },
+    "shoe": {
+      "pos": "noun", "cefr": "A2", "ipa": "ʃu",
+      "senses": [{"id": "shoe#1", "pt": "sapato", "en": "what you wear on a foot", "examples": ["shoe-strange", "sees-shoe"]}]
+    },
+    "find": {
+      "pos": "verb", "cefr": "B2", "ipa": "faɪnd",
+      "senses": [{"id": "find#1", "pt": "achar", "en": "to come upon something", "forms": ["find", "finds"], "examples": ["finds-man", "finds-door"]}]
     }
   },
   "phrases": {

@@ -1368,6 +1368,390 @@
         "eat"
       ]
     ],
+    "lion#1": [
+      [
+        "A big lion sees a mouse.",
+        "Um leão grande vê um rato.",
+        "lion"
+      ],
+      [
+        "The lion is near the tree.",
+        "O leão está perto da árvore.",
+        "lion"
+      ]
+    ],
+    "mouse#1": [
+      [
+        "A small mouse sees the lion.",
+        "Um rato pequeno vê o leão.",
+        "mouse"
+      ],
+      [
+        "The mouse is in the house.",
+        "O rato está na casa.",
+        "mouse"
+      ]
+    ],
+    "big#1": [
+      [
+        "A big lion sees a mouse.",
+        "Um leão grande vê um rato.",
+        "big"
+      ],
+      [
+        "The dog is big.",
+        "O cachorro é grande.",
+        "big"
+      ]
+    ],
+    "small#1": [
+      [
+        "A small mouse sees the lion.",
+        "Um rato pequeno vê o leão.",
+        "small"
+      ],
+      [
+        "The bird is small.",
+        "O pássaro é pequeno.",
+        "small"
+      ]
+    ],
+    "crow#1": [
+      [
+        "A crow is on the tree.",
+        "Um corvo está na árvore.",
+        "crow"
+      ],
+      [
+        "The crow sees some cheese.",
+        "O corvo vê um queijo.",
+        "crow"
+      ]
+    ],
+    "cheese#1": [
+      [
+        "The crow sees some cheese.",
+        "O corvo vê um queijo.",
+        "cheese"
+      ],
+      [
+        "Then the cheese is down.",
+        "Então o queijo fica embaixo.",
+        "cheese"
+      ]
+    ],
+    "sing#1": [
+      [
+        "The crow sings.",
+        "O corvo canta.",
+        "sing"
+      ],
+      [
+        "The fox says sing.",
+        "A raposa diz para cantar.",
+        "sing"
+      ]
+    ],
+    "not#1": [
+      [
+        "The wolf is not here.",
+        "O lobo não está aqui.",
+        "not"
+      ],
+      [
+        "The duck is not happy.",
+        "O pato não está feliz.",
+        "not"
+      ]
+    ],
+    "her#1": [
+      [
+        "A man sees her.",
+        "Um homem a vê.",
+        "her"
+      ],
+      [
+        "She walks to her mother.",
+        "Ela anda até a mãe dela.",
+        "her"
+      ]
+    ],
+    "girl#1": [
+      [
+        "A little girl walks to a house.",
+        "Uma menina pequena anda até uma casa.",
+        "girl"
+      ],
+      [
+        "A wolf sees the girl.",
+        "Um lobo vê a menina.",
+        "girl"
+      ]
+    ],
+    "boy#1": [
+      [
+        "A boy says a wolf is here.",
+        "Um menino diz que um lobo está aqui.",
+        "boy"
+      ],
+      [
+        "The boy runs to the man.",
+        "O menino corre até o homem.",
+        "boy"
+      ]
+    ],
+    "mother#1": [
+      [
+        "Mother is in the house.",
+        "A mãe está na casa.",
+        "mother"
+      ],
+      [
+        "The girl runs to Mother.",
+        "A menina corre até a mãe.",
+        "mother"
+      ]
+    ],
+    "man#1": [
+      [
+        "A man runs to the boy.",
+        "Um homem corre até o menino.",
+        "man"
+      ],
+      [
+        "The man is not here.",
+        "O homem não está aqui.",
+        "man"
+      ]
+    ],
+    "old#1": [
+      [
+        "The man is old.",
+        "O homem é velho.",
+        "old"
+      ],
+      [
+        "An old man is in the house.",
+        "Um homem velho está na casa.",
+        "old"
+      ]
+    ],
+    "run#1": [
+      [
+        "The girl runs to the house.",
+        "A menina corre até a casa.",
+        "run"
+      ],
+      [
+        "The boy runs to the man.",
+        "O menino corre até o homem.",
+        "run"
+      ]
+    ],
+    "wolf#1": [
+      [
+        "A wolf sees the girl.",
+        "Um lobo vê a menina.",
+        "wolf"
+      ],
+      [
+        "The wolf is not here.",
+        "O lobo não está aqui.",
+        "wolf"
+      ]
+    ],
+    "bear#1": [
+      [
+        "Three bears come home.",
+        "Três ursos voltam para casa.",
+        "bear"
+      ],
+      [
+        "A little bear sees the girl.",
+        "Um urso pequeno vê a menina.",
+        "bear"
+      ]
+    ],
+    "duck#1": [
+      [
+        "A little duck is at the water.",
+        "Um pato pequeno está na água.",
+        "duck"
+      ],
+      [
+        "The duck is white.",
+        "O pato é branco.",
+        "duck"
+      ]
+    ],
+    "ugly#1": [
+      [
+        "The birds say the duck is ugly.",
+        "Os pássaros dizem que o pato é feio.",
+        "ugly"
+      ],
+      [
+        "The duck is not happy.",
+        "O pato não está feliz.",
+        "ugly"
+      ]
+    ],
+    "happy#1": [
+      [
+        "The duck is happy.",
+        "O pato está feliz.",
+        "happy"
+      ],
+      [
+        "The duck is not happy.",
+        "O pato não está feliz.",
+        "happy"
+      ]
+    ],
+    "night#1": [
+      [
+        "The night is long.",
+        "A noite é longa.",
+        "night"
+      ],
+      [
+        "The man is in the woods at night.",
+        "O homem está no bosque à noite.",
+        "night"
+      ]
+    ],
+    "little#1": [
+      [
+        "A little girl walks to a house.",
+        "Uma menina pequena anda até uma casa.",
+        "little"
+      ],
+      [
+        "A little duck is at the water.",
+        "Um pato pequeno está na água.",
+        "little"
+      ]
+    ],
+    "long#1": [
+      [
+        "The night is long.",
+        "A noite é longa.",
+        "long"
+      ],
+      [
+        "The fire is long.",
+        "O fogo é comprido.",
+        "long"
+      ]
+    ],
+    "woods#1": [
+      [
+        "The man is in the woods at night.",
+        "O homem está no bosque à noite.",
+        "woods"
+      ],
+      [
+        "A bird is in the woods.",
+        "Um pássaro está no bosque.",
+        "woods"
+      ]
+    ],
+    "river#1": [
+      [
+        "The man walks to the river.",
+        "O homem anda até o rio.",
+        "river"
+      ],
+      [
+        "A duck is at the river.",
+        "Um pato está no rio.",
+        "river"
+      ]
+    ],
+    "fire#1": [
+      [
+        "The man sees the fire.",
+        "O homem vê o fogo.",
+        "fire"
+      ],
+      [
+        "The fire is long.",
+        "O fogo é comprido.",
+        "fire"
+      ]
+    ],
+    "leg#1": [
+      [
+        "He is on one leg.",
+        "Ele está em uma perna.",
+        "leg"
+      ],
+      [
+        "One leg is red.",
+        "Uma perna é vermelha.",
+        "leg"
+      ]
+    ],
+    "strange#1": [
+      [
+        "The shoe is strange.",
+        "O sapato é estranho.",
+        "strange"
+      ],
+      [
+        "She sees a strange door.",
+        "Ela vê uma porta estranha.",
+        "strange"
+      ]
+    ],
+    "quiet#1": [
+      [
+        "The house is quiet.",
+        "A casa está quieta.",
+        "quiet"
+      ],
+      [
+        "The night is quiet.",
+        "A noite está quieta.",
+        "quiet"
+      ]
+    ],
+    "dark#1": [
+      [
+        "The house is dark.",
+        "A casa está escura.",
+        "dark"
+      ],
+      [
+        "The woods are dark.",
+        "O bosque está escuro.",
+        "dark"
+      ]
+    ],
+    "shoe#1": [
+      [
+        "The shoe is strange.",
+        "O sapato é estranho.",
+        "shoe"
+      ],
+      [
+        "He sees a shoe.",
+        "Ele vê um sapato.",
+        "shoe"
+      ]
+    ],
+    "find#1": [
+      [
+        "He finds the man.",
+        "Ele acha o homem.",
+        "find"
+      ],
+      [
+        "She finds the door.",
+        "Ela acha a porta.",
+        "find"
+      ]
+    ],
     "good_morning#1": [
       [
         "Good morning.",

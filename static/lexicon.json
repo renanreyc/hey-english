@@ -79,6 +79,14 @@
     "pos": "verb",
     "pt": "ser, estar"
   },
+  "bear#1": {
+    "cefr": "A2",
+    "en": "a large heavy animal",
+    "ipa": "bɛr",
+    "lemma": "bear",
+    "pos": "noun",
+    "pt": "urso"
+  },
   "bed#1": {
     "cefr": "A1",
     "en": "where you sleep",
@@ -86,6 +94,14 @@
     "lemma": "bed",
     "pos": "noun",
     "pt": "cama"
+  },
+  "big#1": {
+    "cefr": "A1",
+    "en": "large",
+    "ipa": "bɪɡ",
+    "lemma": "big",
+    "pos": "adjective",
+    "pt": "grande"
   },
   "bird#1": {
     "cefr": "A1",
@@ -110,6 +126,14 @@
     "lemma": "blue",
     "pos": "adjective",
     "pt": "azul"
+  },
+  "boy#1": {
+    "cefr": "A2",
+    "en": "a young male person",
+    "ipa": "bɔɪ",
+    "lemma": "boy",
+    "pos": "noun",
+    "pt": "menino"
   },
   "bread#1": {
     "cefr": "A1",
@@ -167,6 +191,14 @@
     "pos": "noun",
     "pt": "gato"
   },
+  "cheese#1": {
+    "cefr": "A1",
+    "en": "a food made from milk",
+    "ipa": "tʃiz",
+    "lemma": "cheese",
+    "pos": "noun",
+    "pt": "queijo"
+  },
   "come#1": {
     "cefr": "A1",
     "en": "to move here",
@@ -174,6 +206,22 @@
     "lemma": "come",
     "pos": "verb",
     "pt": "vir"
+  },
+  "crow#1": {
+    "cefr": "A1",
+    "en": "a large black bird",
+    "ipa": "kroʊ",
+    "lemma": "crow",
+    "pos": "noun",
+    "pt": "corvo"
+  },
+  "dark#1": {
+    "cefr": "B2",
+    "en": "with little light",
+    "ipa": "dɑrk",
+    "lemma": "dark",
+    "pos": "adjective",
+    "pt": "escuro"
   },
   "dog#1": {
     "cefr": "A1",
@@ -199,6 +247,14 @@
     "pos": "adverb",
     "pt": "para baixo"
   },
+  "duck#1": {
+    "cefr": "A2",
+    "en": "a bird that swims",
+    "ipa": "dʌk",
+    "lemma": "duck",
+    "pos": "noun",
+    "pt": "pato"
+  },
   "eat#1": {
     "cefr": "A1",
     "en": "to take food",
@@ -222,6 +278,22 @@
     "lemma": "eight",
     "pos": "numeral",
     "pt": "oito"
+  },
+  "find#1": {
+    "cefr": "B2",
+    "en": "to come upon something",
+    "ipa": "faɪnd",
+    "lemma": "find",
+    "pos": "verb",
+    "pt": "achar"
+  },
+  "fire#1": {
+    "cefr": "B1",
+    "en": "the hot bright thing that burns",
+    "ipa": "ˈfaɪər",
+    "lemma": "fire",
+    "pos": "noun",
+    "pt": "fogo"
   },
   "fish#1": {
     "cefr": "A1",
@@ -271,6 +343,14 @@
     "pos": "noun",
     "pt": "raposa"
   },
+  "girl#1": {
+    "cefr": "A2",
+    "en": "a young female person",
+    "ipa": "ɡɜrl",
+    "lemma": "girl",
+    "pos": "noun",
+    "pt": "menina"
+  },
   "good#1": {
     "cefr": "A1",
     "en": "pleasant or right",
@@ -303,6 +383,14 @@
     "pos": "adjective",
     "pt": "verde"
   },
+  "happy#1": {
+    "cefr": "A2",
+    "en": "feeling glad",
+    "ipa": "ˈhæpi",
+    "lemma": "happy",
+    "pos": "adjective",
+    "pt": "feliz"
+  },
   "he#1": {
     "cefr": "A1",
     "en": "a male person or animal",
@@ -326,6 +414,14 @@
     "lemma": "help",
     "pos": "verb",
     "pt": "ajudar"
+  },
+  "her#1": {
+    "cefr": "A1",
+    "en": "a female person, as an object",
+    "ipa": "hɜr",
+    "lemma": "her",
+    "pos": "pronoun",
+    "pt": "ela, dela"
   },
   "here#1": {
     "cefr": "A1",
@@ -431,6 +527,22 @@
     "pos": "noun",
     "pt": "esquerda"
   },
+  "leg#1": {
+    "cefr": "B1",
+    "en": "the part of the body you walk on",
+    "ipa": "lɛɡ",
+    "lemma": "leg",
+    "pos": "noun",
+    "pt": "perna"
+  },
+  "lion#1": {
+    "cefr": "A1",
+    "en": "a large wild cat",
+    "ipa": "ˈlaɪən",
+    "lemma": "lion",
+    "pos": "noun",
+    "pt": "leão"
+  },
   "listen#1": {
     "cefr": "A1",
     "en": "to pay attention to a sound",
@@ -439,6 +551,22 @@
     "pos": "verb",
     "pt": "escutar"
   },
+  "little#1": {
+    "cefr": "A2",
+    "en": "small",
+    "ipa": "ˈlɪtəl",
+    "lemma": "little",
+    "pos": "adjective",
+    "pt": "pequeno"
+  },
+  "long#1": {
+    "cefr": "A2",
+    "en": "not short",
+    "ipa": "lɔŋ",
+    "lemma": "long",
+    "pos": "adjective",
+    "pt": "comprido, longo"
+  },
   "look#1": {
     "cefr": "A1",
     "en": "to seem",
@@ -446,6 +574,14 @@
     "lemma": "look",
     "pos": "verb",
     "pt": "parecer"
+  },
+  "man#1": {
+    "cefr": "A2",
+    "en": "an adult male person",
+    "ipa": "mæn",
+    "lemma": "man",
+    "pos": "noun",
+    "pt": "homem"
   },
   "market#1": {
     "cefr": "A1",
@@ -479,6 +615,22 @@
     "pos": "noun",
     "pt": "manhã"
   },
+  "mother#1": {
+    "cefr": "A2",
+    "en": "a female parent",
+    "ipa": "ˈmʌðər",
+    "lemma": "mother",
+    "pos": "noun",
+    "pt": "mãe"
+  },
+  "mouse#1": {
+    "cefr": "A1",
+    "en": "a very small animal",
+    "ipa": "maʊs",
+    "lemma": "mouse",
+    "pos": "noun",
+    "pt": "rato"
+  },
   "name#1": {
     "cefr": "A1",
     "en": "what someone is called",
@@ -495,6 +647,14 @@
     "pos": "preposition",
     "pt": "perto de"
   },
+  "night#1": {
+    "cefr": "A2",
+    "en": "the dark part of the day",
+    "ipa": "naɪt",
+    "lemma": "night",
+    "pos": "noun",
+    "pt": "noite"
+  },
   "nine#1": {
     "cefr": "A1",
     "en": "the number 9",
@@ -503,6 +663,14 @@
     "pos": "numeral",
     "pt": "nove"
   },
+  "not#1": {
+    "cefr": "A2",
+    "en": "a word that makes the opposite",
+    "ipa": "nɑt",
+    "lemma": "not",
+    "pos": "adverb",
+    "pt": "não"
+  },
   "of#1": {
     "cefr": "A1",
     "en": "belonging to or made from",
@@ -510,6 +678,14 @@
     "lemma": "of",
     "pos": "preposition",
     "pt": "de"
+  },
+  "old#1": {
+    "cefr": "A2",
+    "en": "having lived a long time",
+    "ipa": "oʊld",
+    "lemma": "old",
+    "pos": "adjective",
+    "pt": "velho"
   },
   "on#1": {
     "cefr": "A1",
@@ -551,6 +727,14 @@
     "pos": "noun",
     "pt": "avião"
   },
+  "quiet#1": {
+    "cefr": "B2",
+    "en": "with little sound",
+    "ipa": "ˈkwaɪət",
+    "lemma": "quiet",
+    "pos": "adjective",
+    "pt": "quieto, silencioso"
+  },
   "reach#1": {
     "cefr": "A1",
     "en": "to get to something with the hand",
@@ -575,6 +759,14 @@
     "pos": "noun",
     "pt": "direita"
   },
+  "river#1": {
+    "cefr": "B1",
+    "en": "a long body of moving water",
+    "ipa": "ˈrɪvər",
+    "lemma": "river",
+    "pos": "noun",
+    "pt": "rio"
+  },
   "room#1": {
     "cefr": "A1",
     "en": "a part of a house",
@@ -582,6 +774,14 @@
     "lemma": "room",
     "pos": "noun",
     "pt": "quarto"
+  },
+  "run#1": {
+    "cefr": "A2",
+    "en": "to move fast on foot",
+    "ipa": "rʌn",
+    "lemma": "run",
+    "pos": "verb",
+    "pt": "correr"
   },
   "say#1": {
     "cefr": "A1",
@@ -631,6 +831,14 @@
     "pos": "noun",
     "pt": "navio"
   },
+  "shoe#1": {
+    "cefr": "A2",
+    "en": "what you wear on a foot",
+    "ipa": "ʃu",
+    "lemma": "shoe",
+    "pos": "noun",
+    "pt": "sapato"
+  },
   "shop#1": {
     "cefr": "A1",
     "en": "a place that sells things",
@@ -639,6 +847,14 @@
     "pos": "noun",
     "pt": "loja"
   },
+  "sing#1": {
+    "cefr": "A1",
+    "en": "to make music with the voice",
+    "ipa": "sɪŋ",
+    "lemma": "sing",
+    "pos": "verb",
+    "pt": "cantar"
+  },
   "six#1": {
     "cefr": "A1",
     "en": "the number 6",
@@ -646,6 +862,14 @@
     "lemma": "six",
     "pos": "numeral",
     "pt": "seis"
+  },
+  "small#1": {
+    "cefr": "A1",
+    "en": "not large",
+    "ipa": "smɔl",
+    "lemma": "small",
+    "pos": "adjective",
+    "pt": "pequeno"
   },
   "some#1": {
     "cefr": "A1",
@@ -662,6 +886,14 @@
     "lemma": "sour",
     "pos": "adjective",
     "pt": "azedo"
+  },
+  "strange#1": {
+    "cefr": "B2",
+    "en": "not usual",
+    "ipa": "streɪndʒ",
+    "lemma": "strange",
+    "pos": "adjective",
+    "pt": "estranho"
   },
   "street#1": {
     "cefr": "A1",
@@ -823,6 +1055,14 @@
     "pos": "numeral",
     "pt": "dois, duas"
   },
+  "ugly#1": {
+    "cefr": "A2",
+    "en": "not pleasant to see",
+    "ipa": "ˈʌɡli",
+    "lemma": "ugly",
+    "pos": "adjective",
+    "pt": "feio"
+  },
   "up#1": {
     "cefr": "A1",
     "en": "toward a higher place",
@@ -894,6 +1134,22 @@
     "lemma": "window",
     "pos": "noun",
     "pt": "janela"
+  },
+  "wolf#1": {
+    "cefr": "A2",
+    "en": "a wild animal like a large dog",
+    "ipa": "wʊlf",
+    "lemma": "wolf",
+    "pos": "noun",
+    "pt": "lobo"
+  },
+  "woods#1": {
+    "cefr": "A2",
+    "en": "a place with many trees",
+    "ipa": "wʊdz",
+    "lemma": "woods",
+    "pos": "noun",
+    "pt": "bosque"
   },
   "write#1": {
     "cefr": "A1",
