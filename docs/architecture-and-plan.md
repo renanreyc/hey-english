@@ -1,6 +1,6 @@
 # Hey English: architecture and development plan
 
-Status: Phases 0–6 are in the working tree, and Phase 7 M1 has started. The slice is the sounds track through endings, everyday through numbers, colors, and questions, and *The Fox and the Grapes*, with LJ Speech audio. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`. Places, travel, and the story sets have not started.
+Status: Phases 0–6 are in the working tree. Phase 7 M1 is complete, and M2 has started: places, travel, can/will, and four A1 stories. Office, buildings, digital, the Portuguese-speakers track, and the A2–B2 story sets have not started. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
 
 Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
@@ -591,7 +591,11 @@ M1 started with four pages, still inside the words the learner has already met.
 - **Terminações** teaches *-s* and *-ed* with words from the first story.
 - **Números** adds one through ten. **Cores** adds red, blue, yellow, green, black, and white. Each new sense has two lexicon sentences, and those sentences only use words already in the lexicon.
 - **Ser, estar e perguntar** adds no new lemma. *am* is a form of *be*, and *trees* and *ships* are forms of words the learner already has.
-- Reading order is letters, th, endings, first words, greetings, numbers, colors, questions.
+- Reading order is letters, th, endings, stress, silent letters, connected speech, sound practice, then first words, greetings, numbers, colors, questions, animals, directions, present, past, and everyday practice.
+- The verb *live* is not in the lexicon. CMUdict's first reading is the adjective (*láiv*), so a lesson would teach the wrong sound. Present tense uses *see* and *walk* instead.
+- **Poder e ir** teaches *will* and the modal sense of *can*. It sits just before the everyday practice.
+- **Lugares** is home, street, and market, then a practice. **Viagem** is bus and train, hotel, food, and plane, then a practice. Office, buildings, and digital are still open.
+- **Stories.** *The dog and the food* retells Aesop's dog and the shadow. *The cat and the bird* and *The walk to the shop* are original A1 scenes. All three stay inside words the lessons already teach.
 
 ## Appendix A: draft `AGENTS.md` for Hey English
 

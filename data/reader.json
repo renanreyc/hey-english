@@ -12,6 +12,9 @@
     "and": [
       "and#1"
     ],
+    "apple": [
+      "apple#1"
+    ],
     "are": [
       "be#1"
     ],
@@ -20,6 +23,9 @@
     ],
     "asked": [
       "ask#1"
+    ],
+    "at": [
+      "at#1"
     ],
     "away": [
       "away#1"
@@ -30,14 +36,35 @@
     "be": [
       "be#1"
     ],
+    "bed": [
+      "bed#1"
+    ],
+    "bird": [
+      "bird#1"
+    ],
+    "birds": [
+      "bird#1"
+    ],
     "black": [
       "black#1"
     ],
     "blue": [
       "blue#1"
     ],
+    "bread": [
+      "bread#1"
+    ],
+    "bus": [
+      "bus#1"
+    ],
     "but": [
       "but#1"
+    ],
+    "buy": [
+      "buy#1"
+    ],
+    "buys": [
+      "buy#1"
     ],
     "can": [
       "can#modal",
@@ -46,11 +73,47 @@
     "cannot": [
       "can#modal"
     ],
+    "cat": [
+      "cat#1"
+    ],
+    "come": [
+      "come#1"
+    ],
+    "comes": [
+      "come#1"
+    ],
+    "dog": [
+      "dog#1"
+    ],
+    "door": [
+      "door#1"
+    ],
+    "down": [
+      "down#1"
+    ],
+    "eat": [
+      "eat#1"
+    ],
+    "eats": [
+      "eat#1"
+    ],
+    "egg": [
+      "egg#1"
+    ],
+    "eggs": [
+      "egg#1"
+    ],
     "eight": [
       "eight#1"
     ],
+    "fish": [
+      "fish#1"
+    ],
     "five": [
       "five#1"
+    ],
+    "food": [
+      "food#1"
     ],
     "for": [
       "for#1"
@@ -82,8 +145,20 @@
     "help": [
       "help#1"
     ],
+    "here": [
+      "here#1"
+    ],
     "high": [
       "high#1"
+    ],
+    "home": [
+      "home#1"
+    ],
+    "horse": [
+      "horse#1"
+    ],
+    "hotel": [
+      "hotel#1"
     ],
     "house": [
       "house#1"
@@ -94,20 +169,56 @@
     "i": [
       "i#1"
     ],
+    "in": [
+      "in#1"
+    ],
     "is": [
       "be#1"
     ],
     "jump": [
       "jump#1"
     ],
+    "jumped": [
+      "jump#1"
+    ],
     "jumps": [
       "jump#1"
+    ],
+    "key": [
+      "key#1"
+    ],
+    "know": [
+      "know#1"
+    ],
+    "knows": [
+      "know#1"
+    ],
+    "left": [
+      "left#1"
+    ],
+    "listen": [
+      "listen#1"
+    ],
+    "listens": [
+      "listen#1"
     ],
     "look": [
       "look#1"
     ],
+    "looked": [
+      "look#1"
+    ],
     "looks": [
       "look#1"
+    ],
+    "market": [
+      "market#1"
+    ],
+    "milk": [
+      "milk#1"
+    ],
+    "money": [
+      "money#1"
     ],
     "morning": [
       "morning#1"
@@ -115,8 +226,14 @@
     "name": [
       "name#1"
     ],
+    "near": [
+      "near#1"
+    ],
     "nine": [
       "nine#1"
+    ],
+    "of": [
+      "of#1"
     ],
     "on": [
       "on#1"
@@ -124,11 +241,29 @@
     "one": [
       "one#1"
     ],
+    "open": [
+      "open#1"
+    ],
+    "park": [
+      "park#1"
+    ],
+    "plane": [
+      "plane#1"
+    ],
     "reach": [
       "reach#1"
     ],
     "red": [
       "red#1"
+    ],
+    "right": [
+      "right#1"
+    ],
+    "room": [
+      "room#1"
+    ],
+    "said": [
+      "say#1"
     ],
     "say": [
       "say#1"
@@ -157,6 +292,9 @@
     "ships": [
       "ship#1"
     ],
+    "shop": [
+      "shop#1"
+    ],
     "six": [
       "six#1"
     ],
@@ -166,8 +304,14 @@
     "sour": [
       "sour#1"
     ],
+    "street": [
+      "street#1"
+    ],
     "sweet": [
       "sweet#1"
+    ],
+    "table": [
+      "table#1"
     ],
     "ten": [
       "ten#1"
@@ -184,6 +328,9 @@
     "then": [
       "then#1"
     ],
+    "there": [
+      "there#1"
+    ],
     "they": [
       "they#1"
     ],
@@ -196,8 +343,17 @@
     "three": [
       "three#1"
     ],
+    "ticket": [
+      "ticket#1"
+    ],
+    "to": [
+      "to#1"
+    ],
     "too": [
       "too#1"
+    ],
+    "train": [
+      "train#1"
     ],
     "tree": [
       "tree#1"
@@ -214,14 +370,29 @@
     "two": [
       "two#1"
     ],
+    "up": [
+      "up#1"
+    ],
     "vine": [
       "vine#1"
     ],
     "walk": [
       "walk#1"
     ],
+    "walked": [
+      "walk#1"
+    ],
     "walks": [
       "walk#1"
+    ],
+    "want": [
+      "want#1"
+    ],
+    "wants": [
+      "want#1"
+    ],
+    "was": [
+      "be#1"
     ],
     "water": [
       "water#1"
@@ -231,6 +402,18 @@
     ],
     "white": [
       "white#1"
+    ],
+    "will": [
+      "will#1"
+    ],
+    "window": [
+      "window#1"
+    ],
+    "write": [
+      "write#1"
+    ],
+    "writes": [
+      "write#1"
     ],
     "yellow": [
       "yellow#1"
@@ -283,6 +466,14 @@
       "pos": "conjunction",
       "pt": "e"
     },
+    "apple#1": {
+      "cefr": "A1",
+      "en": "a round fruit",
+      "ipa": "ˈæpəl",
+      "lemma": "apple",
+      "pos": "noun",
+      "pt": "maçã"
+    },
     "ask#1": {
       "cefr": "A1",
       "en": "to say that you want something",
@@ -290,6 +481,14 @@
       "lemma": "ask",
       "pos": "verb",
       "pt": "pedir"
+    },
+    "at#1": {
+      "cefr": "A1",
+      "en": "at a place",
+      "ipa": "æt",
+      "lemma": "at",
+      "pos": "preposition",
+      "pt": "em"
     },
     "away#1": {
       "cefr": "A1",
@@ -315,6 +514,22 @@
       "pos": "verb",
       "pt": "ser, estar"
     },
+    "bed#1": {
+      "cefr": "A1",
+      "en": "where you sleep",
+      "ipa": "bɛd",
+      "lemma": "bed",
+      "pos": "noun",
+      "pt": "cama"
+    },
+    "bird#1": {
+      "cefr": "A1",
+      "en": "an animal with wings",
+      "ipa": "bɜrd",
+      "lemma": "bird",
+      "pos": "noun",
+      "pt": "pássaro"
+    },
     "black#1": {
       "cefr": "A1",
       "en": "the darkest color",
@@ -331,6 +546,22 @@
       "pos": "adjective",
       "pt": "azul"
     },
+    "bread#1": {
+      "cefr": "A1",
+      "en": "a baked food",
+      "ipa": "brɛd",
+      "lemma": "bread",
+      "pos": "noun",
+      "pt": "pão"
+    },
+    "bus#1": {
+      "cefr": "A1",
+      "en": "a large road vehicle",
+      "ipa": "bʌs",
+      "lemma": "bus",
+      "pos": "noun",
+      "pt": "ônibus"
+    },
     "but#1": {
       "cefr": "A1",
       "en": "however",
@@ -338,6 +569,14 @@
       "lemma": "but",
       "pos": "conjunction",
       "pt": "mas"
+    },
+    "buy#1": {
+      "cefr": "A1",
+      "en": "to get something with money",
+      "ipa": "baɪ",
+      "lemma": "buy",
+      "pos": "verb",
+      "pt": "comprar"
     },
     "can#modal": {
       "cefr": "A1",
@@ -355,6 +594,62 @@
       "pos": "verb",
       "pt": "lata"
     },
+    "cat#1": {
+      "cefr": "A1",
+      "en": "a small pet animal",
+      "ipa": "kæt",
+      "lemma": "cat",
+      "pos": "noun",
+      "pt": "gato"
+    },
+    "come#1": {
+      "cefr": "A1",
+      "en": "to move here",
+      "ipa": "kʌm",
+      "lemma": "come",
+      "pos": "verb",
+      "pt": "vir"
+    },
+    "dog#1": {
+      "cefr": "A1",
+      "en": "a common pet animal",
+      "ipa": "dɔɡ",
+      "lemma": "dog",
+      "pos": "noun",
+      "pt": "cachorro"
+    },
+    "door#1": {
+      "cefr": "A1",
+      "en": "the way into a room",
+      "ipa": "dɔr",
+      "lemma": "door",
+      "pos": "noun",
+      "pt": "porta"
+    },
+    "down#1": {
+      "cefr": "A1",
+      "en": "toward a lower place",
+      "ipa": "daʊn",
+      "lemma": "down",
+      "pos": "adverb",
+      "pt": "para baixo"
+    },
+    "eat#1": {
+      "cefr": "A1",
+      "en": "to take food",
+      "ipa": "it",
+      "lemma": "eat",
+      "pos": "verb",
+      "pt": "comer"
+    },
+    "egg#1": {
+      "cefr": "A1",
+      "en": "what a bird lays",
+      "ipa": "ɛɡ",
+      "lemma": "egg",
+      "pos": "noun",
+      "pt": "ovo"
+    },
     "eight#1": {
       "cefr": "A1",
       "en": "the number 8",
@@ -363,6 +658,14 @@
       "pos": "numeral",
       "pt": "oito"
     },
+    "fish#1": {
+      "cefr": "A1",
+      "en": "an animal that lives in water",
+      "ipa": "fɪʃ",
+      "lemma": "fish",
+      "pos": "noun",
+      "pt": "peixe"
+    },
     "five#1": {
       "cefr": "A1",
       "en": "the number 5",
@@ -370,6 +673,14 @@
       "lemma": "five",
       "pos": "numeral",
       "pt": "cinco"
+    },
+    "food#1": {
+      "cefr": "A1",
+      "en": "what you eat",
+      "ipa": "fud",
+      "lemma": "food",
+      "pos": "noun",
+      "pt": "comida"
     },
     "for#1": {
       "cefr": "A1",
@@ -451,6 +762,14 @@
       "pos": "verb",
       "pt": "ajudar"
     },
+    "here#1": {
+      "cefr": "A1",
+      "en": "in this place",
+      "ipa": "hɪr",
+      "lemma": "here",
+      "pos": "adverb",
+      "pt": "aqui"
+    },
     "high#1": {
       "cefr": "A1",
       "en": "far up",
@@ -458,6 +777,30 @@
       "lemma": "high",
       "pos": "adjective",
       "pt": "alto"
+    },
+    "home#1": {
+      "cefr": "A1",
+      "en": "the place you live",
+      "ipa": "hoʊm",
+      "lemma": "home",
+      "pos": "noun",
+      "pt": "casa"
+    },
+    "horse#1": {
+      "cefr": "A1",
+      "en": "a large animal people ride",
+      "ipa": "hɔrs",
+      "lemma": "horse",
+      "pos": "noun",
+      "pt": "cavalo"
+    },
+    "hotel#1": {
+      "cefr": "A1",
+      "en": "a place to sleep away from home",
+      "ipa": "hoʊˈtɛl",
+      "lemma": "hotel",
+      "pos": "noun",
+      "pt": "hotel"
     },
     "house#1": {
       "cefr": "A1",
@@ -483,6 +826,14 @@
       "pos": "pronoun",
       "pt": "eu"
     },
+    "in#1": {
+      "cefr": "A1",
+      "en": "inside a place",
+      "ipa": "ɪn",
+      "lemma": "in",
+      "pos": "preposition",
+      "pt": "em, dentro"
+    },
     "jump#1": {
       "cefr": "A1",
       "en": "to push off the ground",
@@ -491,6 +842,38 @@
       "pos": "verb",
       "pt": "pular"
     },
+    "key#1": {
+      "cefr": "A1",
+      "en": "what opens a door",
+      "ipa": "ki",
+      "lemma": "key",
+      "pos": "noun",
+      "pt": "chave"
+    },
+    "know#1": {
+      "cefr": "A1",
+      "en": "to have something in mind",
+      "ipa": "noʊ",
+      "lemma": "know",
+      "pos": "verb",
+      "pt": "saber, conhecer"
+    },
+    "left#1": {
+      "cefr": "A1",
+      "en": "the side opposite the right",
+      "ipa": "lɛft",
+      "lemma": "left",
+      "pos": "noun",
+      "pt": "esquerda"
+    },
+    "listen#1": {
+      "cefr": "A1",
+      "en": "to pay attention to a sound",
+      "ipa": "ˈlɪsən",
+      "lemma": "listen",
+      "pos": "verb",
+      "pt": "escutar"
+    },
     "look#1": {
       "cefr": "A1",
       "en": "to seem",
@@ -498,6 +881,30 @@
       "lemma": "look",
       "pos": "verb",
       "pt": "parecer"
+    },
+    "market#1": {
+      "cefr": "A1",
+      "en": "a place to buy food",
+      "ipa": "ˈmɑrkət",
+      "lemma": "market",
+      "pos": "noun",
+      "pt": "mercado"
+    },
+    "milk#1": {
+      "cefr": "A1",
+      "en": "a white drink",
+      "ipa": "mɪlk",
+      "lemma": "milk",
+      "pos": "noun",
+      "pt": "leite"
+    },
+    "money#1": {
+      "cefr": "A1",
+      "en": "what you use to buy",
+      "ipa": "ˈmʌni",
+      "lemma": "money",
+      "pos": "noun",
+      "pt": "dinheiro"
     },
     "morning#1": {
       "cefr": "A1",
@@ -515,6 +922,14 @@
       "pos": "noun",
       "pt": "nome"
     },
+    "near#1": {
+      "cefr": "A1",
+      "en": "close to a place",
+      "ipa": "nɪr",
+      "lemma": "near",
+      "pos": "preposition",
+      "pt": "perto de"
+    },
     "nine#1": {
       "cefr": "A1",
       "en": "the number 9",
@@ -522,6 +937,14 @@
       "lemma": "nine",
       "pos": "numeral",
       "pt": "nove"
+    },
+    "of#1": {
+      "cefr": "A1",
+      "en": "belonging to or made from",
+      "ipa": "əv",
+      "lemma": "of",
+      "pos": "preposition",
+      "pt": "de"
     },
     "on#1": {
       "cefr": "A1",
@@ -539,6 +962,30 @@
       "pos": "numeral",
       "pt": "um, uma"
     },
+    "open#1": {
+      "cefr": "A1",
+      "en": "not shut",
+      "ipa": "ˈoʊpən",
+      "lemma": "open",
+      "pos": "adjective",
+      "pt": "aberto"
+    },
+    "park#1": {
+      "cefr": "A1",
+      "en": "a public green place",
+      "ipa": "pɑrk",
+      "lemma": "park",
+      "pos": "noun",
+      "pt": "parque"
+    },
+    "plane#1": {
+      "cefr": "A1",
+      "en": "a vehicle that flies",
+      "ipa": "pleɪn",
+      "lemma": "plane",
+      "pos": "noun",
+      "pt": "avião"
+    },
     "reach#1": {
       "cefr": "A1",
       "en": "to get to something with the hand",
@@ -554,6 +1001,22 @@
       "lemma": "red",
       "pos": "adjective",
       "pt": "vermelho"
+    },
+    "right#1": {
+      "cefr": "A1",
+      "en": "the side opposite the left",
+      "ipa": "raɪt",
+      "lemma": "right",
+      "pos": "noun",
+      "pt": "direita"
+    },
+    "room#1": {
+      "cefr": "A1",
+      "en": "a part of a house",
+      "ipa": "rum",
+      "lemma": "room",
+      "pos": "noun",
+      "pt": "quarto"
     },
     "say#1": {
       "cefr": "A1",
@@ -603,6 +1066,14 @@
       "pos": "noun",
       "pt": "navio"
     },
+    "shop#1": {
+      "cefr": "A1",
+      "en": "a place that sells things",
+      "ipa": "ʃɑp",
+      "lemma": "shop",
+      "pos": "noun",
+      "pt": "loja"
+    },
     "six#1": {
       "cefr": "A1",
       "en": "the number 6",
@@ -627,6 +1098,14 @@
       "pos": "adjective",
       "pt": "azedo"
     },
+    "street#1": {
+      "cefr": "A1",
+      "en": "a road in a town",
+      "ipa": "strit",
+      "lemma": "street",
+      "pos": "noun",
+      "pt": "rua"
+    },
     "sweet#1": {
       "cefr": "A1",
       "en": "tasting of sugar",
@@ -634,6 +1113,14 @@
       "lemma": "sweet",
       "pos": "adjective",
       "pt": "doce"
+    },
+    "table#1": {
+      "cefr": "A1",
+      "en": "a flat surface for food",
+      "ipa": "ˈteɪbəl",
+      "lemma": "table",
+      "pos": "noun",
+      "pt": "mesa"
     },
     "ten#1": {
       "cefr": "A1",
@@ -675,6 +1162,14 @@
       "pos": "adverb",
       "pt": "então"
     },
+    "there#1": {
+      "cefr": "A1",
+      "en": "in that place",
+      "ipa": "ðɛr",
+      "lemma": "there",
+      "pos": "adverb",
+      "pt": "ali"
+    },
     "they#1": {
       "cefr": "A1",
       "en": "those ones",
@@ -707,6 +1202,22 @@
       "pos": "numeral",
       "pt": "três"
     },
+    "ticket#1": {
+      "cefr": "A1",
+      "en": "a paper that lets you travel",
+      "ipa": "ˈtɪkət",
+      "lemma": "ticket",
+      "pos": "noun",
+      "pt": "passagem"
+    },
+    "to#1": {
+      "cefr": "A1",
+      "en": "toward someone or something",
+      "ipa": "tu",
+      "lemma": "to",
+      "pos": "preposition",
+      "pt": "a, para"
+    },
     "too#1": {
       "cefr": "A1",
       "en": "more than wanted",
@@ -714,6 +1225,14 @@
       "lemma": "too",
       "pos": "adverb",
       "pt": "demais"
+    },
+    "train#1": {
+      "cefr": "A1",
+      "en": "a vehicle on rails",
+      "ipa": "treɪn",
+      "lemma": "train",
+      "pos": "noun",
+      "pt": "trem"
     },
     "tree#1": {
       "cefr": "A1",
@@ -739,6 +1258,14 @@
       "pos": "numeral",
       "pt": "dois, duas"
     },
+    "up#1": {
+      "cefr": "A1",
+      "en": "toward a higher place",
+      "ipa": "ʌp",
+      "lemma": "up",
+      "pos": "adverb",
+      "pt": "para cima"
+    },
     "vine#1": {
       "cefr": "A1",
       "en": "a climbing plant",
@@ -754,6 +1281,14 @@
       "lemma": "walk",
       "pos": "verb",
       "pt": "andar"
+    },
+    "want#1": {
+      "cefr": "A1",
+      "en": "to wish for something",
+      "ipa": "wɑnt",
+      "lemma": "want",
+      "pos": "verb",
+      "pt": "querer"
     },
     "water#1": {
       "cefr": "A1",
@@ -778,6 +1313,30 @@
       "lemma": "white",
       "pos": "adjective",
       "pt": "branco"
+    },
+    "will#1": {
+      "cefr": "A1",
+      "en": "a later action",
+      "ipa": "wɪl",
+      "lemma": "will",
+      "pos": "verb",
+      "pt": "ir, futuro"
+    },
+    "window#1": {
+      "cefr": "A1",
+      "en": "an opening to see out",
+      "ipa": "ˈwɪndoʊ",
+      "lemma": "window",
+      "pos": "noun",
+      "pt": "janela"
+    },
+    "write#1": {
+      "cefr": "A1",
+      "en": "to put words on paper",
+      "ipa": "raɪt",
+      "lemma": "write",
+      "pos": "verb",
+      "pt": "escrever"
     },
     "yellow#1": {
       "cefr": "A1",

@@ -2,7 +2,7 @@
 title: Cores
 description: Vermelho, azul, amarelo, verde, preto e branco.
 weight: 4
-sequence: 7
+sequence: 11
 ---
 
 A cor vem depois de *is* ou *are*.

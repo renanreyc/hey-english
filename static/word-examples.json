@@ -804,6 +804,570 @@
         "white"
       ]
     ],
+    "know#1": [
+      [
+        "I know your name.",
+        "Eu sei o seu nome.",
+        "know"
+      ],
+      [
+        "She knows the fox.",
+        "Ela conhece a raposa.",
+        "know"
+      ]
+    ],
+    "write#1": [
+      [
+        "I write one name.",
+        "Eu escrevo um nome.",
+        "write"
+      ],
+      [
+        "She writes the name.",
+        "Ela escreve o nome.",
+        "write"
+      ]
+    ],
+    "listen#1": [
+      [
+        "I listen to you.",
+        "Eu escuto você.",
+        "listen"
+      ],
+      [
+        "She listens to the fox.",
+        "Ela escuta a raposa.",
+        "listen"
+      ]
+    ],
+    "to#1": [
+      [
+        "I listen to you.",
+        "Eu escuto você.",
+        "to"
+      ],
+      [
+        "She walks to the house.",
+        "Ela anda até a casa.",
+        "to"
+      ]
+    ],
+    "of#1": [
+      [
+        "A bag of grapes.",
+        "Uma bolsa de uvas.",
+        "of"
+      ],
+      [
+        "She asked for a bag of grapes.",
+        "Ela pediu uma bolsa de uvas.",
+        "of"
+      ]
+    ],
+    "dog#1": [
+      [
+        "I see one dog.",
+        "Eu vejo um cachorro.",
+        "dog"
+      ],
+      [
+        "The dog is black.",
+        "O cachorro é preto.",
+        "dog"
+      ]
+    ],
+    "cat#1": [
+      [
+        "I see one cat.",
+        "Eu vejo um gato.",
+        "cat"
+      ],
+      [
+        "The cat is white.",
+        "O gato é branco.",
+        "cat"
+      ]
+    ],
+    "bird#1": [
+      [
+        "A bird is on the tree.",
+        "Um pássaro está na árvore.",
+        "bird"
+      ],
+      [
+        "I see two birds.",
+        "Eu vejo dois pássaros.",
+        "bird"
+      ]
+    ],
+    "fish#1": [
+      [
+        "I see one fish.",
+        "Eu vejo um peixe.",
+        "fish"
+      ],
+      [
+        "Two fish are on the ship.",
+        "Dois peixes estão no navio.",
+        "fish"
+      ]
+    ],
+    "horse#1": [
+      [
+        "I see one horse.",
+        "Eu vejo um cavalo.",
+        "horse"
+      ],
+      [
+        "The horse is white.",
+        "O cavalo é branco.",
+        "horse"
+      ]
+    ],
+    "here#1": [
+      [
+        "The bag is here.",
+        "A bolsa está aqui.",
+        "here"
+      ],
+      [
+        "The fox is here.",
+        "A raposa está aqui.",
+        "here"
+      ]
+    ],
+    "there#1": [
+      [
+        "The house is there.",
+        "A casa está ali.",
+        "there"
+      ],
+      [
+        "The ship is there.",
+        "O navio está ali.",
+        "there"
+      ]
+    ],
+    "up#1": [
+      [
+        "The fox is up high.",
+        "A raposa está lá no alto.",
+        "up"
+      ],
+      [
+        "The grapes are up high.",
+        "As uvas estão lá no alto.",
+        "up"
+      ]
+    ],
+    "down#1": [
+      [
+        "The bag is down.",
+        "A bolsa está embaixo.",
+        "down"
+      ],
+      [
+        "The fox jumps down.",
+        "A raposa pula para baixo.",
+        "down"
+      ]
+    ],
+    "left#1": [
+      [
+        "The bag is on the left.",
+        "A bolsa está à esquerda.",
+        "left"
+      ],
+      [
+        "The dog is on the left.",
+        "O cachorro está à esquerda.",
+        "left"
+      ]
+    ],
+    "right#1": [
+      [
+        "The house is on the right.",
+        "A casa está à direita.",
+        "right"
+      ],
+      [
+        "The cat is on the right.",
+        "O gato está à direita.",
+        "right"
+      ]
+    ],
+    "will#1": [
+      [
+        "I will help.",
+        "Eu vou ajudar.",
+        "will"
+      ],
+      [
+        "She will see the fox.",
+        "Ela vai ver a raposa.",
+        "will"
+      ]
+    ],
+    "want#1": [
+      [
+        "I want water.",
+        "Eu quero água.",
+        "want"
+      ],
+      [
+        "She wants one apple.",
+        "Ela quer uma maçã.",
+        "want"
+      ]
+    ],
+    "come#1": [
+      [
+        "The dog comes home.",
+        "O cachorro vem para casa.",
+        "come"
+      ],
+      [
+        "She comes to the house.",
+        "Ela vem até a casa.",
+        "come"
+      ]
+    ],
+    "home#1": [
+      [
+        "The dog comes home.",
+        "O cachorro vem para casa.",
+        "home"
+      ],
+      [
+        "She is at home.",
+        "Ela está em casa.",
+        "home"
+      ]
+    ],
+    "room#1": [
+      [
+        "The cat is in the room.",
+        "O gato está no quarto.",
+        "room"
+      ],
+      [
+        "The bag is in the room.",
+        "A bolsa está no quarto.",
+        "room"
+      ]
+    ],
+    "door#1": [
+      [
+        "The door is open.",
+        "A porta está aberta.",
+        "door"
+      ],
+      [
+        "The dog is at the door.",
+        "O cachorro está na porta.",
+        "door"
+      ]
+    ],
+    "bed#1": [
+      [
+        "The cat is on the bed.",
+        "O gato está na cama.",
+        "bed"
+      ],
+      [
+        "The bag is on the bed.",
+        "A bolsa está na cama.",
+        "bed"
+      ]
+    ],
+    "table#1": [
+      [
+        "The apple is on the table.",
+        "A maçã está na mesa.",
+        "table"
+      ],
+      [
+        "The bread is on the table.",
+        "O pão está na mesa.",
+        "table"
+      ]
+    ],
+    "window#1": [
+      [
+        "The bird is at the window.",
+        "O pássaro está na janela.",
+        "window"
+      ],
+      [
+        "The window is open.",
+        "A janela está aberta.",
+        "window"
+      ]
+    ],
+    "open#1": [
+      [
+        "The door is open.",
+        "A porta está aberta.",
+        "open"
+      ],
+      [
+        "The window is open.",
+        "A janela está aberta.",
+        "open"
+      ]
+    ],
+    "in#1": [
+      [
+        "The cat is in the room.",
+        "O gato está no quarto.",
+        "in"
+      ],
+      [
+        "The bag is in the room.",
+        "A bolsa está no quarto.",
+        "in"
+      ]
+    ],
+    "at#1": [
+      [
+        "She is at home.",
+        "Ela está em casa.",
+        "at"
+      ],
+      [
+        "He is at the shop.",
+        "Ele está na loja.",
+        "at"
+      ]
+    ],
+    "street#1": [
+      [
+        "The house is on the street.",
+        "A casa está na rua.",
+        "street"
+      ],
+      [
+        "The dog is on the street.",
+        "O cachorro está na rua.",
+        "street"
+      ]
+    ],
+    "shop#1": [
+      [
+        "She walks to the shop.",
+        "Ela anda até a loja.",
+        "shop"
+      ],
+      [
+        "He is at the shop.",
+        "Ele está na loja.",
+        "shop"
+      ]
+    ],
+    "park#1": [
+      [
+        "The dog is in the park.",
+        "O cachorro está no parque.",
+        "park"
+      ],
+      [
+        "She walks to the park.",
+        "Ela anda até o parque.",
+        "park"
+      ]
+    ],
+    "near#1": [
+      [
+        "The shop is near the house.",
+        "A loja fica perto da casa.",
+        "near"
+      ],
+      [
+        "The tree is near the park.",
+        "A árvore fica perto do parque.",
+        "near"
+      ]
+    ],
+    "market#1": [
+      [
+        "She is at the market.",
+        "Ela está no mercado.",
+        "market"
+      ],
+      [
+        "He walks to the market.",
+        "Ele anda até o mercado.",
+        "market"
+      ]
+    ],
+    "buy#1": [
+      [
+        "She buys the bread.",
+        "Ela compra o pão.",
+        "buy"
+      ],
+      [
+        "He buys the milk.",
+        "Ele compra o leite.",
+        "buy"
+      ]
+    ],
+    "food#1": [
+      [
+        "The dog wants the food.",
+        "O cachorro quer a comida.",
+        "food"
+      ],
+      [
+        "The food is on the table.",
+        "A comida está na mesa.",
+        "food"
+      ]
+    ],
+    "bread#1": [
+      [
+        "The bread is on the table.",
+        "O pão está na mesa.",
+        "bread"
+      ],
+      [
+        "She buys the bread.",
+        "Ela compra o pão.",
+        "bread"
+      ]
+    ],
+    "milk#1": [
+      [
+        "He buys the milk.",
+        "Ele compra o leite.",
+        "milk"
+      ],
+      [
+        "The milk is on the table.",
+        "O leite está na mesa.",
+        "milk"
+      ]
+    ],
+    "apple#1": [
+      [
+        "The apple is on the table.",
+        "A maçã está na mesa.",
+        "apple"
+      ],
+      [
+        "She wants one apple.",
+        "Ela quer uma maçã.",
+        "apple"
+      ]
+    ],
+    "egg#1": [
+      [
+        "I see two eggs.",
+        "Eu vejo dois ovos.",
+        "egg"
+      ],
+      [
+        "The eggs are on the table.",
+        "Os ovos estão na mesa.",
+        "egg"
+      ]
+    ],
+    "money#1": [
+      [
+        "She wants the money.",
+        "Ela quer o dinheiro.",
+        "money"
+      ],
+      [
+        "The money is in the bag.",
+        "O dinheiro está na bolsa.",
+        "money"
+      ]
+    ],
+    "bus#1": [
+      [
+        "She is on the bus.",
+        "Ela está no ônibus.",
+        "bus"
+      ],
+      [
+        "I see one bus.",
+        "Eu vejo um ônibus.",
+        "bus"
+      ]
+    ],
+    "train#1": [
+      [
+        "He is on the train.",
+        "Ele está no trem.",
+        "train"
+      ],
+      [
+        "I see one train.",
+        "Eu vejo um trem.",
+        "train"
+      ]
+    ],
+    "ticket#1": [
+      [
+        "I want one ticket.",
+        "Eu quero uma passagem.",
+        "ticket"
+      ],
+      [
+        "The ticket is in the bag.",
+        "A passagem está na bolsa.",
+        "ticket"
+      ]
+    ],
+    "hotel#1": [
+      [
+        "She is at the hotel.",
+        "Ela está no hotel.",
+        "hotel"
+      ],
+      [
+        "He walks to the hotel.",
+        "Ele anda até o hotel.",
+        "hotel"
+      ]
+    ],
+    "key#1": [
+      [
+        "I see one key.",
+        "Eu vejo uma chave.",
+        "key"
+      ],
+      [
+        "The key is in the bag.",
+        "A chave está na bolsa.",
+        "key"
+      ]
+    ],
+    "plane#1": [
+      [
+        "I see one plane.",
+        "Eu vejo um avião.",
+        "plane"
+      ],
+      [
+        "She is on the plane.",
+        "Ela está no avião.",
+        "plane"
+      ]
+    ],
+    "eat#1": [
+      [
+        "She eats the bread.",
+        "Ela come o pão.",
+        "eat"
+      ],
+      [
+        "He eats one apple.",
+        "Ele come uma maçã.",
+        "eat"
+      ]
+    ],
     "good_morning#1": [
       [
         "Good morning.",

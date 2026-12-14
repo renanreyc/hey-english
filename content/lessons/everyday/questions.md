@@ -2,7 +2,7 @@
 title: Ser, estar e perguntar
 description: am, is e are, e a pergunta com what ou com o verbo na frente.
 weight: 5
-sequence: 8
+sequence: 12
 ---
 
 *am*, *is* e *are* são o mesmo verbo. *I* pede *am*. *he*, *she* e *this* pedem *is*. O resto pede *are*.

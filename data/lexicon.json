@@ -57,7 +57,90 @@
     "bag-black": ["The bag is black.", "A bolsa é preta."],
     "ship-black": ["This ship is black.", "Este navio é preto."],
     "house-white": ["The house is white.", "A casa é branca."],
-    "sheep-white": ["The sheep is white.", "A ovelha é branca."]
+    "sheep-white": ["The sheep is white.", "A ovelha é branca."],
+    "know-name": ["I know your name.", "Eu sei o seu nome."],
+    "know-fox": ["She knows the fox.", "Ela conhece a raposa."],
+    "write-name": ["I write one name.", "Eu escrevo um nome."],
+    "writes-name": ["She writes the name.", "Ela escreve o nome."],
+    "listen-you": ["I listen to you.", "Eu escuto você."],
+    "listen-fox": ["She listens to the fox.", "Ela escuta a raposa."],
+    "walks-house": ["She walks to the house.", "Ela anda até a casa."],
+    "walks-tree": ["He walks to the tree.", "Ele anda até a árvore."],
+    "bag-of": ["A bag of grapes.", "Uma bolsa de uvas."],
+    "asked-bag": ["She asked for a bag of grapes.", "Ela pediu uma bolsa de uvas."],
+    "one-dog": ["I see one dog.", "Eu vejo um cachorro."],
+    "dog-black": ["The dog is black.", "O cachorro é preto."],
+    "one-cat": ["I see one cat.", "Eu vejo um gato."],
+    "cat-white": ["The cat is white.", "O gato é branco."],
+    "bird-tree": ["A bird is on the tree.", "Um pássaro está na árvore."],
+    "two-birds": ["I see two birds.", "Eu vejo dois pássaros."],
+    "one-fish": ["I see one fish.", "Eu vejo um peixe."],
+    "fish-ship": ["Two fish are on the ship.", "Dois peixes estão no navio."],
+    "one-horse": ["I see one horse.", "Eu vejo um cavalo."],
+    "horse-white": ["The horse is white.", "O cavalo é branco."],
+    "bag-here": ["The bag is here.", "A bolsa está aqui."],
+    "fox-here": ["The fox is here.", "A raposa está aqui."],
+    "house-there": ["The house is there.", "A casa está ali."],
+    "ship-there": ["The ship is there.", "O navio está ali."],
+    "fox-up": ["The fox is up high.", "A raposa está lá no alto."],
+    "grapes-up": ["The grapes are up high.", "As uvas estão lá no alto."],
+    "bag-down": ["The bag is down.", "A bolsa está embaixo."],
+    "fox-down": ["The fox jumps down.", "A raposa pula para baixo."],
+    "bag-left": ["The bag is on the left.", "A bolsa está à esquerda."],
+    "dog-left": ["The dog is on the left.", "O cachorro está à esquerda."],
+    "house-right": ["The house is on the right.", "A casa está à direita."],
+    "cat-right": ["The cat is on the right.", "O gato está à direita."],
+    "will-help": ["I will help.", "Eu vou ajudar."],
+    "will-see": ["She will see the fox.", "Ela vai ver a raposa."],
+    "want-water": ["I want water.", "Eu quero água."],
+    "wants-apple": ["She wants one apple.", "Ela quer uma maçã."],
+    "wants-food": ["The dog wants the food.", "O cachorro quer a comida."],
+    "wants-money": ["She wants the money.", "Ela quer o dinheiro."],
+    "comes-home": ["The dog comes home.", "O cachorro vem para casa."],
+    "comes-house": ["She comes to the house.", "Ela vem até a casa."],
+    "at-home": ["She is at home.", "Ela está em casa."],
+    "cat-room": ["The cat is in the room.", "O gato está no quarto."],
+    "bag-room": ["The bag is in the room.", "A bolsa está no quarto."],
+    "door-open": ["The door is open.", "A porta está aberta."],
+    "dog-door": ["The dog is at the door.", "O cachorro está na porta."],
+    "on-bed": ["The cat is on the bed.", "O gato está na cama."],
+    "bag-bed": ["The bag is on the bed.", "A bolsa está na cama."],
+    "on-table": ["The apple is on the table.", "A maçã está na mesa."],
+    "bread-table": ["The bread is on the table.", "O pão está na mesa."],
+    "food-table": ["The food is on the table.", "A comida está na mesa."],
+    "milk-table": ["The milk is on the table.", "O leite está na mesa."],
+    "eggs-table": ["The eggs are on the table.", "Os ovos estão na mesa."],
+    "at-window": ["The bird is at the window.", "O pássaro está na janela."],
+    "cat-window": ["The cat is at the window.", "O gato está na janela."],
+    "window-open": ["The window is open.", "A janela está aberta."],
+    "on-street": ["The house is on the street.", "A casa está na rua."],
+    "dog-street": ["The dog is on the street.", "O cachorro está na rua."],
+    "to-shop": ["She walks to the shop.", "Ela anda até a loja."],
+    "at-shop": ["He is at the shop.", "Ele está na loja."],
+    "in-park": ["The dog is in the park.", "O cachorro está no parque."],
+    "to-park": ["She walks to the park.", "Ela anda até o parque."],
+    "near-house": ["The shop is near the house.", "A loja fica perto da casa."],
+    "near-park": ["The tree is near the park.", "A árvore fica perto do parque."],
+    "at-market": ["She is at the market.", "Ela está no mercado."],
+    "to-market": ["He walks to the market.", "Ele anda até o mercado."],
+    "buys-bread": ["She buys the bread.", "Ela compra o pão."],
+    "buys-milk": ["He buys the milk.", "Ele compra o leite."],
+    "two-eggs": ["I see two eggs.", "Eu vejo dois ovos."],
+    "money-bag": ["The money is in the bag.", "O dinheiro está na bolsa."],
+    "on-bus": ["She is on the bus.", "Ela está no ônibus."],
+    "see-bus": ["I see one bus.", "Eu vejo um ônibus."],
+    "on-train": ["He is on the train.", "Ele está no trem."],
+    "see-train": ["I see one train.", "Eu vejo um trem."],
+    "one-ticket": ["I want one ticket.", "Eu quero uma passagem."],
+    "ticket-bag": ["The ticket is in the bag.", "A passagem está na bolsa."],
+    "at-hotel": ["She is at the hotel.", "Ela está no hotel."],
+    "to-hotel": ["He walks to the hotel.", "Ele anda até o hotel."],
+    "one-key": ["I see one key.", "Eu vejo uma chave."],
+    "key-bag": ["The key is in the bag.", "A chave está na bolsa."],
+    "see-plane": ["I see one plane.", "Eu vejo um avião."],
+    "on-plane": ["She is on the plane.", "Ela está no avião."],
+    "eats-bread": ["She eats the bread.", "Ela come o pão."],
+    "eats-apple": ["He eats one apple.", "Ele come uma maçã."]
   },
   "words": {
     "a": {
@@ -102,7 +185,7 @@
     },
     "jump": {
       "pos": "verb", "cefr": "A1", "ipa": "dʒʌmp",
-      "senses": [{"id": "jump#1", "pt": "pular", "en": "to push off the ground", "forms": ["jump", "jumps"], "examples": ["fox-jumps", "again-jumps"]}]
+      "senses": [{"id": "jump#1", "pt": "pular", "en": "to push off the ground", "forms": ["jump", "jumps", "jumped"], "examples": ["fox-jumps", "again-jumps"]}]
     },
     "but": {
       "pos": "conjunction", "cefr": "A1", "ipa": "bʌt",
@@ -129,7 +212,7 @@
     },
     "walk": {
       "pos": "verb", "cefr": "A1", "ipa": "wɔk",
-      "senses": [{"id": "walk#1", "pt": "andar", "en": "to move on foot", "forms": ["walk", "walks"], "examples": ["walks-away", "fox-woods"]}]
+      "senses": [{"id": "walk#1", "pt": "andar", "en": "to move on foot", "forms": ["walk", "walks", "walked"], "examples": ["walks-away", "fox-woods"]}]
     },
     "away": {
       "pos": "adverb", "cefr": "A1", "ipa": "əˈweɪ",
@@ -149,7 +232,7 @@
     },
     "look": {
       "pos": "verb", "cefr": "A1", "ipa": "lʊk",
-      "senses": [{"id": "look#1", "pt": "parecer", "en": "to seem", "forms": ["look", "looks"], "examples": ["look-sweet", "says-sour"]}]
+      "senses": [{"id": "look#1", "pt": "parecer", "en": "to seem", "forms": ["look", "looks", "looked"], "examples": ["look-sweet", "says-sour"]}]
     },
     "sweet": {
       "pos": "adjective", "cefr": "A1", "ipa": "swit",
@@ -161,7 +244,7 @@
     },
     "be": {
       "pos": "verb", "cefr": "A1", "ipa": "bi",
-      "senses": [{"id": "be#1", "pt": "ser, estar", "en": "to exist or to have a quality", "forms": ["be", "is", "are", "am"], "examples": ["grapes-high", "think-fox"]}]
+      "senses": [{"id": "be#1", "pt": "ser, estar", "en": "to exist or to have a quality", "forms": ["be", "is", "are", "am", "was"], "examples": ["grapes-high", "think-fox"]}]
     },
     "too": {
       "pos": "adverb", "cefr": "A1", "ipa": "tu",
@@ -169,7 +252,7 @@
     },
     "say": {
       "pos": "verb", "cefr": "A1", "ipa": "seɪ",
-      "senses": [{"id": "say#1", "pt": "dizer", "en": "to speak words", "forms": ["say", "says"], "examples": ["says-sour", "thank-you"]}]
+      "senses": [{"id": "say#1", "pt": "dizer", "en": "to speak words", "forms": ["say", "says", "said"], "examples": ["says-sour", "thank-you"]}]
     },
     "sour": {
       "pos": "adjective", "cefr": "A1", "ipa": "ˈsaʊər",
@@ -326,6 +409,194 @@
     "white": {
       "pos": "adjective", "cefr": "A1", "ipa": "waɪt",
       "senses": [{"id": "white#1", "pt": "branco", "en": "the color of snow", "examples": ["house-white", "sheep-white"]}]
+    },
+    "know": {
+      "pos": "verb", "cefr": "A1", "ipa": "noʊ",
+      "senses": [{"id": "know#1", "pt": "saber, conhecer", "en": "to have something in mind", "forms": ["know", "knows"], "examples": ["know-name", "know-fox"]}]
+    },
+    "write": {
+      "pos": "verb", "cefr": "A1", "ipa": "raɪt",
+      "senses": [{"id": "write#1", "pt": "escrever", "en": "to put words on paper", "forms": ["write", "writes"], "examples": ["write-name", "writes-name"]}]
+    },
+    "listen": {
+      "pos": "verb", "cefr": "A1", "ipa": "ˈlɪsən",
+      "senses": [{"id": "listen#1", "pt": "escutar", "en": "to pay attention to a sound", "forms": ["listen", "listens"], "examples": ["listen-you", "listen-fox"]}]
+    },
+    "to": {
+      "pos": "preposition", "cefr": "A1", "ipa": "tu",
+      "senses": [{"id": "to#1", "pt": "a, para", "en": "toward someone or something", "examples": ["listen-you", "walks-house"]}]
+    },
+    "of": {
+      "pos": "preposition", "cefr": "A1", "ipa": "əv",
+      "senses": [{"id": "of#1", "pt": "de", "en": "belonging to or made from", "examples": ["bag-of", "asked-bag"]}]
+    },
+    "dog": {
+      "pos": "noun", "cefr": "A1", "ipa": "dɔɡ",
+      "senses": [{"id": "dog#1", "pt": "cachorro", "en": "a common pet animal", "examples": ["one-dog", "dog-black"]}]
+    },
+    "cat": {
+      "pos": "noun", "cefr": "A1", "ipa": "kæt",
+      "senses": [{"id": "cat#1", "pt": "gato", "en": "a small pet animal", "examples": ["one-cat", "cat-white"]}]
+    },
+    "bird": {
+      "pos": "noun", "cefr": "A1", "ipa": "bɜrd",
+      "senses": [{"id": "bird#1", "pt": "pássaro", "en": "an animal with wings", "forms": ["bird", "birds"], "examples": ["bird-tree", "two-birds"]}]
+    },
+    "fish": {
+      "pos": "noun", "cefr": "A1", "ipa": "fɪʃ",
+      "senses": [{"id": "fish#1", "pt": "peixe", "en": "an animal that lives in water", "forms": ["fish"], "examples": ["one-fish", "fish-ship"]}]
+    },
+    "horse": {
+      "pos": "noun", "cefr": "A1", "ipa": "hɔrs",
+      "senses": [{"id": "horse#1", "pt": "cavalo", "en": "a large animal people ride", "examples": ["one-horse", "horse-white"]}]
+    },
+    "here": {
+      "pos": "adverb", "cefr": "A1", "ipa": "hɪr",
+      "senses": [{"id": "here#1", "pt": "aqui", "en": "in this place", "examples": ["bag-here", "fox-here"]}]
+    },
+    "there": {
+      "pos": "adverb", "cefr": "A1", "ipa": "ðɛr",
+      "senses": [{"id": "there#1", "pt": "ali", "en": "in that place", "examples": ["house-there", "ship-there"]}]
+    },
+    "up": {
+      "pos": "adverb", "cefr": "A1", "ipa": "ʌp",
+      "senses": [{"id": "up#1", "pt": "para cima", "en": "toward a higher place", "examples": ["fox-up", "grapes-up"]}]
+    },
+    "down": {
+      "pos": "adverb", "cefr": "A1", "ipa": "daʊn",
+      "senses": [{"id": "down#1", "pt": "para baixo", "en": "toward a lower place", "examples": ["bag-down", "fox-down"]}]
+    },
+    "left": {
+      "pos": "noun", "cefr": "A1", "ipa": "lɛft",
+      "senses": [{"id": "left#1", "pt": "esquerda", "en": "the side opposite the right", "examples": ["bag-left", "dog-left"]}]
+    },
+    "right": {
+      "pos": "noun", "cefr": "A1", "ipa": "raɪt",
+      "senses": [{"id": "right#1", "pt": "direita", "en": "the side opposite the left", "examples": ["house-right", "cat-right"]}]
+    },
+    "will": {
+      "pos": "verb", "cefr": "A1", "ipa": "wɪl",
+      "senses": [{"id": "will#1", "pt": "ir, futuro", "en": "a later action", "forms": ["will"], "examples": ["will-help", "will-see"]}]
+    },
+    "want": {
+      "pos": "verb", "cefr": "A1", "ipa": "wɑnt",
+      "senses": [{"id": "want#1", "pt": "querer", "en": "to wish for something", "forms": ["want", "wants"], "examples": ["want-water", "wants-apple"]}]
+    },
+    "come": {
+      "pos": "verb", "cefr": "A1", "ipa": "kʌm",
+      "senses": [{"id": "come#1", "pt": "vir", "en": "to move here", "forms": ["come", "comes"], "examples": ["comes-home", "comes-house"]}]
+    },
+    "home": {
+      "pos": "noun", "cefr": "A1", "ipa": "hoʊm",
+      "senses": [{"id": "home#1", "pt": "casa", "en": "the place you live", "examples": ["comes-home", "at-home"]}]
+    },
+    "room": {
+      "pos": "noun", "cefr": "A1", "ipa": "rum",
+      "senses": [{"id": "room#1", "pt": "quarto", "en": "a part of a house", "examples": ["cat-room", "bag-room"]}]
+    },
+    "door": {
+      "pos": "noun", "cefr": "A1", "ipa": "dɔr",
+      "senses": [{"id": "door#1", "pt": "porta", "en": "the way into a room", "examples": ["door-open", "dog-door"]}]
+    },
+    "bed": {
+      "pos": "noun", "cefr": "A1", "ipa": "bɛd",
+      "senses": [{"id": "bed#1", "pt": "cama", "en": "where you sleep", "examples": ["on-bed", "bag-bed"]}]
+    },
+    "table": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈteɪbəl",
+      "senses": [{"id": "table#1", "pt": "mesa", "en": "a flat surface for food", "examples": ["on-table", "bread-table"]}]
+    },
+    "window": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈwɪndoʊ",
+      "senses": [{"id": "window#1", "pt": "janela", "en": "an opening to see out", "examples": ["at-window", "window-open"]}]
+    },
+    "open": {
+      "pos": "adjective", "cefr": "A1", "ipa": "ˈoʊpən",
+      "senses": [{"id": "open#1", "pt": "aberto", "en": "not shut", "examples": ["door-open", "window-open"]}]
+    },
+    "in": {
+      "pos": "preposition", "cefr": "A1", "ipa": "ɪn",
+      "senses": [{"id": "in#1", "pt": "em, dentro", "en": "inside a place", "examples": ["cat-room", "bag-room"]}]
+    },
+    "at": {
+      "pos": "preposition", "cefr": "A1", "ipa": "æt",
+      "senses": [{"id": "at#1", "pt": "em", "en": "at a place", "examples": ["at-home", "at-shop"]}]
+    },
+    "street": {
+      "pos": "noun", "cefr": "A1", "ipa": "strit",
+      "senses": [{"id": "street#1", "pt": "rua", "en": "a road in a town", "examples": ["on-street", "dog-street"]}]
+    },
+    "shop": {
+      "pos": "noun", "cefr": "A1", "ipa": "ʃɑp",
+      "senses": [{"id": "shop#1", "pt": "loja", "en": "a place that sells things", "examples": ["to-shop", "at-shop"]}]
+    },
+    "park": {
+      "pos": "noun", "cefr": "A1", "ipa": "pɑrk",
+      "senses": [{"id": "park#1", "pt": "parque", "en": "a public green place", "examples": ["in-park", "to-park"]}]
+    },
+    "near": {
+      "pos": "preposition", "cefr": "A1", "ipa": "nɪr",
+      "senses": [{"id": "near#1", "pt": "perto de", "en": "close to a place", "examples": ["near-house", "near-park"]}]
+    },
+    "market": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈmɑrkət",
+      "senses": [{"id": "market#1", "pt": "mercado", "en": "a place to buy food", "examples": ["at-market", "to-market"]}]
+    },
+    "buy": {
+      "pos": "verb", "cefr": "A1", "ipa": "baɪ",
+      "senses": [{"id": "buy#1", "pt": "comprar", "en": "to get something with money", "forms": ["buy", "buys"], "examples": ["buys-bread", "buys-milk"]}]
+    },
+    "food": {
+      "pos": "noun", "cefr": "A1", "ipa": "fud",
+      "senses": [{"id": "food#1", "pt": "comida", "en": "what you eat", "examples": ["wants-food", "food-table"]}]
+    },
+    "bread": {
+      "pos": "noun", "cefr": "A1", "ipa": "brɛd",
+      "senses": [{"id": "bread#1", "pt": "pão", "en": "a baked food", "examples": ["bread-table", "buys-bread"]}]
+    },
+    "milk": {
+      "pos": "noun", "cefr": "A1", "ipa": "mɪlk",
+      "senses": [{"id": "milk#1", "pt": "leite", "en": "a white drink", "examples": ["buys-milk", "milk-table"]}]
+    },
+    "apple": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈæpəl",
+      "senses": [{"id": "apple#1", "pt": "maçã", "en": "a round fruit", "examples": ["on-table", "wants-apple"]}]
+    },
+    "egg": {
+      "pos": "noun", "cefr": "A1", "ipa": "ɛɡ",
+      "senses": [{"id": "egg#1", "pt": "ovo", "en": "what a bird lays", "forms": ["egg", "eggs"], "examples": ["two-eggs", "eggs-table"]}]
+    },
+    "money": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈmʌni",
+      "senses": [{"id": "money#1", "pt": "dinheiro", "en": "what you use to buy", "examples": ["wants-money", "money-bag"]}]
+    },
+    "bus": {
+      "pos": "noun", "cefr": "A1", "ipa": "bʌs",
+      "senses": [{"id": "bus#1", "pt": "ônibus", "en": "a large road vehicle", "examples": ["on-bus", "see-bus"]}]
+    },
+    "train": {
+      "pos": "noun", "cefr": "A1", "ipa": "treɪn",
+      "senses": [{"id": "train#1", "pt": "trem", "en": "a vehicle on rails", "examples": ["on-train", "see-train"]}]
+    },
+    "ticket": {
+      "pos": "noun", "cefr": "A1", "ipa": "ˈtɪkət",
+      "senses": [{"id": "ticket#1", "pt": "passagem", "en": "a paper that lets you travel", "examples": ["one-ticket", "ticket-bag"]}]
+    },
+    "hotel": {
+      "pos": "noun", "cefr": "A1", "ipa": "hoʊˈtɛl",
+      "senses": [{"id": "hotel#1", "pt": "hotel", "en": "a place to sleep away from home", "examples": ["at-hotel", "to-hotel"]}]
+    },
+    "key": {
+      "pos": "noun", "cefr": "A1", "ipa": "ki",
+      "senses": [{"id": "key#1", "pt": "chave", "en": "what opens a door", "examples": ["one-key", "key-bag"]}]
+    },
+    "plane": {
+      "pos": "noun", "cefr": "A1", "ipa": "pleɪn",
+      "senses": [{"id": "plane#1", "pt": "avião", "en": "a vehicle that flies", "examples": ["see-plane", "on-plane"]}]
+    },
+    "eat": {
+      "pos": "verb", "cefr": "A1", "ipa": "it",
+      "senses": [{"id": "eat#1", "pt": "comer", "en": "to take food", "forms": ["eat", "eats"], "examples": ["eats-bread", "eats-apple"]}]
     }
   },
   "phrases": {

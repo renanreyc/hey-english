@@ -2,7 +2,7 @@
 title: Números
 description: De um a dez, contados com as palavras que você já leu.
 weight: 3
-sequence: 6
+sequence: 10
 ---
 
 Conte em voz alta. O número vem antes da coisa.
