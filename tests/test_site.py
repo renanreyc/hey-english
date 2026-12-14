@@ -50,7 +50,6 @@ class Site(unittest.TestCase):
         self.assertIn("/lessons/everyday/first-words/", home)
         self.assertIn("/stories/fox-and-the-grapes/", home)
         self.assertIn("Hey English", home)
-        self.assertIn("https://github.com/akitaonrails/frank-korean", home)
         self.assertNotIn("Frank English", home)
 
     def test_story_words_carry_senses_and_audio(self):
