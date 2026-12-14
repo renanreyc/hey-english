@@ -2,7 +2,7 @@
 title: A comida
 description: Querer, comprar e comer.
 weight: 3
-sequence: 25
+sequence: 28
 ---
 
 *eat* é comer. Com *he* e *she* fica *eats*.

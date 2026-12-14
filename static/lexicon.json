@@ -7,6 +7,14 @@
     "pos": "article",
     "pt": "um, uma"
   },
+  "actually#1": {
+    "cefr": "A2",
+    "en": "in fact",
+    "ipa": "ˈæktʃuəli",
+    "lemma": "actually",
+    "pos": "adverb",
+    "pt": "na verdade"
+  },
   "again#1": {
     "cefr": "A1",
     "en": "one more time",
@@ -127,6 +135,14 @@
     "pos": "adjective",
     "pt": "azul"
   },
+  "book#1": {
+    "cefr": "A1",
+    "en": "pages you read",
+    "ipa": "bʊk",
+    "lemma": "book",
+    "pos": "noun",
+    "pt": "livro"
+  },
   "boy#1": {
     "cefr": "A2",
     "en": "a young male person",
@@ -142,6 +158,14 @@
     "lemma": "bread",
     "pos": "noun",
     "pt": "pão"
+  },
+  "building#1": {
+    "cefr": "A2",
+    "en": "a large structure",
+    "ipa": "ˈbɪldɪŋ",
+    "lemma": "building",
+    "pos": "noun",
+    "pt": "prédio"
   },
   "bus#1": {
     "cefr": "A1",
@@ -207,6 +231,14 @@
     "pos": "verb",
     "pt": "vir"
   },
+  "computer#1": {
+    "cefr": "A2",
+    "en": "a machine for work",
+    "ipa": "kəmˈpjutər",
+    "lemma": "computer",
+    "pos": "noun",
+    "pt": "computador"
+  },
   "crow#1": {
     "cefr": "A1",
     "en": "a large black bird",
@@ -222,6 +254,14 @@
     "lemma": "dark",
     "pos": "adjective",
     "pt": "escuro"
+  },
+  "desk#1": {
+    "cefr": "A2",
+    "en": "a table for work",
+    "ipa": "dɛsk",
+    "lemma": "desk",
+    "pos": "noun",
+    "pt": "mesa de trabalho"
   },
   "dog#1": {
     "cefr": "A1",
@@ -503,6 +543,14 @@
     "pos": "preposition",
     "pt": "em, dentro"
   },
+  "it#1": {
+    "cefr": "A1",
+    "en": "a thing already named",
+    "ipa": "ɪt",
+    "lemma": "it",
+    "pos": "pronoun",
+    "pt": "ele, ela, isso"
+  },
   "jump#1": {
     "cefr": "A1",
     "en": "to push off the ground",
@@ -542,6 +590,14 @@
     "lemma": "leg",
     "pos": "noun",
     "pt": "perna"
+  },
+  "library#1": {
+    "cefr": "A2",
+    "en": "a place with books you borrow",
+    "ipa": "ˈlaɪbrɛri",
+    "lemma": "library",
+    "pos": "noun",
+    "pt": "biblioteca"
   },
   "lion#1": {
     "cefr": "A1",
@@ -687,6 +743,14 @@
     "pos": "preposition",
     "pt": "de"
   },
+  "office#1": {
+    "cefr": "A2",
+    "en": "a room for work",
+    "ipa": "ˈɔfɪs",
+    "lemma": "office",
+    "pos": "noun",
+    "pt": "escritório"
+  },
   "old#1": {
     "cefr": "A2",
     "en": "having lived a long time",
@@ -727,6 +791,14 @@
     "pos": "noun",
     "pt": "parque"
   },
+  "phone#1": {
+    "cefr": "A2",
+    "en": "a machine for talking to someone far away",
+    "ipa": "foʊn",
+    "lemma": "phone",
+    "pos": "noun",
+    "pt": "telefone"
+  },
   "plane#1": {
     "cefr": "A1",
     "en": "a vehicle that flies",
@@ -734,6 +806,22 @@
     "lemma": "plane",
     "pos": "noun",
     "pt": "avião"
+  },
+  "pretend#1": {
+    "cefr": "A2",
+    "en": "to act as if something is true",
+    "ipa": "prɪˈtɛnd",
+    "lemma": "pretend",
+    "pos": "verb",
+    "pt": "fingir"
+  },
+  "push#1": {
+    "cefr": "A2",
+    "en": "to press something away from you",
+    "ipa": "pʊʃ",
+    "lemma": "push",
+    "pos": "verb",
+    "pt": "empurrar"
   },
   "quiet#1": {
     "cefr": "B2",
@@ -1166,6 +1254,14 @@
     "lemma": "woods",
     "pos": "noun",
     "pt": "bosque"
+  },
+  "work#1": {
+    "cefr": "A2",
+    "en": "what you do at an office",
+    "ipa": "wɜrk",
+    "lemma": "work",
+    "pos": "noun",
+    "pt": "trabalho"
   },
   "write#1": {
     "cefr": "A1",

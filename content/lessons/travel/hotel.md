@@ -2,7 +2,7 @@
 title: O hotel
 description: O hotel, o quarto e a chave.
 weight: 2
-sequence: 24
+sequence: 27
 ---
 
 - {{< w "hotel" >}} — hotel

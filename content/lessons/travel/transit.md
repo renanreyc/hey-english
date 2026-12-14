@@ -2,7 +2,7 @@
 title: Ônibus e trem
 description: O veículo, e a passagem que deixa você entrar.
 weight: 1
-sequence: 23
+sequence: 26
 ---
 
 - {{< w "bus" >}} — ônibus

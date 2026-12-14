@@ -2,7 +2,7 @@
 title: O avião
 description: Ver o avião e estar nele.
 weight: 4
-sequence: 26
+sequence: 29
 ---
 
 {{< w "plane" >}}

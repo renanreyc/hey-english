@@ -1,6 +1,6 @@
 # Hey English: architecture and development plan
 
-Status: Phases 0–6 are in the working tree. Phase 7 M1 is complete. Each story band now has nine stories: A1, A2, B1, and B2. Office, buildings, digital, and the Portuguese-speakers track have not started. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
+Status: Phases 0–6 are in the working tree. The v1 content lock is in place: 36 stories, the sounds and everyday tracks, places through digital, travel, and the track for Portuguese speakers. Phase 9, past that lock, has not started. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
 
 Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
@@ -594,7 +594,7 @@ M1 started with four pages, still inside the words the learner has already met.
 - Reading order is letters, th, endings, stress, silent letters, connected speech, sound practice, then first words, greetings, numbers, colors, questions, animals, directions, present, past, and everyday practice.
 - The verb *live* is not in the lexicon. CMUdict's first reading is the adjective (*láiv*), so a lesson would teach the wrong sound. Present tense uses *see* and *walk* instead.
 - **Poder e ir** teaches *will* and the modal sense of *can*. It sits just before the everyday practice.
-- **Lugares** is home, street, and market, then a practice. **Viagem** is bus and train, hotel, food, and plane, then a practice. Office, buildings, and digital are still open.
+- **Lugares** runs through home, street, market, office, buildings, and digital. **Viagem** is bus and train, hotel, food, and plane. **Para quem fala português** covers the false friends *actually*, *pretend*, *push*, and *library*, the mandatory *it*, word order, and *in* / *on* / *at*.
 - **Stories.** Each band has nine. Growing readers adds the old man and the shoe (Grimm, without the helpers), and four original scenes: mother and the girl, the wolf in the woods, the boy and the bear, the birds and the bread. Longer tales adds the man at the river (boto), the night wolf (lobisomem), the woman and the fire (mula sem cabeça), the boy and the horse (Negrinho do Pastoreio, without retelling the harm), and the girl of the woods (Comadre Fulozinha). Classics adds the little key (Alice), the quiet street and the night train (the manner of Holmes, not a case), and four original scenes: the strange bird, the open window, two friends, and the dark woods.
 
 ## Appendix A: draft `AGENTS.md` for Hey English

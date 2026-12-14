@@ -195,7 +195,30 @@
     "woman-sees": ["A woman sees the man.", "Uma mulher vê o homem."],
     "woman-house": ["The woman is in the house.", "A mulher está na casa."],
     "boy-friend": ["The boy sees a friend.", "O menino vê um amigo."],
-    "helps-friend": ["The boy helps the friend.", "O menino ajuda o amigo."]
+    "helps-friend": ["The boy helps the friend.", "O menino ajuda o amigo."],
+    "at-office": ["The man is at the office.", "O homem está no escritório."],
+    "to-office": ["She walks to the office.", "Ela anda até o escritório."],
+    "at-work": ["She is at work.", "Ela está no trabalho."],
+    "to-work": ["He walks to work.", "Ele anda até o trabalho."],
+    "book-desk": ["The book is on the desk.", "O livro está na mesa de trabalho."],
+    "at-desk": ["She is at the desk.", "Ela está na mesa de trabalho."],
+    "computer-desk": ["The computer is on the desk.", "O computador está na mesa de trabalho."],
+    "sees-computer": ["She sees a computer.", "Ela vê um computador."],
+    "phone-desk": ["The phone is on the desk.", "O telefone está na mesa de trabalho."],
+    "wants-phone": ["She wants the phone.", "Ela quer o telefone."],
+    "office-building": ["The office is in a building.", "O escritório está num prédio."],
+    "building-big": ["The building is big.", "O prédio é grande."],
+    "sees-book": ["She sees the book.", "Ela vê o livro."],
+    "book-library": ["The book is in the library.", "O livro está na biblioteca."],
+    "to-library": ["She walks to the library.", "Ela anda até a biblioteca."],
+    "actually-home": ["She is actually at home.", "Ela está em casa, na verdade."],
+    "not-library": ["The shop is actually not a library.", "A loja, na verdade, não é uma biblioteca."],
+    "boy-pretends": ["The boy pretends.", "O menino finge."],
+    "pretends-cat": ["She pretends the cat is a dog.", "Ela finge que o gato é um cachorro."],
+    "pushes-door": ["She pushes the door.", "Ela empurra a porta."],
+    "he-pushes": ["He pushes the door.", "Ele empurra a porta."],
+    "it-dog": ["It is a dog.", "É um cachorro."],
+    "it-not-here": ["It is not here.", "Não está aqui."]
   },
   "words": {
     "a": {
@@ -784,6 +807,54 @@
     "friend": {
       "pos": "noun", "cefr": "A2", "ipa": "frɛnd",
       "senses": [{"id": "friend#1", "pt": "amigo", "en": "a person you like and help", "examples": ["boy-friend", "helps-friend"]}]
+    },
+    "it": {
+      "pos": "pronoun", "cefr": "A1", "ipa": "ɪt",
+      "senses": [{"id": "it#1", "pt": "ele, ela, isso", "en": "a thing already named", "examples": ["it-dog", "it-not-here"]}]
+    },
+    "book": {
+      "pos": "noun", "cefr": "A1", "ipa": "bʊk",
+      "senses": [{"id": "book#1", "pt": "livro", "en": "pages you read", "examples": ["sees-book", "book-desk"]}]
+    },
+    "office": {
+      "pos": "noun", "cefr": "A2", "ipa": "ˈɔfɪs",
+      "senses": [{"id": "office#1", "pt": "escritório", "en": "a room for work", "examples": ["at-office", "to-office"]}]
+    },
+    "work": {
+      "pos": "noun", "cefr": "A2", "ipa": "wɜrk",
+      "senses": [{"id": "work#1", "pt": "trabalho", "en": "what you do at an office", "examples": ["at-work", "to-work"]}]
+    },
+    "desk": {
+      "pos": "noun", "cefr": "A2", "ipa": "dɛsk",
+      "senses": [{"id": "desk#1", "pt": "mesa de trabalho", "en": "a table for work", "examples": ["book-desk", "at-desk"]}]
+    },
+    "building": {
+      "pos": "noun", "cefr": "A2", "ipa": "ˈbɪldɪŋ",
+      "senses": [{"id": "building#1", "pt": "prédio", "en": "a large structure", "forms": ["building", "buildings"], "examples": ["office-building", "building-big"]}]
+    },
+    "computer": {
+      "pos": "noun", "cefr": "A2", "ipa": "kəmˈpjutər",
+      "senses": [{"id": "computer#1", "pt": "computador", "en": "a machine for work", "examples": ["computer-desk", "sees-computer"]}]
+    },
+    "phone": {
+      "pos": "noun", "cefr": "A2", "ipa": "foʊn",
+      "senses": [{"id": "phone#1", "pt": "telefone", "en": "a machine for talking to someone far away", "examples": ["phone-desk", "wants-phone"]}]
+    },
+    "library": {
+      "pos": "noun", "cefr": "A2", "ipa": "ˈlaɪbrɛri",
+      "senses": [{"id": "library#1", "pt": "biblioteca", "en": "a place with books you borrow", "examples": ["book-library", "to-library"]}]
+    },
+    "actually": {
+      "pos": "adverb", "cefr": "A2", "ipa": "ˈæktʃuəli",
+      "senses": [{"id": "actually#1", "pt": "na verdade", "en": "in fact", "examples": ["actually-home", "not-library"]}]
+    },
+    "pretend": {
+      "pos": "verb", "cefr": "A2", "ipa": "prɪˈtɛnd",
+      "senses": [{"id": "pretend#1", "pt": "fingir", "en": "to act as if something is true", "forms": ["pretend", "pretends"], "examples": ["boy-pretends", "pretends-cat"]}]
+    },
+    "push": {
+      "pos": "verb", "cefr": "A2", "ipa": "pʊʃ",
+      "senses": [{"id": "push#1", "pt": "empurrar", "en": "to press something away from you", "forms": ["push", "pushes"], "examples": ["pushes-door", "he-pushes"]}]
     },
     "find": {
       "pos": "verb", "cefr": "B2", "ipa": "faɪnd",

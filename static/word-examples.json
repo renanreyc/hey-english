@@ -1764,6 +1764,150 @@
         "friend"
       ]
     ],
+    "it#1": [
+      [
+        "It is a dog.",
+        "É um cachorro.",
+        "it"
+      ],
+      [
+        "It is not here.",
+        "Não está aqui.",
+        "it"
+      ]
+    ],
+    "book#1": [
+      [
+        "She sees the book.",
+        "Ela vê o livro.",
+        "book"
+      ],
+      [
+        "The book is on the desk.",
+        "O livro está na mesa de trabalho.",
+        "book"
+      ]
+    ],
+    "office#1": [
+      [
+        "The man is at the office.",
+        "O homem está no escritório.",
+        "office"
+      ],
+      [
+        "She walks to the office.",
+        "Ela anda até o escritório.",
+        "office"
+      ]
+    ],
+    "work#1": [
+      [
+        "She is at work.",
+        "Ela está no trabalho.",
+        "work"
+      ],
+      [
+        "He walks to work.",
+        "Ele anda até o trabalho.",
+        "work"
+      ]
+    ],
+    "desk#1": [
+      [
+        "The book is on the desk.",
+        "O livro está na mesa de trabalho.",
+        "desk"
+      ],
+      [
+        "She is at the desk.",
+        "Ela está na mesa de trabalho.",
+        "desk"
+      ]
+    ],
+    "building#1": [
+      [
+        "The office is in a building.",
+        "O escritório está num prédio.",
+        "building"
+      ],
+      [
+        "The building is big.",
+        "O prédio é grande.",
+        "building"
+      ]
+    ],
+    "computer#1": [
+      [
+        "The computer is on the desk.",
+        "O computador está na mesa de trabalho.",
+        "computer"
+      ],
+      [
+        "She sees a computer.",
+        "Ela vê um computador.",
+        "computer"
+      ]
+    ],
+    "phone#1": [
+      [
+        "The phone is on the desk.",
+        "O telefone está na mesa de trabalho.",
+        "phone"
+      ],
+      [
+        "She wants the phone.",
+        "Ela quer o telefone.",
+        "phone"
+      ]
+    ],
+    "library#1": [
+      [
+        "The book is in the library.",
+        "O livro está na biblioteca.",
+        "library"
+      ],
+      [
+        "She walks to the library.",
+        "Ela anda até a biblioteca.",
+        "library"
+      ]
+    ],
+    "actually#1": [
+      [
+        "She is actually at home.",
+        "Ela está em casa, na verdade.",
+        "actually"
+      ],
+      [
+        "The shop is actually not a library.",
+        "A loja, na verdade, não é uma biblioteca.",
+        "actually"
+      ]
+    ],
+    "pretend#1": [
+      [
+        "The boy pretends.",
+        "O menino finge.",
+        "pretend"
+      ],
+      [
+        "She pretends the cat is a dog.",
+        "Ela finge que o gato é um cachorro.",
+        "pretend"
+      ]
+    ],
+    "push#1": [
+      [
+        "She pushes the door.",
+        "Ela empurra a porta.",
+        "push"
+      ],
+      [
+        "He pushes the door.",
+        "Ele empurra a porta.",
+        "push"
+      ]
+    ],
     "find#1": [
       [
         "He finds the man.",
