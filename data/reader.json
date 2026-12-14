@@ -9,6 +9,9 @@
     "am": [
       "be#1"
     ],
+    "an": [
+      "a#1"
+    ],
     "and": [
       "and#1"
     ],
@@ -156,6 +159,9 @@
     ],
     "fox": [
       "fox#1"
+    ],
+    "friend": [
+      "friend#1"
     ],
     "girl": [
       "girl#1"
@@ -516,6 +522,9 @@
     ],
     "wolf": [
       "wolf#1"
+    ],
+    "woman": [
+      "woman#1"
     ],
     "woods": [
       "woods#1"
@@ -888,6 +897,14 @@
       "lemma": "fox",
       "pos": "noun",
       "pt": "raposa"
+    },
+    "friend#1": {
+      "cefr": "A2",
+      "en": "a person you like and help",
+      "ipa": "frɛnd",
+      "lemma": "friend",
+      "pos": "noun",
+      "pt": "amigo"
     },
     "girl#1": {
       "cefr": "A2",
@@ -1688,6 +1705,14 @@
       "lemma": "wolf",
       "pos": "noun",
       "pt": "lobo"
+    },
+    "woman#1": {
+      "cefr": "A2",
+      "en": "an adult female person",
+      "ipa": "ˈwʊmən",
+      "lemma": "woman",
+      "pos": "noun",
+      "pt": "mulher"
     },
     "woods#1": {
       "cefr": "A2",

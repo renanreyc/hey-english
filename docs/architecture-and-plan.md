@@ -1,6 +1,6 @@
 # Hey English: architecture and development plan
 
-Status: Phases 0–6 are in the working tree. Phase 7 M1 is complete. The story bands are open: nine A1 stories, four A2, four B1, and two B2. None of the later bands is at nine yet. Office, buildings, digital, and the Portuguese-speakers track have not started. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
+Status: Phases 0–6 are in the working tree. Phase 7 M1 is complete. Each story band now has nine stories: A1, A2, B1, and B2. Office, buildings, digital, and the Portuguese-speakers track have not started. Published voice: LJ Speech medium at 0.80. Kokoro 0.85 stays unpublished. Ear spelling follows `spikes/pronunciation/review.md`.
 
 Hey English is a nephew of [Frank Korean](https://github.com/akitaonrails/frank-korean), the uncle project. Same promise, new target language:
 
@@ -595,7 +595,7 @@ M1 started with four pages, still inside the words the learner has already met.
 - The verb *live* is not in the lexicon. CMUdict's first reading is the adjective (*láiv*), so a lesson would teach the wrong sound. Present tense uses *see* and *walk* instead.
 - **Poder e ir** teaches *will* and the modal sense of *can*. It sits just before the everyday practice.
 - **Lugares** is home, street, and market, then a practice. **Viagem** is bus and train, hotel, food, and plane, then a practice. Office, buildings, and digital are still open.
-- **Stories.** First stories: nine A1 tales. Growing readers: the little duck (Andersen), the girl and the wolf (Grimm), the girl and the bears (the English three-bears tale), and the boy and the wolf (Aesop). Longer tales: Saci, Curupira, Iara, and Boitatá, original English retellings of Brazilian traditional tales, with the regional details the short text leaves out. Classics: a dark house in the manner of Holmes, and a small door in the manner of Alice. Proper names stay in the title and the note, so the English lines stay inside the lexicon.
+- **Stories.** Each band has nine. Growing readers adds the old man and the shoe (Grimm, without the helpers), and four original scenes: mother and the girl, the wolf in the woods, the boy and the bear, the birds and the bread. Longer tales adds the man at the river (boto), the night wolf (lobisomem), the woman and the fire (mula sem cabeça), the boy and the horse (Negrinho do Pastoreio, without retelling the harm), and the girl of the woods (Comadre Fulozinha). Classics adds the little key (Alice), the quiet street and the night train (the manner of Holmes, not a case), and four original scenes: the strange bird, the open window, two friends, and the dark woods.
 
 ## Appendix A: draft `AGENTS.md` for Hey English
 

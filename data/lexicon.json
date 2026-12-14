@@ -191,12 +191,16 @@
     "finds-man": ["He finds the man.", "Ele acha o homem."],
     "finds-door": ["She finds the door.", "Ela acha a porta."],
     "sees-her": ["A man sees her.", "Um homem a vê."],
-    "her-mother": ["She walks to her mother.", "Ela anda até a mãe dela."]
+    "her-mother": ["She walks to her mother.", "Ela anda até a mãe dela."],
+    "woman-sees": ["A woman sees the man.", "Uma mulher vê o homem."],
+    "woman-house": ["The woman is in the house.", "A mulher está na casa."],
+    "boy-friend": ["The boy sees a friend.", "O menino vê um amigo."],
+    "helps-friend": ["The boy helps the friend.", "O menino ajuda o amigo."]
   },
   "words": {
     "a": {
       "pos": "article", "cefr": "A1", "ipa": "eɪ",
-      "senses": [{"id": "a#1", "pt": "um, uma", "en": "one, or any", "examples": ["sheep-ship", "hungry-fox"]}]
+      "senses": [{"id": "a#1", "pt": "um, uma", "en": "one, or any", "forms": ["a", "an"], "examples": ["sheep-ship", "hungry-fox"]}]
     },
     "the": {
       "pos": "article", "cefr": "A1", "ipa": "ðə",
@@ -772,6 +776,14 @@
     "shoe": {
       "pos": "noun", "cefr": "A2", "ipa": "ʃu",
       "senses": [{"id": "shoe#1", "pt": "sapato", "en": "what you wear on a foot", "examples": ["shoe-strange", "sees-shoe"]}]
+    },
+    "woman": {
+      "pos": "noun", "cefr": "A2", "ipa": "ˈwʊmən",
+      "senses": [{"id": "woman#1", "pt": "mulher", "en": "an adult female person", "examples": ["woman-sees", "woman-house"]}]
+    },
+    "friend": {
+      "pos": "noun", "cefr": "A2", "ipa": "frɛnd",
+      "senses": [{"id": "friend#1", "pt": "amigo", "en": "a person you like and help", "examples": ["boy-friend", "helps-friend"]}]
     },
     "find": {
       "pos": "verb", "cefr": "B2", "ipa": "faɪnd",

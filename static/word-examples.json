@@ -1740,6 +1740,30 @@
         "shoe"
       ]
     ],
+    "woman#1": [
+      [
+        "A woman sees the man.",
+        "Uma mulher vê o homem.",
+        "woman"
+      ],
+      [
+        "The woman is in the house.",
+        "A mulher está na casa.",
+        "woman"
+      ]
+    ],
+    "friend#1": [
+      [
+        "The boy sees a friend.",
+        "O menino vê um amigo.",
+        "friend"
+      ],
+      [
+        "The boy helps the friend.",
+        "O menino ajuda o amigo.",
+        "friend"
+      ]
+    ],
     "find#1": [
       [
         "He finds the man.",

@@ -343,6 +343,14 @@
     "pos": "noun",
     "pt": "raposa"
   },
+  "friend#1": {
+    "cefr": "A2",
+    "en": "a person you like and help",
+    "ipa": "frɛnd",
+    "lemma": "friend",
+    "pos": "noun",
+    "pt": "amigo"
+  },
   "girl#1": {
     "cefr": "A2",
     "en": "a young female person",
@@ -1142,6 +1150,14 @@
     "lemma": "wolf",
     "pos": "noun",
     "pt": "lobo"
+  },
+  "woman#1": {
+    "cefr": "A2",
+    "en": "an adult female person",
+    "ipa": "ˈwʊmən",
+    "lemma": "woman",
+    "pos": "noun",
+    "pt": "mulher"
   },
   "woods#1": {
     "cefr": "A2",
